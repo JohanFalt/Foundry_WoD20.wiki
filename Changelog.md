@@ -1,7 +1,7 @@
-# Change Log
+# Changelog
 
 ## Fix i 1.0.10
-- Beta **Release**
+- Beta Release
 
 ## Fix i 1.0.9
 - Added Creature Sheet.
