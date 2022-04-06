@@ -115,5 +115,6 @@ Used by but spirits.
 ### Power
 
 ## Fetish
+Has not started yet.
 
 ## Experience 
