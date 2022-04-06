@@ -75,6 +75,7 @@ How to handle 1s in dice rolls. If an one (1) removes a success or not.
 ## Werewolf
 
 ## Vampire
+Is just added as a type of Sheet. It has not been implemented.
 
 ## Creature
 
