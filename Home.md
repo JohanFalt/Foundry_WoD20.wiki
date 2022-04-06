@@ -63,7 +63,7 @@ Wits replaces the old attribute of Perception. Normal perception roll if nothing
 ## Abilities
 
 ## Possible Game Settings
-How to roll advantage Attributes. If using temporary or permanent value.
+How to roll Rage, Gnosis or Willpower, if using the temporary or permanent value.
 
 How to handle 1s in dice rolls. If an one (1) removes a success or not.
 
