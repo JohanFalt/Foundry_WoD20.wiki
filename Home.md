@@ -69,18 +69,22 @@ How to handle 1s in dice rolls. If an one (1) removes a success or not.
 
 
 # Description of Sheets
+The system holds several different sheets. Those that are marked as DONE can still get added functionality they are just considered to be in a stage where they can be used with no real problem.
 
 ## Mortal
+Is DONE.
 
 ## Werewolf
+Is DONE.
 
 ## Vampire
 Is just added as a type of Sheet. It has not been implemented.
 
 ## Creature
+Is in BETA. Things needed to be fixed are mainly graphical things.
 
 ## Spirit
-
+Is DONE.
 
 # Description of Items
 
