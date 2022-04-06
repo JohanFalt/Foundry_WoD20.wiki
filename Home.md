@@ -1,7 +1,19 @@
 Welcome to the Foundry_WoD20 wiki!
 
-# Changes to the rules
+# Macros
+There are three different macros located in the \module\scripts\Macros folder that you should let your players to add.
 
+## macro initiative.js
+This macro rolls the initiative for the selected token on the scene and place that one in the active Turn order.
+
+## macro soak.js
+This macro rolls a soak roll for the selected token based on the selected damage type.
+
+## macro num rolldice.js
+This macro allows the one using it to roll a number of dices you want.
+
+
+# Changes to the rules
 As this System is created with the view of rules we are using at our home table some of the rules implemented differs from the RAW rules of Werewolf the Apocalypse 20th ed. The goal of the System is to have settings to handle this.
 
 ## Willpower
