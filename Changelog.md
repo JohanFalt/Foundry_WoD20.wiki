@@ -6,10 +6,10 @@
 - Supports 9.268
 - Release of Creature sheet. Depending on what kind of Creature you add you can make specifications in the Settings of the sheet if you need more than 5 dots on attributes, what abilities it is to display, what type of damage type it can soak, and so on.
 - New setting where you can switch to use 5th ed Attributes (Composure and Resolve instead of Appearance and Perception) and 5th ed Willpower (instead of calculating it as a normal trait it is a sum of Composure and Respove). Default is 20th ed rules.
-- Added in Bio section the possibility to add a link you the sheet's World Anvil page
-- Added in Gift section so you can edit an added Gift or Rite
-- Added in Setting so you can set which damage type you have Stamina to soak with
-- If the sheet is locked then show the user a message about it
+- Added in Sheet Bio section the possibility to add a link you the sheet's World Anvil page
+- Added in Werewolf Sheet Gift section so you can edit an added Gift or Rite
+- Added in Sheet Setting so you can set which damage type you have Stamina to soak with
+- If the Sheet is locked then show the user a message about it
 
 ### Changes
 - Exchanged the image for damage
