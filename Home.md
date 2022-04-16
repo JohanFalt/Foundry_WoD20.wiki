@@ -1,8 +1,3 @@
-Welcome to the Foundry_WoD20 wiki!
-
-
-
-
 # Description of Sheets
 The system holds several different sheets. Those that are marked as DONE can still get added functionality they are just considered to be in a stage where they can be used with no real problem.
 
