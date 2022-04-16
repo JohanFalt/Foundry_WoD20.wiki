@@ -34,21 +34,30 @@ Used by all but spirits. There are two different types - natural weapons (punch,
 Used by all but spirits. Ranged weapon are just as one can imagine; pistols, rifles, bows and so on. Thrown weapons are also within these items.
 
 ## Armor
-Used by but spirits.
+Used by all but spirits.
 
 ## Power
+A item that hold different types of Powers. Depending on what type of Power it is then decides to which type of Sheet it can be added.
 
 ### Gift
+Power items with Gift type are only used by Werewolves.
 
 ### Rite
+Power items with Rite type are only used by Werewolves.
 
 ### Discipline
+Are not used at this moment
 
 ### Charm
+Power items with Charm type are only used by Spirits.
 
 ### Power
+Power item with Power type are a general Power that you can add to Creatures.
 
 ## Fetish
 Has not started yet.
 
 ## Experience 
+The Experience item are best used by you create two types - one with the Gained Experience type and one with the Spent Experience type. You then add theses as character gain or spends experience. The Description field is the one that will be displayed at the sheet.\
+If you are like me and what to be able to follow the award and spending of experience on the sheet you just add these for each time you gain or spends experience points. Or you can just update the two you have added.\
+The sheet keeps track on the totals - gained, spend and remaining.
