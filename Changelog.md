@@ -4,6 +4,7 @@
 
 ### Additions
 - Supports 9.268
+- Release of Creature sheet
 - New setting where you can switch to use 5th ed attributes and 5th ed willpower
 - Added in Bio section the possibility to add a link you the sheet's World Anvil page
 - Added in Gift section so you can edit an added Gift or Rite
