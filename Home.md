@@ -16,7 +16,7 @@ Is DONE.
 Is just added as a type of Sheet. It has not been implemented.
 
 ## Creature
-Is in BETA. Things needed to be fixed are mainly graphical things.
+Is DONE.
 
 ## Spirit
 Is DONE.
