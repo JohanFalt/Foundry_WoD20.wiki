@@ -1,5 +1,28 @@
 # Changelog
 
+## Fix i 1.1.0
+
+### Additions
+- Supports 9.268
+- New setting where you can switch to use 5th ed attributes and 5th ed willpower
+- Added in Bio section the possibility to add a link you the sheet's World Anvil page
+- Added in Gift section so you can edit an added Gift or Rite
+- Added in Setting so you can set which damage type you have Stamina to soak with
+- If the sheet is locked then show the user a message about it
+
+### Changes
+- Exchanged the image for damage
+- Improved the patch system
+
+### Bug fixes
+- Fixed the graphics of the Creature sheet
+- Fixed to handle large text areas to store information correctly
+- Fixed to only show visible Abilities on specialities page
+- Fixed chatt message when rolling Attribute/Ability headline text
+- Fixed not correct headline for the selected Ability was shown in the Gift and Rite lists
+- Fixed if you switch setting how handle Advantage Attributes the new roll value are now read as GM login
+
+
 ## Fix i 1.0.10
 - Beta Release
 
