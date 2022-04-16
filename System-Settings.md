@@ -4,6 +4,10 @@ The system itself has a few System Settings that is possible for the Storyteller
 - How to handle 1s in Rolls.
 - If you wish to use some of the features from 5th ed.
 
+## Advantage Attributes
+The Advantage Attributes are Willpower, Rage and Gnosis. If this setting is checked then all rolls made by these are calculated from the Attribute's permanent value. 
+If it is unchecked then the system uses the temporary value.
+
 # Changes to the rules
 As this System is created with the view of rules we are using at our home table some of the rules implemented differs from the RAW rules of Werewolf the Apocalypse 20th ed. The goal of the System is to have settings to handle this.
 
