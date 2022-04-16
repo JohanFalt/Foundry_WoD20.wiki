@@ -5,7 +5,7 @@ The system itself has a few System Settings that is possible for the Storyteller
 - If you wish to use some of the features from 5th ed.
 
 ## Advantage Attributes
-The Advantage Attributes are Willpower, Rage and Gnosis. If this setting is checked then all rolls made by these are calculated from the Attribute's permanent value. 
+The Advantage Attributes are Willpower, Rage and Gnosis. If this setting is checked then all rolls made by these are calculated from the Attribute's permanent value. \\
 If it is unchecked then the system uses the temporary value.
 
 # Changes to the rules
