@@ -1,6 +1,6 @@
 # Changelog
 
-## Fix i 1.1.0
+## Fix i 1.1.1
 
 ### Additions
 - Supports 9.268
