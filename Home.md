@@ -23,6 +23,10 @@ If the character have an item that differs from "normal" then drag it to the she
 
 ## Feature
 
+### Background
+
+### Merit or Flaw
+
 ## Melee Weapon
 Used by all but spirits. There are two different types - natural weapons (punch, kick, bite and so on) and melee weapons (dagger, sword and so on).
 
