@@ -8,6 +8,15 @@ The system itself has a few System Settings that is possible for the Storyteller
 The Advantage Attributes are Willpower, Rage and Gnosis. If this setting is checked then all rolls made by these are calculated from the Attribute's permanent value.\
 If it is unchecked then the system uses the temporary value.
 
+## Handle 1s
+A rather simple setting. If it is checked then all 1s removes one success from the roll.\
+If it is unchecked the 1s doesn't do anything - the rule about rolling Botches still remain.
+
+## 20th ed/5th ed
+This is not as big setting as it looks at first glance. Instead if it is set at 5th ed then:\
+- Attributes Appearance and Perception are replaced by Composure and Resolve.
+- Permanent Willpower is calculated by the sum of Composure and Resolve.
+
 # Changes to the rules
 As this System is created with the view of rules we are using at our home table some of the rules implemented differs from the RAW rules of Werewolf the Apocalypse 20th ed. The goal of the System is to have settings to handle this.
 
