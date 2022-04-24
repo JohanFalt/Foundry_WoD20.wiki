@@ -1,6 +1,6 @@
 # Changelog
 
-## Fix i 1.2.0
+## Fix in 1.2.0
 - Out of beta
 
 ### Additions
@@ -16,7 +16,7 @@
 - Fixed so you don't get a warning about sheet locked if you add damage to the sheet.
 
 
-## Fix i 1.1.1
+## Fix in 1.1.1
 ### Additions
 - Supports 9.268
 - Release of Creature sheet. Depending on what kind of Creature you add you can make specifications in the Settings of the sheet if you need more than 5 dots on attributes, what abilities it is to display, what type of damage type it can soak, and so on.
@@ -39,7 +39,7 @@
 - Fixed if you switch setting how handle Advantage Attributes the new roll value are now read as GM login
 
 
-## Fix i 1.0.10
+## Fix in 1.0.10
 - Beta Release
 
 ## Fix i 1.0.9
@@ -56,7 +56,7 @@
 - Fixed width weapon name field.
 - Fixed pointer at Lock button.
 
-## Fix i 1.0.8
+## Fix in 1.0.8
 - Added the rules regarding Rage and social rolls. If your rolling Rage is greater than your Rolling Willpower you get social penalties on all Charisma and Manipulation Rolls.
 - Design Settings
 - Show total attributes on Core
@@ -67,7 +67,7 @@
 - Fixed so you can see Attribute speciallity when Roll Ability
 - Cleaned Code rolling dice
 
-## Fix i 1.0.7
+## Fix in 1.0.7
 - Added Version on Items
 - Added Item Fetish
 - Fix design Item Melee Weapons
