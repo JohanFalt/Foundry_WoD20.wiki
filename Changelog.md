@@ -1,7 +1,22 @@
 # Changelog
 
-## Fix i 1.1.1
+## Fix i 1.2.0
+- Out of beta
 
+### Additions
+- Supports 9.269
+- Supports Foundry Initiative System in Combat Tracker.
+- Added macro buttons on the sheets to handle Initiative, Soak and rolling set number of dices. Before this it was handled by marcos.
+- Added German Translation done by Pat Shaw.
+
+### Changes
+- Polished the design on the Item- and Actor sheets
+
+### Bug fixes
+- Fixed so you don't get a warning about sheet locked if you add damage to the sheet.
+
+
+## Fix i 1.1.1
 ### Additions
 - Supports 9.268
 - Release of Creature sheet. Depending on what kind of Creature you add you can make specifications in the Settings of the sheet if you need more than 5 dots on attributes, what abilities it is to display, what type of damage type it can soak, and so on.
