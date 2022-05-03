@@ -1,5 +1,14 @@
 # Changelog
 
+## Fix in 1.3.0
+To be added
+
+### Additions
+
+### Changes
+
+### Bug fixes
+
 ## Fix in 1.2.0
 - Out of beta
 
