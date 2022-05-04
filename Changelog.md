@@ -4,30 +4,30 @@
 This version is the beta of Spanish language
 
 ### Additions
-Added sheet for Changing Breed [#2](https://github.com/JohanFalt/Foundry_WoD20/issues/2), supported types are: Ajaba, Ananasi, Bastet, Corax, Gurahl, Kitsune, Mokole, Nagah, Nuwisha, Ratkin and Rokea
-Added Spanish
-Made code cleaning making my life easier
+- Added sheet for Changing Breed [#2](https://github.com/JohanFalt/Foundry_WoD20/issues/2), supported types are: Ajaba, Ananasi, Bastet, Corax, Gurahl, -Kitsune, Mokole, Nagah, Nuwisha, Ratkin and Rokea
+- Added Spanish
+- Made code cleaning making my life easier
 
 ### Changes
-Altered Font as the old one didn't handle other language than English
-Added Description in the tooltip for Background
-Corrected graphics in the combat tab - melee, ranged and armor section
-Fixed the System Settings page and added all Rule Settings under one selection fixing the graphics
-Fixed so when Spirits is rolling charms Description is passed to chat
-Fixed [#11](https://github.com/JohanFalt/Foundry_WoD20/issues/11) the graphics to be able to handle German language.
-Fixed [#13](https://github.com/JohanFalt/Foundry_WoD20/issues/13) You can now clear permanent Renown
+- Altered Font as the old one didn't handle other language than English
+- Added Description in the tooltip for Background
+- Corrected graphics in the combat tab - melee, ranged and armor section
+- Fixed the System Settings page and added all Rule Settings under one selection fixing the graphics
+- Fixed so when Spirits is rolling charms Description is passed to chat
+- Fixed [#11](https://github.com/JohanFalt/Foundry_WoD20/issues/11) the graphics to be able to handle German language.
+- Fixed [#13](https://github.com/JohanFalt/Foundry_WoD20/issues/13) You can now clear permanent Renown
 
 ### Bug fixes
-Corrected some errors with German translation
-Fixed with the patch system as I found out that if someone that hadn't permission to run what the patches did the System broke
-Fixed under the Shapechange tab for Werewolf  - Appearance is now visible if you run Default Settings
-Fixed so you get notified on the Gift tab for Werewolf if you have Rank 0
-Fixed design for the Roll Dices macro button
-Fixed design for the Roll Soak macro button
-Fixed so if no difficulty is selected with rolls then difficulty 6 is selected automatically
-Fixed when Spirits rolled charm things broke as they don't have any attributes/abilities
-Fixed creature sheet height
-Fixed [#1](https://github.com/JohanFalt/Foundry_WoD20/issues/1) Attribute setting in PowerItem didn't read the setting for 20th/5th System setting
+- Corrected some errors with German translation
+- Fixed with the patch system as I found out that if someone that hadn't permission to run what the patches did the System broke
+- Fixed under the Shapechange tab for Werewolf  - Appearance is now visible if you run Default Settings
+- Fixed so you get notified on the Gift tab for Werewolf if you have Rank 0
+- Fixed design for the Roll Dices macro button
+- Fixed design for the Roll Soak macro button
+- Fixed so if no difficulty is selected with rolls then difficulty 6 is selected automatically
+- Fixed when Spirits rolled charm things broke as they don't have any attributes/abilities
+- Fixed creature sheet height
+- Fixed [#1](https://github.com/JohanFalt/Foundry_WoD20/issues/1) Attribute setting in PowerItem didn't read the setting for 20th/5th System setting
 
 ## Fix in 1.2.0
 - Out of beta
