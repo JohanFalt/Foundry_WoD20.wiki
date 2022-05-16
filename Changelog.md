@@ -4,7 +4,7 @@
 This version is the beta of Spanish language
 
 ### Additions
-- Added sheet for Changing Breed [#2](https://github.com/JohanFalt/Foundry_WoD20/issues/2), supported types are: Ajaba, Ananasi, Bastet, Corax, Gurahl, -Kitsune, Mokole, Nagah, Nuwisha, Ratkin and Rokea
+- Added sheet for Changing Breed [#2](https://github.com/JohanFalt/Foundry_WoD20/issues/2), supported types are: Ajaba, Ananasi, Bastet, Corax, Gurahl, Kitsune, Mokole, Nagah, Nuwisha, Ratkin and Rokea
 - Added Spanish
 - Made code cleaning making my life easier
 
