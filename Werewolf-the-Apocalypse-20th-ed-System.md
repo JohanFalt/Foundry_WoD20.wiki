@@ -4,17 +4,28 @@ The system holds several different sheets. Those that are marked as DONE can sti
 ## Mortal
 Is DONE.
 
+A Mortal is anyone that aren't part of a supernatural [Spat](https://whitewolf.fandom.com/wiki/Splat) e.g a Werewolf or Vampire. They are normal people with no real supernatural powers. Kinfolks in Werewolf the Apocalypse are placed under Mortals.
+
+Since they don't have any powers their sheet are quite simple. It has Bio, Core, Combat, Gear, Notes and Settings.
+
 ## Werewolf
 Is DONE.
 
-## Vampire
-Is just added as a type of Sheet. It has not been implemented.
+## Changing Breed
+Is DONE.
+
+## Mage
+Is under development. Planned release in version 1.4.
 
 ## Creature
 Is DONE.
 
 ## Spirit
 Is DONE.
+
+## Vampire
+Is just added as a type of Sheet. It has not been implemented.
+
 
 # Description of Items
 All sheets uses Items for any dynamic addition to your character. If that is powers you have, merits, experience points you have you. How to organize this is a bit up to the Storyteller. In my case I have created each item I use in my World and if a character gets a new weapon I drag that item to the sheet and it is automatically added to its list. 
