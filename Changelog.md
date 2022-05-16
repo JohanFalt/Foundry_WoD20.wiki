@@ -44,7 +44,7 @@ This version is the beta of Spanish language
 ### Bug fixes
 - Fixed so you don't get a warning about sheet locked if you add damage to the sheet.
 
-
+# Beta Changelog
 ## Fix in 1.1.1
 ### Additions
 - Supports 9.268
