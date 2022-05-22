@@ -64,9 +64,6 @@ Power items with Gift type are only used by Werewolves.
 ### Rite
 Power items with Rite type are only used by Werewolves.
 
-### Rote
-Items that works as a template of a settings and spheres so you can easily and quickly cast a spell, only used by Mages.
-
 ### Discipline
 Are not used at this moment
 
@@ -78,6 +75,9 @@ Power item with Power type are a general Power that you can add to Creatures.
 
 ## Fetish
 Has not started yet.
+
+## Rote
+Items that works as a template of a settings and spheres so you can easily and quickly cast a spell, only used by Mages.
 
 ## Experience 
 The Experience item are best used by you create two types - one with the Gained Experience type and one with the Spent Experience type. You then add theses as character gain or spends experience. The Description field is the one that will be displayed at the sheet.\
