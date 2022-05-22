@@ -64,6 +64,9 @@ Power items with Gift type are only used by Werewolves.
 ### Rite
 Power items with Rite type are only used by Werewolves.
 
+### Rote
+Items that works as a template of a settings and spheres so you can easily and quickly cast a spell, only used by Mages.
+
 ### Discipline
 Are not used at this moment
 
