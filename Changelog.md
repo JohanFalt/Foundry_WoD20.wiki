@@ -1,5 +1,28 @@
 # Changelog
 
+## Fix in 1.4.0
+
+### Additions
+- Added sheet for Mage the Ascension 20th edition [#4](https://github.com/JohanFalt/Foundry_WoD20/issues/4), [#37](https://github.com/JohanFalt/Foundry_WoD20/issues/37), [#33](https://github.com/JohanFalt/Foundry_WoD20/issues/33), [#21](https://github.com/JohanFalt/Foundry_WoD20/issues/21)
+- Added [MtA] function to be able to use a Rote - new item - to cast a spell [#17](https://github.com/JohanFalt/Foundry_WoD20/issues/17) and [#22](https://github.com/JohanFalt/Foundry_WoD20/issues/22)
+- Added secondary abilites which are added under Settings on the Sheet [#40](https://github.com/JohanFalt/Foundry_WoD20/issues/40)
+- Added [WtA] icon to roll Frenzy [#32](https://github.com/JohanFalt/Foundry_WoD20/issues/32)
+- Added [WtA] new setting to set Frenzy bonus/penalties [#35](https://github.com/JohanFalt/Foundry_WoD20/issues/35)
+- Added [MtA] new setting to set i Actor has any permanent Paradox [#36](https://github.com/JohanFalt/Foundry_WoD20/issues/36)
+- Added [WtA] new item Fetish visible under Gear [#9](https://github.com/JohanFalt/Foundry_WoD20/issues/9) and [#26](https://github.com/JohanFalt/Foundry_WoD20/issues/26)
+
+### Changes
+- Altered fonts for Mortal and Werewolf sheets [#28](https://github.com/JohanFalt/Foundry_WoD20/issues/28)
+- Rearranged Settings adding a sub tab system to easier find things [#39](https://github.com/JohanFalt/Foundry_WoD20/issues/39)
+- Rearranging how rolling works to be able to handle more Sheet types [#23](https://github.com/JohanFalt/Foundry_WoD20/issues/23) and [#24](https://github.com/JohanFalt/Foundry_WoD20/issues/24)
+- Fixed so you can set unique image to item [#29](https://github.com/JohanFalt/Foundry_WoD20/issues/29)
+
+### Bug fixes
+- Fixed if so when checking for Specification it always check Attribute Value without Shift bonus [#38](https://github.com/JohanFalt/Foundry_WoD20/issues/38)
+- Fixed graphical problems if using Spanish [#14](https://github.com/JohanFalt/Foundry_WoD20/issues/14)
+- Fixed minor German errors [#27](https://github.com/JohanFalt/Foundry_WoD20/issues/27) and [#30](https://github.com/JohanFalt/Foundry_WoD20/issues/30)
+- Fixed so Spanish can be selected [#15](https://github.com/JohanFalt/Foundry_WoD20/issues/15)
+
 ## Fix in 1.3.0
 This version is the beta of Spanish language
 
