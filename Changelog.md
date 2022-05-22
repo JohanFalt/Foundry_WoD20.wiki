@@ -4,12 +4,12 @@
 
 ### Additions
 - Added sheet for Mage the Ascension 20th edition [#4](https://github.com/JohanFalt/Foundry_WoD20/issues/4), [#37](https://github.com/JohanFalt/Foundry_WoD20/issues/37), [#33](https://github.com/JohanFalt/Foundry_WoD20/issues/33), [#21](https://github.com/JohanFalt/Foundry_WoD20/issues/21)
-- Added [MtA] function to be able to use a Rote - new item - to cast a spell [#17](https://github.com/JohanFalt/Foundry_WoD20/issues/17) and [#22](https://github.com/JohanFalt/Foundry_WoD20/issues/22)
 - Added secondary abilites which are added under Settings on the Sheet [#40](https://github.com/JohanFalt/Foundry_WoD20/issues/40)
 - Added [WtA] icon to roll Frenzy [#32](https://github.com/JohanFalt/Foundry_WoD20/issues/32)
 - Added [WtA] new setting to set Frenzy bonus/penalties [#35](https://github.com/JohanFalt/Foundry_WoD20/issues/35)
-- Added [MtA] new setting to set i Actor has any permanent Paradox [#36](https://github.com/JohanFalt/Foundry_WoD20/issues/36)
 - Added [WtA] new item Fetish visible under Gear [#9](https://github.com/JohanFalt/Foundry_WoD20/issues/9) and [#26](https://github.com/JohanFalt/Foundry_WoD20/issues/26)
+- Added [MtA] function to be able to use a Rote - new item - to cast a spell [#17](https://github.com/JohanFalt/Foundry_WoD20/issues/17) and [#22](https://github.com/JohanFalt/Foundry_WoD20/issues/22)
+- Added [MtA] new setting to set i Actor has any permanent Paradox [#36](https://github.com/JohanFalt/Foundry_WoD20/issues/36)
 
 ### Changes
 - Altered fonts for Mortal and Werewolf sheets [#28](https://github.com/JohanFalt/Foundry_WoD20/issues/28)
