@@ -23,7 +23,7 @@ The way this sheet works is that you set what type of Fera you are to use under 
 - Gifts and Rites works just in the same way as with Werewolf.
 
 ## Mage
-Is under development. Planned release in version 1.4.
+Is DONE. Planned release in version 1.4.
 
 ## Creature
 Is DONE.
