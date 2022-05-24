@@ -11,6 +11,16 @@ Since they don't have any powers their sheet are quite simple. It has Bio, Core,
 ## Werewolf
 Is DONE.
 
+Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute.
+
+### Shapechange
+You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
+
+The total of the altered Attributes are written out beside each Attribute.
+
+### Gifts and Rites
+What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
+
 ## Changing Breed
 Is DONE.
 
@@ -18,7 +28,7 @@ This sheet is one collection of several different types depending on what specif
 
 The way this sheet works is that you set what type of Fera you are to use under the Bio section, then as you do the sheet adapts for the settings you decide on. Some Fera has different functionallities, especially with Renown and the bonus they get with Shapeshange and these will not be correct untill these as been selected. Before that the sheet might look odd. One typical for this is the Bastet.
 
-- Just as the Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapeshange, Notes and Settings.  
+- Just as the Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and Settings.  
 - Just as the Werewolf sheet the full values of the attributes are visible as numbers if your form gives the character bonus or penalties to attributes. - For simplicity the ikon that shows your form up in the right corner is the same for Changing Breeds and Werewolf.  
 - Gifts and Rites works just in the same way as with Werewolf.
 
@@ -28,7 +38,7 @@ Is DONE.
 ### Quinetessence and Paradox
 - To add Quintessence to the wheel you left click on the boxes.
 - To add temporary Paradox to the wheel you right click on the boxes.
-- To add permanent paradox to the wheel you go to the Settings tab, select Power and add the amount the character has.
+- To add permanent paradox to the wheel you go to the Settings section, select Power and add the amount the character has.
 
 ### Magic
 You can cast spells in three different ways.
