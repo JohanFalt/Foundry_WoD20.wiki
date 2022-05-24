@@ -23,7 +23,19 @@ The way this sheet works is that you set what type of Fera you are to use under 
 - Gifts and Rites works just in the same way as with Werewolf.
 
 ## Mage
-Is DONE. Planned release in version 1.4.
+Is DONE.
+
+### Quinetessence and Paradox
+- To add Quintessence to the wheel you left click on the boxes.
+- To add temporary Paradox to the wheel you right click on the boxes.
+- To add permanent paradox to the wheel you go to the Settings tab, select Power and add the amount the character has.
+
+### Magic
+You can cast spells in three different ways.
+
+- Use Arete by clicking on Arete itself.
+- Use the cast spell icon.
+- Create a Rote item and then drag it to the sheet. You cast the Rote itself by clicking its name.
 
 ## Creature
 Is DONE.
