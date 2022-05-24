@@ -1,17 +1,13 @@
 # Description of Sheets
-The system holds several different sheets. Those that are marked as DONE can still get added functionality they are just considered to be in a stage where they can be used with no real problem.
+The system holds several different sheets.
 
 ## Mortal
-Is DONE.
-
 A Mortal is anyone that aren't part of a supernatural [Spat](https://whitewolf.fandom.com/wiki/Splat) e.g a Werewolf or Vampire. They are normal people with no real supernatural powers. Kinfolks in Werewolf the Apocalypse are placed under Mortals.
 
 Since they don't have any powers their sheet are quite simple. It has Bio, Core, Combat, Gear, Notes and Settings.
 
 ## Werewolf
-Is DONE.
-
-- The Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and Settings.
+The Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and Settings.
 
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute.
 
@@ -24,8 +20,6 @@ The total of the altered Attributes are written out beside each Attribute.
 What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
 
 ## Changing Breed
-Is DONE.
-
 This sheet is one collection of several different types depending on what specific Fera you wish to set the sheet to. At the moment there are support for: Ajaba, Ananasi, Bastet, Corax, Gurahl, Kitsune, Mokole, Nagah, Nuwisha, Ratkin and Rokea.
 
 The way this sheet works is that you set what type of Fera you are to use under the Bio section, then as you do the sheet adapts for the settings you decide on. Some Fera has different functionallities, especially with Renown and the bonus they get with Shapeshange and these will not be correct untill these as been selected. Before that the sheet might look odd. One typical for this is the Bastet.
@@ -35,9 +29,7 @@ The way this sheet works is that you set what type of Fera you are to use under 
 - Gifts and Rites works just in the same way as with Werewolf.
 
 ## Mage
-Is DONE.
-
-- The Mage sheet it has Bio, Core, Combat, Magic, Combat, Gear, Notes and Settings.
+The Mage sheet it has Bio, Core, Combat, Magic, Combat, Gear, Notes and Settings.
 
 ### Quinetessence and Paradox
 - To add Quintessence to the wheel you left click on the boxes.
@@ -52,10 +44,8 @@ You can cast spells in three different ways.
 - Create a Rote item and then drag it to the sheet. You cast the Rote itself by clicking its name.
 
 ## Creature
-Is DONE.
 
 ## Spirit
-Is DONE.
 
 ## Vampire
 Is just added as a type of Sheet. It has not been implemented.
