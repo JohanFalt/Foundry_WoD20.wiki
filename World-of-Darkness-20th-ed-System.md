@@ -11,6 +11,8 @@ Since they don't have any powers their sheet are quite simple. It has Bio, Core,
 ## Werewolf
 Is DONE.
 
+- The Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and Settings.
+
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute.
 
 ### Shapechange
@@ -34,6 +36,8 @@ The way this sheet works is that you set what type of Fera you are to use under 
 
 ## Mage
 Is DONE.
+
+- The Mage sheet it has Bio, Core, Combat, Magic, Combat, Gear, Notes and Settings.
 
 ### Quinetessence and Paradox
 - To add Quintessence to the wheel you left click on the boxes.
