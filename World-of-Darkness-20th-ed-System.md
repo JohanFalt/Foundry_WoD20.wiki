@@ -122,7 +122,8 @@ Both Discipline and Discipline Path are the base power - Auspex, Dominate, and s
 
 But if you wish to be able to roll the different powers within the disciplines or path you need to create these as well as individual items.
 
-Example on how it can be organized in the Items of your World:\ 
+Example on how it can be organized in the Items of your World:
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
 
 ### Charm
