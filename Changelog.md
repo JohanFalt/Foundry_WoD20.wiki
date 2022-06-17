@@ -3,7 +3,7 @@
 ## Fix in 1.5.0
 
 ### Additions
-- Added sheet for Vampire the Masquerade 20th edition [#6]https://github.com/JohanFalt/Foundry_WoD20/issues/6), [#74]https://github.com/JohanFalt/Foundry_WoD20/issues/74), [#75]https://github.com/JohanFalt/Foundry_WoD20/issues/75), [#76]https://github.com/JohanFalt/Foundry_WoD20/issues/76), [#97]https://github.com/JohanFalt/Foundry_WoD20/issues/97), [#102]https://github.com/JohanFalt/Foundry_WoD20/issues/102), [#103]https://github.com/JohanFalt/Foundry_WoD20/issues/103), [#121]https://github.com/JohanFalt/Foundry_WoD20/issues/121), [#123]https://github.com/JohanFalt/Foundry_WoD20/issues/123)
+- Added sheet for Vampire the Masquerade 20th edition [#6](https://github.com/JohanFalt/Foundry_WoD20/issues/6), [#74](https://github.com/JohanFalt/Foundry_WoD20/issues/74), [#75](https://github.com/JohanFalt/Foundry_WoD20/issues/75), [#76](https://github.com/JohanFalt/Foundry_WoD20/issues/76), [#97](https://github.com/JohanFalt/Foundry_WoD20/issues/97), [#102](https://github.com/JohanFalt/Foundry_WoD20/issues/102), [#103](https://github.com/JohanFalt/Foundry_WoD20/issues/103), [#121](https://github.com/JohanFalt/Foundry_WoD20/issues/121), [#123](https://github.com/JohanFalt/Foundry_WoD20/issues/123)
 - Added Soak dice bonus under the Setting /Combat tab [#101]
 - Added Accuracy on Weapon item [#100]
 - [WtA] Added possible so you can see the Rage penalty on the sheet [#96]
