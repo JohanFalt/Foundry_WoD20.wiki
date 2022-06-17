@@ -19,8 +19,10 @@ The Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_notes.jpg" height="300px">
 
-
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_settings_attributes.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_settings_combat.jpg" height="300px">
 
 ### Shapechange
 You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
