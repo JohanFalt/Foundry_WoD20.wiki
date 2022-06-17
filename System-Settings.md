@@ -5,6 +5,7 @@ The system itself has a few System Settings that is possible for the Storyteller
 - How rolls of Advantage Attributes are handled.
 - How to handle 1s in Rolls.
 - If you wish to use some of the features from 5th ed.
+- Set how much of the sheet an observer can see.
 
 ## Advantage Attributes
 The Advantage Attributes are Willpower, Rage and Gnosis. If this setting is checked then all rolls made by these are calculated from the Attribute's permanent value.\
@@ -20,3 +21,6 @@ This is not as big setting as it looks at first glance. Instead if it is set at 
 - Permanent Willpower is calculated by the sum of Composure and Resolve.
 
 If it is set to 20th edition, which is default of the System then you go by the rules in the book.
+
+## Observer view permission
+The default setting is that an observer can see the entire sheet. This can then be changed to only be able to see the Bio tab.
