@@ -13,6 +13,10 @@ Since they don't have any powers their sheet are quite simple. It has Bio, Core,
 ## Werewolf
 The Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and Settings.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="300px" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="300px" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" width="300px" height="300px">
+
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
 
 ### Shapechange
