@@ -1,5 +1,16 @@
 # Changelog
 
+## Fix in 1.5.0
+
+### Additions
+- Added sheet for Vampire the Masquerade 20th edition [#6], [#74], [#75], [#76], [#97], [#102], [#103], [#121], [#123]
+- New design Roll Design [#77], [#78], [#79], [#80], [#81], [#90], [#91], [#92], [#95], [#117]
+- Improved the update World function [#94]
+
+### Changes
+
+### Bug fixes
+
 ## Fix in 1.4.0
 
 ### Additions
