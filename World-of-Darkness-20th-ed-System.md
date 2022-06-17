@@ -63,6 +63,8 @@ You can cast spells in three different ways.
 - Use the cast spell icon.
 - Create a Rote item and then drag it to the sheet. You cast the Rote itself by clicking its name.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_dialog_casting.jpg" height="300px">
+
 ## Creature
 
 ## Spirit
