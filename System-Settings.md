@@ -1,4 +1,4 @@
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_rules.jpg" width="300px" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_rules.jpg" width="600px" height="600px">
 
 The system itself has a few System Settings that is possible for the Storyteller to alter the rules used within the System. These settings are:
 
