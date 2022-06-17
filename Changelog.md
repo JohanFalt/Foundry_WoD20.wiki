@@ -12,26 +12,26 @@
 - [MtA] Added Sphere specialty [#61](https://github.com/JohanFalt/Foundry_WoD20/issues/61)
 - [MtA] Added Sphere affinity [#56](https://github.com/JohanFalt/Foundry_WoD20/issues/56)
 - New design Roll Design [#77](https://github.com/JohanFalt/Foundry_WoD20/issues/77), [#78](https://github.com/JohanFalt/Foundry_WoD20/issues/78), [#79](https://github.com/JohanFalt/Foundry_WoD20/issues/79), [#80](https://github.com/JohanFalt/Foundry_WoD20/issues/80), [#81](https://github.com/JohanFalt/Foundry_WoD20/issues/81), [#90](https://github.com/JohanFalt/Foundry_WoD20/issues/90), [#91](https://github.com/JohanFalt/Foundry_WoD20/issues/91), [#92](https://github.com/JohanFalt/Foundry_WoD20/issues/92), [#95](https://github.com/JohanFalt/Foundry_WoD20/issues/95), [#117](https://github.com/JohanFalt/Foundry_WoD20/issues/117)
-- Improved the design to handle values of +5 [#82](https://github.com/JohanFalt/Foundry_WoD20/issues/82)
+- Improved the design to handle values of +6 [#82](https://github.com/JohanFalt/Foundry_WoD20/issues/82)
 - Improved the update World function [#94](https://github.com/JohanFalt/Foundry_WoD20/issues/94)
 - New World Setting where you can set that an Observer only can see the Bio tab [#12](https://github.com/JohanFalt/Foundry_WoD20/issues/12)
 - Item's default image is patched as World starts [#108](https://github.com/JohanFalt/Foundry_WoD20/issues/108)
 
 ### Changes
-- Redesigned the different Power tabs [#107]
-- Improved the design of the World Setting dialog [#116]
+- Redesigned the different Power tabs [#107](https://github.com/JohanFalt/Foundry_WoD20/issues/107)
+- Improved the design of the World Setting dialog [#116](https://github.com/JohanFalt/Foundry_WoD20/issues/116)
 - Divided the Settings tab into sections so it will be easier to find things
-- Abilities are sorted in alphabetic order regardless of language [#70]
-- All item lists are now sorted [#10]
+- Abilities are sorted in alphabetic order regardless of language [#70](https://github.com/JohanFalt/Foundry_WoD20/issues/70)
+- All item lists are now sorted [#10](https://github.com/JohanFalt/Foundry_WoD20/issues/10)
 
 ### Bug fixes
-- Fixed graphical problem with the design of the Spirit Charm list [#122]
-- Fixed so a Soak or Damage roll can't botch [#118]
-- Fixed so 1's is counted in Soak and Damage rolls [#113], [#115]
-- Fixed errors in the Spanish language [#45], [#83]
-- Fixed errors in the German language [#54]
-- Fixed problems with the default Item images [#48], [#47], [#72]
-- Fixed pointer problems [#53], [#73]
+- Fixed graphical problem with the design of the Spirit Charm list [#122](https://github.com/JohanFalt/Foundry_WoD20/issues/122)
+- Fixed so a Soak or Damage roll can't botch [#118](https://github.com/JohanFalt/Foundry_WoD20/issues/118)
+- Fixed so 1's is counted in Soak and Damage rolls [#113](https://github.com/JohanFalt/Foundry_WoD20/issues/113), [#115](https://github.com/JohanFalt/Foundry_WoD20/issues/115)
+- Fixed errors in the Spanish language [#45](https://github.com/JohanFalt/Foundry_WoD20/issues/45), [#83](https://github.com/JohanFalt/Foundry_WoD20/issues/83)
+- Fixed errors in the German language [#54](https://github.com/JohanFalt/Foundry_WoD20/issues/54)
+- Fixed problems with the default Item images [#48](https://github.com/JohanFalt/Foundry_WoD20/issues/48), [#47](https://github.com/JohanFalt/Foundry_WoD20/issues/47), [#72](https://github.com/JohanFalt/Foundry_WoD20/issues/72)
+- Fixed pointer problems [#53](https://github.com/JohanFalt/Foundry_WoD20/issues/53), [#73](https://github.com/JohanFalt/Foundry_WoD20/issues/73)
 - Fixed a number of smaller graphical problems
 
 ## Fix in 1.4.0
