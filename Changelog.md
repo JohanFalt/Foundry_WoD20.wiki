@@ -4,18 +4,18 @@
 
 ### Additions
 - Added sheet for Vampire the Masquerade 20th edition [#6](https://github.com/JohanFalt/Foundry_WoD20/issues/6), [#74](https://github.com/JohanFalt/Foundry_WoD20/issues/74), [#75](https://github.com/JohanFalt/Foundry_WoD20/issues/75), [#76](https://github.com/JohanFalt/Foundry_WoD20/issues/76), [#97](https://github.com/JohanFalt/Foundry_WoD20/issues/97), [#102](https://github.com/JohanFalt/Foundry_WoD20/issues/102), [#103](https://github.com/JohanFalt/Foundry_WoD20/issues/103), [#121](https://github.com/JohanFalt/Foundry_WoD20/issues/121), [#123](https://github.com/JohanFalt/Foundry_WoD20/issues/123)
-- Added Soak dice bonus under the Setting /Combat tab [#101]
-- Added Accuracy on Weapon item [#100]
-- [WtA] Added possible so you can see the Rage penalty on the sheet [#96]
-- Added possible so you can see the Wound penalty on the sheet [#85]
-- Added possibility to add automatic bonus dices to Power Items [#64]
-- [MtA] Added Sphere specialty [#61]
-- [MtA] Added Sphere affinity [#56]
-- New design Roll Design [#77], [#78], [#79], [#80], [#81], [#90], [#91], [#92], [#95], [#117]
-- Improved the design to handle values of +5 [#82]
-- Improved the update World function [#94]
-- New World Setting where you can set that an Observer only can see the Bio tab [#12]
-- Item's default image is patched as World starts [#108]
+- Added Soak dice bonus under the Setting /Combat tab [#101](https://github.com/JohanFalt/Foundry_WoD20/issues/101)
+- Added Accuracy on Weapon item [#100](https://github.com/JohanFalt/Foundry_WoD20/issues/100)
+- [WtA] Added possible so you can see the Rage penalty on the sheet [#96](https://github.com/JohanFalt/Foundry_WoD20/issues/96)
+- Added possible so you can see the Wound penalty on the sheet [#85](https://github.com/JohanFalt/Foundry_WoD20/issues/85)
+- Added possibility to add automatic bonus dices to Power Items [#64](https://github.com/JohanFalt/Foundry_WoD20/issues/64)
+- [MtA] Added Sphere specialty [#61](https://github.com/JohanFalt/Foundry_WoD20/issues/61)
+- [MtA] Added Sphere affinity [#56](https://github.com/JohanFalt/Foundry_WoD20/issues/56)
+- New design Roll Design [#77](https://github.com/JohanFalt/Foundry_WoD20/issues/77), [#78](https://github.com/JohanFalt/Foundry_WoD20/issues/78), [#79](https://github.com/JohanFalt/Foundry_WoD20/issues/79), [#80](https://github.com/JohanFalt/Foundry_WoD20/issues/80), [#81](https://github.com/JohanFalt/Foundry_WoD20/issues/81), [#90](https://github.com/JohanFalt/Foundry_WoD20/issues/90), [#91](https://github.com/JohanFalt/Foundry_WoD20/issues/91), [#92](https://github.com/JohanFalt/Foundry_WoD20/issues/92), [#95](https://github.com/JohanFalt/Foundry_WoD20/issues/95), [#117](https://github.com/JohanFalt/Foundry_WoD20/issues/117)
+- Improved the design to handle values of +5 [#82](https://github.com/JohanFalt/Foundry_WoD20/issues/82)
+- Improved the update World function [#94](https://github.com/JohanFalt/Foundry_WoD20/issues/94)
+- New World Setting where you can set that an Observer only can see the Bio tab [#12](https://github.com/JohanFalt/Foundry_WoD20/issues/12)
+- Item's default image is patched as World starts [#108](https://github.com/JohanFalt/Foundry_WoD20/issues/108)
 
 ### Changes
 - Redesigned the different Power tabs [#107]
