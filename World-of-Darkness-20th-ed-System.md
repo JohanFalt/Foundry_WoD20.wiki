@@ -17,8 +17,6 @@ The Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" height="300px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" height="300px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_notes.jpg" height="300px">
 
 
@@ -27,10 +25,14 @@ Do remember that a Werewolf automatically has a social penalty to all Social rol
 ### Shapechange
 You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" height="300px">
+
 The total of the altered Attributes are written out beside each Attribute.
 
 ### Gifts and Rites
 What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" height="300px">
 
 ## Changing Breed
 This sheet is one collection of several different types depending on what specific Fera you wish to set the sheet to. At the moment there are support for: Ajaba, Ananasi, Bastet, Corax, Gurahl, Kitsune, Mokole, Nagah, Nuwisha, Ratkin and Rokea.
