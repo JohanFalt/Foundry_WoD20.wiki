@@ -4,12 +4,21 @@
 
 ### Additions
 - Added sheet for Vampire the Masquerade 20th edition [#6], [#74], [#75], [#76], [#97], [#102], [#103], [#121], [#123]
+- Added Soak dice bonus under the Setting /Combat tab [#101]
+- Added Accuracy on Weapon item [#100]
 - New design Roll Design [#77], [#78], [#79], [#80], [#81], [#90], [#91], [#92], [#95], [#117]
 - Improved the update World function [#94]
+- New World Setting where you can set that an Observer only can see the Bio tab [#12]
+- Item's default image is patched as World starts [#108]
 
 ### Changes
+- Redesigned the different Power tabs [#107]
+- Improved the design of the World Setting dialog [#116]
 
 ### Bug fixes
+- Fixed graphical problem with the design of the Spirit Charm list [#122]
+- Fixed so a Soak or Damage roll can't botch [#118]
+- Fixed so 1's is counted in Soak and Damage rolls [#113], [#115]
 
 ## Fix in 1.4.0
 
