@@ -56,6 +56,8 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Notes and Settings.
 - To add temporary Paradox to the wheel you right click on the boxes.
 - To add permanent paradox to the wheel you go to the Settings section, select Power and add the amount the character has.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_power.jpg" height="300px">
+
 ### Magic
 You can cast spells in three different ways.
 
