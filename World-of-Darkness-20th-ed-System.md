@@ -78,6 +78,8 @@ The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Setting
 
 ### Disciplines, Paths and Rituals
 
+See [Item](https://github.com/JohanFalt/Foundry_WoD20/wiki/World-of-Darkness-20th-ed-System#discipline-and-paths).
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" height="300px">
 
 ## Creature
