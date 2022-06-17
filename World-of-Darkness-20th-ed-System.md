@@ -161,6 +161,8 @@ Item only used by Werewolves and Changing Breeds.
 ## Rote
 Items that works as a template of a settings and spheres so you can easily and quickly cast a spell, only used by Mages.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_rote.jpg" height="300px">
+
 ## Experience 
 The Experience item are best used by you create two types - one with the Gained Experience type and one with the Spent Experience type. You then add theses as character gain or spends experience. The Description field is the one that will be displayed at the sheet.\
 If you are like me and what to be able to follow the award and spending of experience on the sheet you just add these for each time you gain or spends experience points. Or you can just update the two you have added.\
