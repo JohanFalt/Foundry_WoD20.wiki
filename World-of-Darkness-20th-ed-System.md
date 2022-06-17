@@ -6,9 +6,9 @@ A Mortal is anyone that aren't part of a supernatural [Spat](https://whitewolf.f
 
 Since they don't have any powers their sheet are quite simple. It has Bio, Core, Combat, Gear, Notes and Settings.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_core.jpg" width="300px" height="300px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_combat.jpg" width="300px" height="300px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_notes.jpg" width="300px" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_core.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_combat.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_notes.jpg" height="300px">
 
 ## Werewolf
 The Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and Settings.
