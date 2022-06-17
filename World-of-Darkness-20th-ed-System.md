@@ -135,6 +135,9 @@ Example on how it can be organized in the Items of your World:
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
 
+### Ritual
+Power items with Ritual type are only used by Vampires.
+
 ### Charm
 Power items with Charm type are only used by Spirits.
 
