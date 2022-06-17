@@ -44,7 +44,7 @@ The way this sheet works is that you set what type of Fera you are to use under 
 - Gifts and Rites works just in the same way as with Werewolf.
 
 ## Mage
-The Mage sheet it has Bio, Core, Combat, Magic, Combat, Gear, Notes and Settings.
+The Mage sheet it has Bio, Core, Magic, Combat, Gear, Notes and Settings.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_bio.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_core.jpg" height="300px">
@@ -66,7 +66,12 @@ You can cast spells in three different ways.
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_dialog_casting.jpg" height="300px">
 
 ## Vampire
-Is just added as a type of Sheet. It has not been implemented.
+The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Settings.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_combat.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" height="300px">
 
 ## Creature
 
