@@ -65,13 +65,12 @@ You can cast spells in three different ways.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_dialog_casting.jpg" height="300px">
 
-## Creature
-
-## Spirit
-
 ## Vampire
 Is just added as a type of Sheet. It has not been implemented.
 
+## Creature
+
+## Spirit
 
 # Description of Items
 All sheets uses Items for any dynamic addition to your character. If that is powers you have, merits, experience points you have you. How to organize this is a bit up to the Storyteller. In my case I have created each item I use in my World and if a character gets a new weapon I drag that item to the sheet and it is automatically added to its list. 
