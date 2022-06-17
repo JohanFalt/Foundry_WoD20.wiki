@@ -73,6 +73,14 @@ The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Setting
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_combat.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" height="300px">
 
+### Disciplines
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
+
+### Paths
+
+### Rituals
+
 ## Creature
 
 ## Spirit
