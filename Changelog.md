@@ -6,8 +6,11 @@
 - Added sheet for Vampire the Masquerade 20th edition [#6], [#74], [#75], [#76], [#97], [#102], [#103], [#121], [#123]
 - Added Soak dice bonus under the Setting /Combat tab [#101]
 - Added Accuracy on Weapon item [#100]
-- Added possible so you can see the Rage penalty on the sheet [#96]
+- [WtA] Added possible so you can see the Rage penalty on the sheet [#96]
 - Added possible so you can see the Wound penalty on the sheet [#85]
+- Added possibility to add automatic bonus dices to Power Items [#64]
+- [MtA] Added Sphere specialty [#61]
+- [MtA] Added Sphere affinity [#56]
 - New design Roll Design [#77], [#78], [#79], [#80], [#81], [#90], [#91], [#92], [#95], [#117]
 - Improved the design to handle values of +5 [#82]
 - Improved the update World function [#94]
@@ -18,13 +21,18 @@
 - Redesigned the different Power tabs [#107]
 - Improved the design of the World Setting dialog [#116]
 - Divided the Settings tab into sections so it will be easier to find things
+- Abilities are sorted in alphabetic order regardless of language [#70]
+- All item lists are now sorted [#10]
 
 ### Bug fixes
 - Fixed graphical problem with the design of the Spirit Charm list [#122]
 - Fixed so a Soak or Damage roll can't botch [#118]
 - Fixed so 1's is counted in Soak and Damage rolls [#113], [#115]
 - Fixed errors in the Spanish language [#45], [#83]
+- Fixed errors in the German language [#54]
 - Fixed problems with the default Item images [#48], [#47], [#72]
+- Fixed pointer problems [#53], [#73]
+- Fixed a number of smaller graphical problems
 
 ## Fix in 1.4.0
 
