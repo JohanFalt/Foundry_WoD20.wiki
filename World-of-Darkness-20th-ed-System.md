@@ -12,7 +12,7 @@ Since they don't have any powers their sheet are quite simple. It has Bio, Core,
 ## Werewolf
 The Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and Settings.
 
-Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute.
+Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
 
 ### Shapechange
 You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
