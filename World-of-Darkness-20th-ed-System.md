@@ -46,6 +46,11 @@ The way this sheet works is that you set what type of Fera you are to use under 
 ## Mage
 The Mage sheet it has Bio, Core, Combat, Magic, Combat, Gear, Notes and Settings.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_bio.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_core.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_combat.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_magic.jpg" height="300px">
+
 ### Quinetessence and Paradox
 - To add Quintessence to the wheel you left click on the boxes.
 - To add temporary Paradox to the wheel you right click on the boxes.
