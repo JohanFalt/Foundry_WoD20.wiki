@@ -52,9 +52,9 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Notes and Settings.
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_magic.jpg" height="300px">
 
 ### Quinetessence and Paradox
-- To add Quintessence to the wheel you left click on the boxes.
-- To add temporary Paradox to the wheel you right click on the boxes.
-- To add permanent paradox to the wheel you go to the Settings section, select Power and add the amount the character has.
+- To add Quintessence to the wheel you left click on the boxes. Quintessence is marked as a Prime symbol in the wheel.
+- To add temporary Paradox to the wheel you right click on the boxes. Temporary Paradox is marked as a black X in the wheel.
+- To add permanent paradox to the wheel you go to the Settings section, select Power and add the amount the character has. Permanent Paradox is marked as a red X in the wheel and can only be removed in the Setting section.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_power.jpg" height="300px">
 
