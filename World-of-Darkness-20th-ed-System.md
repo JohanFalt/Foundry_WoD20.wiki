@@ -75,8 +75,6 @@ The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Setting
 
 ### Disciplines
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
-
 ### Paths
 
 ### Rituals
@@ -114,8 +112,18 @@ Power items with Gift type are only used by Werewolves.
 ### Rite
 Power items with Rite type are only used by Werewolves.
 
-### Discipline
-Are not used at this moment
+### Discipline and Paths
+To solve handling of Disciplines and Paths in Vampire the Masquerade these two were separated into two different units.
+
+- Discipline and Discipline Power type
+- Discipline Path and Discipline Path Power type
+
+Both Discipline and Discipline Path are the base power - Auspex, Dominate, and so on. The Discipline Path is base path power - Path of Blood, Lure of Flames, and so on. As you add such items to the vampire sheet you can set what level you have on that power. You can't roll it, as it only works as a marking that you have that discipline of path, and for some this might fully be enough.
+
+But if you wish to be able to roll the different powers within the disciplines or path you need to create these as well as individual items.
+
+Example on how it can be organized in the Items of your World:\ 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
 
 ### Charm
 Power items with Charm type are only used by Spirits.
