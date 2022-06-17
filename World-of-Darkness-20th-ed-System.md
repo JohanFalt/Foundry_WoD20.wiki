@@ -156,7 +156,7 @@ Power items with Charm type are only used by Spirits.
 Power item with Power type are a general Power that you can add to Creatures.
 
 ## Fetish
-Has not started yet.
+Item only used by Werewolves and Changing Breeds.
 
 ## Rote
 Items that works as a template of a settings and spheres so you can easily and quickly cast a spell, only used by Mages.
