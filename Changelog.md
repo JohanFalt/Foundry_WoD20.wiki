@@ -1,5 +1,22 @@
 # Changelog
 
+## Fix in 1.6.0
+
+### General Additions
+### WtA Additions
+### VtM Additions
+### MtA Additions
+
+### General Changes
+### WtA Changes
+### VtM Changes
+### MtA Changes
+
+### General Bug fixes
+### WtA Bug fixes
+### VtM Bug fixes
+### MtA Bug fixes
+
 ## Fix in 1.5.0
 
 ### Additions
