@@ -26,10 +26,11 @@
 - Added Paradigm, Practice and Instruments in Magic tab [#167](https://github.com/JohanFalt/Foundry_WoD20/issues/167), [#181](https://github.com/JohanFalt/Foundry_WoD20/issues/181)
 - Added Extended Roll setting both in Rote casting and normal casting [#185](https://github.com/JohanFalt/Foundry_WoD20/issues/185)
 - The Creature sheet now supports Constructs and Familiars [#170](https://github.com/JohanFalt/Foundry_WoD20/issues/170)
+- The Ability Technology is now presented under Skills [#125](https://github.com/JohanFalt/Foundry_WoD20/issues/125)
 
 ### General Changes
-- Cleaned up the graphics of the sheets [#111](https://github.com/JohanFalt/Foundry_WoD20/issues/111), [#153](https://github.com/JohanFalt/Foundry_WoD20/issues/153), [#157](https://github.com/JohanFalt/Foundry_WoD20/issues/157)
-- Cleaned the graphics of all the rolls making them easier to use [#152](https://github.com/JohanFalt/Foundry_WoD20/issues/152), [#183](https://github.com/JohanFalt/Foundry_WoD20/issues/183)
+- Cleaned up the graphics of the sheets [#111](https://github.com/JohanFalt/Foundry_WoD20/issues/111), [#135](https://github.com/JohanFalt/Foundry_WoD20/issues/135), [#143](https://github.com/JohanFalt/Foundry_WoD20/issues/143), [#147](https://github.com/JohanFalt/Foundry_WoD20/issues/147), [#153](https://github.com/JohanFalt/Foundry_WoD20/issues/153), [#157](https://github.com/JohanFalt/Foundry_WoD20/issues/157), [#159](https://github.com/JohanFalt/Foundry_WoD20/issues/159)
+- Cleaned the graphics of all the rolls making them easier to use [#150](https://github.com/JohanFalt/Foundry_WoD20/issues/150), [#152](https://github.com/JohanFalt/Foundry_WoD20/issues/152), [#183](https://github.com/JohanFalt/Foundry_WoD20/issues/183)
 - It is possible to turn off the special Sheet fonts, both on System Setting level and on sheet level [#134](https://github.com/JohanFalt/Foundry_WoD20/issues/134)
 - Cleaned the CSS making it easier to organize [#203](https://github.com/JohanFalt/Foundry_WoD20/issues/203)
 - The setting of World Anvil is now a field you can add or hide in the System Settings [#137](https://github.com/JohanFalt/Foundry_WoD20/issues/137)
@@ -39,7 +40,7 @@
 - Temporary Rage can now be higher than permanent (with a warning) [#186](https://github.com/JohanFalt/Foundry_WoD20/issues/186)
 
 ### VtM Changes
-- Clan is no longer selected but written [#129](https://github.com/JohanFalt/Foundry_WoD20/issues/129)
+- Clan is no longer selected but written [#128](https://github.com/JohanFalt/Foundry_WoD20/issues/128), [#129](https://github.com/JohanFalt/Foundry_WoD20/issues/129)
 ### MtA Changes
 
 ### General Bug fixes
@@ -51,11 +52,13 @@
 - Fixed so when you shift generation the change it does on the sheet is always done [#208](https://github.com/JohanFalt/Foundry_WoD20/issues/208)
 - Fixed a problem where clan, sect and Path resetted from their set values [#199](https://github.com/JohanFalt/Foundry_WoD20/issues/199)
 - Fixed so the value of Bearing is correct if Path is 10 [#172](https://github.com/JohanFalt/Foundry_WoD20/issues/172)
+- Cannot clear blood pool [#144](https://github.com/JohanFalt/Foundry_WoD20/issues/144)
 
 ### MtA Bug fixes
 - Fixed a graphical error of the Quintessence Wheel that made it not round at some situations [#206](https://github.com/JohanFalt/Foundry_WoD20/issues/206)
 - A Rote set to use Intruments didn't set the setting when rolled [#194](https://github.com/JohanFalt/Foundry_WoD20/issues/194), [#195](https://github.com/JohanFalt/Foundry_WoD20/issues/195)
 - When casting general spell you got no warning that no casting type was selected [#149](https://github.com/JohanFalt/Foundry_WoD20/issues/149)
+- Affinity no longer clears when unlocking sheet [#130](https://github.com/JohanFalt/Foundry_WoD20/issues/130)
 
 ## Fix in 1.5.0
 
