@@ -47,7 +47,6 @@
 - The total values of attributes are secured and always calculated [#198](https://github.com/JohanFalt/Foundry_WoD20/issues/198)
 - A new installation of the System will not see all changes done since System creation [#165](https://github.com/JohanFalt/Foundry_WoD20/issues/165)
 
-### WtA Bug fixes
 ### VtM Bug fixes
 - Fixed so when you shift generation the change it does on the sheet is always done [#208](https://github.com/JohanFalt/Foundry_WoD20/issues/208)
 - Fixed a problem where clan, sect and Path resetted from their set values [#199](https://github.com/JohanFalt/Foundry_WoD20/issues/199)
