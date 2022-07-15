@@ -41,7 +41,6 @@
 
 ### VtM Changes
 - Clan is no longer selected but written [#128](https://github.com/JohanFalt/Foundry_WoD20/issues/128), [#129](https://github.com/JohanFalt/Foundry_WoD20/issues/129)
-### MtA Changes
 
 ### General Bug fixes
 - The total values of attributes are secured and always calculated [#198](https://github.com/JohanFalt/Foundry_WoD20/issues/198)
