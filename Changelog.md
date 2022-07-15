@@ -3,19 +3,42 @@
 ## Fix in 1.6.0
 
 ### General Additions
+- Updated German
+- Added an "Add"-button to add backgrounds, mertis, flaws and blood bounds to the sheet [#202](https://github.com/JohanFalt/Foundry_WoD20/issues/202)
+- Added Derangement to Bio [#99](https://github.com/JohanFalt/Foundry_WoD20/issues/99)
+- Added more Second Abilities [#191](https://github.com/JohanFalt/Foundry_WoD20/issues/191)
+- The sheets now handle resizing and their width/height reacts to the size of Foundry [#209](https://github.com/JohanFalt/Foundry_WoD20/issues/209)
+
 ### WtA Additions
+- Added Bunyip, Croatan and White Howler as tribes [#196](https://github.com/JohanFalt/Foundry_WoD20/issues/196)
+
 ### VtM Additions
+- Added possibility to list Blood Bounds or Vinculums under Info tab [#98](https://github.com/JohanFalt/Foundry_WoD20/issues/98)
+
 ### MtA Additions
+- Added Paradigm, Practice and Instruments in Magic tab [#167](https://github.com/JohanFalt/Foundry_WoD20/issues/167)
+- Added Extended Roll setting both in Rote casting and normal casting [#185](https://github.com/JohanFalt/Foundry_WoD20/issues/185)
 
 ### General Changes
+- Cleaned up the graphics of the sheets [#111](https://github.com/JohanFalt/Foundry_WoD20/issues/111)
+- Cleaned the graphics of all the rolls making them easier to use [#183](https://github.com/JohanFalt/Foundry_WoD20/issues/183)
+- Cleaned the CSS making it easier to organize [#203](https://github.com/JohanFalt/Foundry_WoD20/issues/203)
+
 ### WtA Changes
 ### VtM Changes
 ### MtA Changes
 
 ### General Bug fixes
+- The total values of attributes are secured and always calculated [#198](https://github.com/JohanFalt/Foundry_WoD20/issues/198)
+
 ### WtA Bug fixes
 ### VtM Bug fixes
+- Fixed so when you shift generation the change it does on the sheet is always done [#208](https://github.com/JohanFalt/Foundry_WoD20/issues/208)
+- Fixed a problem where clan, sect and Path resetted from their set values [#199](https://github.com/JohanFalt/Foundry_WoD20/issues/199)
+
 ### MtA Bug fixes
+- Fixed a graphical error of the Quintessence Wheel that made it not round at some situations [#206](https://github.com/JohanFalt/Foundry_WoD20/issues/206)
+- A Rote set to use Intruments didn't set the setting when rolled [#194](https://github.com/JohanFalt/Foundry_WoD20/issues/194), [#195](https://github.com/JohanFalt/Foundry_WoD20/issues/195)
 
 ## Fix in 1.5.0
 
