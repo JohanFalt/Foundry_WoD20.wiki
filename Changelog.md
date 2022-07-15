@@ -6,13 +6,17 @@
 - Updated German
 - Added an "Add"-button to add backgrounds, mertis, flaws and blood bounds to the sheet [#202](https://github.com/JohanFalt/Foundry_WoD20/issues/202)
 - Added Derangement to Bio [#99](https://github.com/JohanFalt/Foundry_WoD20/issues/99)
-- Added more Second Abilities [#191](https://github.com/JohanFalt/Foundry_WoD20/issues/191)
+- Added more Second Abilities [#162](https://github.com/JohanFalt/Foundry_WoD20/issues/162), [#191](https://github.com/JohanFalt/Foundry_WoD20/issues/191)
 - The sheets now handle resizing and their width/height reacts to the size of Foundry [#132](https://github.com/JohanFalt/Foundry_WoD20/issues/132), [#209](https://github.com/JohanFalt/Foundry_WoD20/issues/209)
 - You can now see the calculated Initiative under the Initiative button [#184](https://github.com/JohanFalt/Foundry_WoD20/issues/184)
 - You can now set on the Creature sheet which advantages that are to be used under the sheet's settings [#182](https://github.com/JohanFalt/Foundry_WoD20/issues/182)
+- Added difficulty and summery result in the chat when rolling Soak [#114](https://github.com/JohanFalt/Foundry_WoD20/issues/114)
+- Showing base Attribute in the chat when rolling Initiative [#112](https://github.com/JohanFalt/Foundry_WoD20/issues/112)
+- Spirits can now have Gifts [#71](https://github.com/JohanFalt/Foundry_WoD20/issues/71)
 
 ### WtA Additions
 - Added Bunyip, Croatan and White Howler as tribes [#196](https://github.com/JohanFalt/Foundry_WoD20/issues/196)
+- Added support for Rank 6 [#69](https://github.com/JohanFalt/Foundry_WoD20/issues/69)
 
 ### VtM Additions
 - Added possibility to list Blood Bounds or Vinculums under Info tab [#98](https://github.com/JohanFalt/Foundry_WoD20/issues/98)
@@ -24,8 +28,8 @@
 - The Creature sheet now supports Constructs and Familiars [#170](https://github.com/JohanFalt/Foundry_WoD20/issues/170)
 
 ### General Changes
-- Cleaned up the graphics of the sheets [#111](https://github.com/JohanFalt/Foundry_WoD20/issues/111)
-- Cleaned the graphics of all the rolls making them easier to use [#183](https://github.com/JohanFalt/Foundry_WoD20/issues/183)
+- Cleaned up the graphics of the sheets [#111](https://github.com/JohanFalt/Foundry_WoD20/issues/111), [#153](https://github.com/JohanFalt/Foundry_WoD20/issues/153), [#157](https://github.com/JohanFalt/Foundry_WoD20/issues/157)
+- Cleaned the graphics of all the rolls making them easier to use [#152](https://github.com/JohanFalt/Foundry_WoD20/issues/152), [#183](https://github.com/JohanFalt/Foundry_WoD20/issues/183)
 - It is possible to turn off the special Sheet fonts, both on System Setting level and on sheet level [#134](https://github.com/JohanFalt/Foundry_WoD20/issues/134)
 - Cleaned the CSS making it easier to organize [#203](https://github.com/JohanFalt/Foundry_WoD20/issues/203)
 - The setting of World Anvil is now a field you can add or hide in the System Settings [#137](https://github.com/JohanFalt/Foundry_WoD20/issues/137)
@@ -33,11 +37,14 @@
 
 ### WtA Changes
 - Temporary Rage can now be higher than permanent (with a warning) [#186](https://github.com/JohanFalt/Foundry_WoD20/issues/186)
+
 ### VtM Changes
+- Clan is no longer selected but written [#129](https://github.com/JohanFalt/Foundry_WoD20/issues/129)
 ### MtA Changes
 
 ### General Bug fixes
 - The total values of attributes are secured and always calculated [#198](https://github.com/JohanFalt/Foundry_WoD20/issues/198)
+- A new installation of the System will not see all changes done since System creation [#165](https://github.com/JohanFalt/Foundry_WoD20/issues/165)
 
 ### WtA Bug fixes
 ### VtM Bug fixes
@@ -48,6 +55,7 @@
 ### MtA Bug fixes
 - Fixed a graphical error of the Quintessence Wheel that made it not round at some situations [#206](https://github.com/JohanFalt/Foundry_WoD20/issues/206)
 - A Rote set to use Intruments didn't set the setting when rolled [#194](https://github.com/JohanFalt/Foundry_WoD20/issues/194), [#195](https://github.com/JohanFalt/Foundry_WoD20/issues/195)
+- When casting general spell you got no warning that no casting type was selected [#149](https://github.com/JohanFalt/Foundry_WoD20/issues/149)
 
 ## Fix in 1.5.0
 
