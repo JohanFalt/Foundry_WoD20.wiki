@@ -7,24 +7,32 @@
 - Added an "Add"-button to add backgrounds, mertis, flaws and blood bounds to the sheet [#202](https://github.com/JohanFalt/Foundry_WoD20/issues/202)
 - Added Derangement to Bio [#99](https://github.com/JohanFalt/Foundry_WoD20/issues/99)
 - Added more Second Abilities [#191](https://github.com/JohanFalt/Foundry_WoD20/issues/191)
-- The sheets now handle resizing and their width/height reacts to the size of Foundry [#209](https://github.com/JohanFalt/Foundry_WoD20/issues/209)
+- The sheets now handle resizing and their width/height reacts to the size of Foundry [#132](https://github.com/JohanFalt/Foundry_WoD20/issues/132), [#209](https://github.com/JohanFalt/Foundry_WoD20/issues/209)
+- You can now see the calculated Initiative under the Initiative button [#184](https://github.com/JohanFalt/Foundry_WoD20/issues/184)
+- You can now set on the Creature sheet which advantages that are to be used under the sheet's settings [#182](https://github.com/JohanFalt/Foundry_WoD20/issues/182)
 
 ### WtA Additions
 - Added Bunyip, Croatan and White Howler as tribes [#196](https://github.com/JohanFalt/Foundry_WoD20/issues/196)
 
 ### VtM Additions
 - Added possibility to list Blood Bounds or Vinculums under Info tab [#98](https://github.com/JohanFalt/Foundry_WoD20/issues/98)
+- Added the Abilities from Dark Ages [#176](https://github.com/JohanFalt/Foundry_WoD20/issues/176)
 
 ### MtA Additions
-- Added Paradigm, Practice and Instruments in Magic tab [#167](https://github.com/JohanFalt/Foundry_WoD20/issues/167)
+- Added Paradigm, Practice and Instruments in Magic tab [#167](https://github.com/JohanFalt/Foundry_WoD20/issues/167), [#181](https://github.com/JohanFalt/Foundry_WoD20/issues/181)
 - Added Extended Roll setting both in Rote casting and normal casting [#185](https://github.com/JohanFalt/Foundry_WoD20/issues/185)
+- The Creature sheet now supports Constructs and Familiars [#170](https://github.com/JohanFalt/Foundry_WoD20/issues/170)
 
 ### General Changes
 - Cleaned up the graphics of the sheets [#111](https://github.com/JohanFalt/Foundry_WoD20/issues/111)
 - Cleaned the graphics of all the rolls making them easier to use [#183](https://github.com/JohanFalt/Foundry_WoD20/issues/183)
+- It is possible to turn off the special Sheet fonts, both on System Setting level and on sheet level [#134](https://github.com/JohanFalt/Foundry_WoD20/issues/134)
 - Cleaned the CSS making it easier to organize [#203](https://github.com/JohanFalt/Foundry_WoD20/issues/203)
+- The setting of World Anvil is now a field you can add or hide in the System Settings [#137](https://github.com/JohanFalt/Foundry_WoD20/issues/137)
+- Backgrounds, Merits and Flaws can have any rating [#171](https://github.com/JohanFalt/Foundry_WoD20/issues/171)
 
 ### WtA Changes
+- Temporary Rage can now be higher than permanent (with a warning) [#186](https://github.com/JohanFalt/Foundry_WoD20/issues/186)
 ### VtM Changes
 ### MtA Changes
 
@@ -35,6 +43,7 @@
 ### VtM Bug fixes
 - Fixed so when you shift generation the change it does on the sheet is always done [#208](https://github.com/JohanFalt/Foundry_WoD20/issues/208)
 - Fixed a problem where clan, sect and Path resetted from their set values [#199](https://github.com/JohanFalt/Foundry_WoD20/issues/199)
+- Fixed so the value of Bearing is correct if Path is 10 [#172](https://github.com/JohanFalt/Foundry_WoD20/issues/172)
 
 ### MtA Bug fixes
 - Fixed a graphical error of the Quintessence Wheel that made it not round at some situations [#206](https://github.com/JohanFalt/Foundry_WoD20/issues/206)
