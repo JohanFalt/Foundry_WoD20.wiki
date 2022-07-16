@@ -3,7 +3,7 @@
 ## Fix in 1.6.0
 
 ### General Additions
-- Updated German
+- Updated German and Spanish
 - Added an "Add"-button to add backgrounds, mertis, flaws and blood bounds to the sheet [#202](https://github.com/JohanFalt/Foundry_WoD20/issues/202)
 - Added Derangement to Bio [#99](https://github.com/JohanFalt/Foundry_WoD20/issues/99)
 - Added more Second Abilities [#162](https://github.com/JohanFalt/Foundry_WoD20/issues/162), [#191](https://github.com/JohanFalt/Foundry_WoD20/issues/191)
