@@ -6,6 +6,12 @@ The Werewolf sheet it has Bio, Core, Combat, Gear, Gifts and Rites, Shapechange,
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
 
+To clear Gnosis, Rage or Willpower, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
+
+Health is handled by you left-click on the health boxes and then they add bashing damage to them. Clicking on a box with a damage on it already will increase it one step up. If the damage already was Aggravated then it will be cleared.
+
+If you right-click a health box then it will automatically be cleared.
+
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" width="500px">
 
