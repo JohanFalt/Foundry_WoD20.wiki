@@ -1,10 +1,20 @@
 The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Settings.
 
+## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" height="300px">
+
+## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" height="300px">
+
+## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_combat.jpg" height="300px">
+
+## Disciplines
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" height="300px">
+
+## Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" height="300px">
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" height="300px">
 
 ### Clan, Generation, moral path
