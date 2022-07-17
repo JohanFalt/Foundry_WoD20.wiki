@@ -30,7 +30,7 @@ To clear Arete or Willpower reduce it to 1, then click on '1' again and it will 
 You can cast spells in three different ways.
 
 - Use Arete by clicking on Arete itself.
-- Use the cast spell icon.
+- Use the Cast Spell icon (see below Combat).
 - Create a Rote item and then drag it to the sheet. You cast the Rote itself by clicking its name.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_dialog_casting.jpg" width="500px">
@@ -50,17 +50,21 @@ If you right-click a health box then it will automatically be cleared.
 
 ### Macro buttons
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/castspell.svg" width="50px">
+
+Casts an Arete spell.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
 
 Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
 
-Rolls a soak roll.
+Rolls a Soak roll.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
 
-Rolls a generic roll.
+Rolls a Generic roll.
 
 - If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
 
