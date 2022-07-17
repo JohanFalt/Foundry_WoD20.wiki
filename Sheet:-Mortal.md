@@ -21,8 +21,13 @@ If you right-click a health box then it will automatically be cleared.
 Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
+Rolls a soak roll.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
+Rolls a generic roll.
 
 ## Notes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_notes.jpg" width="500px">
