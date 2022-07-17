@@ -12,9 +12,13 @@ Do remember that a Werewolf automatically has a social penalty to all Social rol
 
 To clear Gnosis, Rage or Willpower, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
 
+### Health
+
 Health is handled by you left-click on the health boxes and then they add bashing damage to them. Clicking on a box with a damage on it already will increase it one step up. If the damage already was Aggravated then it will be cleared.
 
 If you right-click a health box then it will automatically be cleared.
+
+### Rank and Renown
 
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" width="500px">
