@@ -10,11 +10,13 @@ If you want to add Abilities that aren't listed then yo ucan do this under Setti
 
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
 
-To clear Gnosis, Rage or Willpower, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
+To clear Arete or Willpower you reduce it to 1, then click on '1' again and it will clear.
 
 ## Magic 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_magic.jpg" width="500px">
 
+
+### Casting Spells
 You can cast spells in three different ways.
 
 - Use Arete by clicking on Arete itself.
