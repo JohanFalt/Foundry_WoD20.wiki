@@ -26,19 +26,21 @@ Active Gifts work as a reminder to what Gifts that has been set to be Active mak
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" width="500px">
 
-## Shapechange
-You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
+To add Fetishes or Talens you create them in the World as create Fetish Item then set the correct type on it and then drag the item to the sheet.
 
+## Shapechange
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" width="500px">
+
+You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
 
 The total of the altered Attributes are written out beside each Attribute.
 
-
 ## Gifts and Rites
-What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
-
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
 
+What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
+
+Example how to order your Gifts in the world:
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_item_gifts.jpg" height="300px">
 
 ## Notes
