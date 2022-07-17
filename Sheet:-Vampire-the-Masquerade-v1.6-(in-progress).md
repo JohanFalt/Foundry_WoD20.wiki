@@ -3,6 +3,9 @@ The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Setting
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" height="300px">
 
+### Clan, Generation, moral path
+You set your clan and generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. Then as you select the moral path of the character you selected than under Settings / Attributes. This automatically set which virtues you have.
+
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" height="300px">
 
@@ -11,21 +14,6 @@ The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Setting
 
 ## Disciplines
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" height="300px">
-
-## Settings
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" height="300px">
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" height="300px">
-
-### Clan, Generation, moral path
-You set your clan and generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. Then as you select the moral path of the character you selected than under Settings / Attributes. This automatically set which virtues you have.
-
-
-
-### Fortitude
-As Fortitude give automatic bonus dices on soak you add you Fortitude level in Settings / Combat and sets the number of dices you get extra for each damage type.
-
-
 
 ### Discipline and Paths
 To solve handling of Disciplines and Paths in Vampire the Masquerade these two were separated into two different units.
@@ -52,3 +40,14 @@ Example on how it can be organized in the Items of your World:
 
 ### Ritual
 Power items with Ritual type are only used by Vampires.
+
+## Settings
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" height="300px">
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" height="300px">
+
+
+
+
+
+
