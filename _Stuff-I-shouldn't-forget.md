@@ -1,6 +1,3 @@
-# Description of Sheets
-The system holds several different sheets.
-
 ## Creature
 
 ## Spirit
@@ -34,7 +31,6 @@ Power items with Gift type are only used by Werewolves.
 ### Rite
 Power items with Rite type are only used by Werewolves.
 
-
 ### Charm
 Power items with Charm type are only used by Spirits.
 
@@ -46,5 +42,3 @@ Item only used by Werewolves and Changing Breeds.
 
 ## Rote
 Items that works as a template of a settings and spheres so you can easily and quickly cast a spell, only used by Mages.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_rote.jpg" height="300px">
