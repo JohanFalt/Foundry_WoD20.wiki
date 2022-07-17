@@ -40,5 +40,7 @@ Each sheet has their special font on headlines and such. You can turn this off u
 
 You can also have this setting on and then turn the Splat Fonts off on individual sheet under the Sheet's Settings Tab.
 
+## World Anvil
+This is not really a full support for World Anvil but mainly thought as a possibility to be able to have a place to store the direct link of a World Anvil page and then use that. If turned off the field is not shown on the sheet's Bio tab.
 
 
