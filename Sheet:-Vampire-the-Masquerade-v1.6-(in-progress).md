@@ -3,22 +3,19 @@ The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Setting
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_combat.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" height="300px">
 
 ### Clan, Generation, moral path
 You set your clan and generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. Then as you select the moral path of the character you selected than under Settings / Attributes. This automatically set which virtues you have.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" height="300px">
+
 
 ### Fortitude
 As Fortitude give automatic bonus dices on soak you add you Fortitude level in Settings / Combat and sets the number of dices you get extra for each damage type.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" height="300px">
 
-### Disciplines, Paths and Rituals
-
-See [Item](https://github.com/JohanFalt/Foundry_WoD20/wiki/World-of-Darkness-20th-ed-System#discipline-and-paths).
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" height="300px">
 
 ### Discipline and Paths
 To solve handling of Disciplines and Paths in Vampire the Masquerade these two were separated into two different units.
