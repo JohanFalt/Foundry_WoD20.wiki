@@ -43,7 +43,8 @@ Rolls a soak roll.
 
 Rolls a generic roll.
 
-If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
+- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
+- If Frenzy us checked then any Wound Penalties are ignored in all rolls.
 
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" width="500px">
