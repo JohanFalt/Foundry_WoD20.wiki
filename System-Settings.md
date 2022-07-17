@@ -1,3 +1,4 @@
+# Rule Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_rules.jpg" height="400px">
 
 The system itself has a few System Settings that is possible for the Storyteller to alter the rules used within the System. These settings are:
@@ -22,8 +23,17 @@ This is not as big setting as it looks at first glance. Instead if it is set at 
 
 If it is set to 20th edition, which is default of the System then you go by the rules in the book.
 
+# Permission Settings
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_permission.jpg" height="400px">
+
 ## Observer view permission
 The default setting is that an observer can see the entire sheet. This can then be changed to only be able to see the Bio tab.
 
-# Changing Actor or Item images
+## Changing Actor or Item images
 If you wish to be able to do this you set the correct settings in the Permission Settings then your type of user permissions has to have permission to access the file system in Foundry VTT's User Management. Then the image you pick needs to not be within the system images. Most preferable use an image you place under your World's folder.
+
+# Graphical Settings
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_graphics.jpg" height="400px">
+
+
+
