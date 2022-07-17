@@ -1,16 +1,9 @@
 # Rule Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_rules.jpg" width="400px">
 
-The system itself has a few System Settings that is possible for the Storyteller to alter the rules used within the System. These settings are:
-
-- How rolls of Advantage Attributes are handled.
-- How to handle 1s in Rolls.
-- If you wish to use some of the features from 5th ed.
-- Set how much of the sheet an observer can see.
-
 ## Advantage Attributes
-The Advantage Attributes are Willpower, Rage and Gnosis. If this setting is checked then all rolls made by these are calculated from the Attribute's permanent value.\
-If it is unchecked then the system uses the temporary value.
+The Advantage Attributes are e.g. Willpower, Rage, Humanity, and so on. If this setting is checked then all Advantage rolls are calculated from the Attribute's permanent value.\
+If it is unchecked then the system uses the lowest if temporary permanent value.
 
 ## Handle 1s
 A rather simple setting. If it is checked then all 1s removes one success from the roll.\
