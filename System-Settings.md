@@ -27,6 +27,11 @@ The default setting is that an observer can see the entire sheet. This can then 
 ## Changing Actor or Item images
 If you wish to be able to do this you set the correct settings in the Permission Settings then your type of user permissions has to have permission to access the file system in Foundry VTT's User Management. Then the image you pick needs to not be within the system images. Most preferable use an image you place under your World's folder.
 
+## Item Administration
+Some items in the System have Types - the Feature Item is such Item. So if you change such Item's type then the nature of the Item is totally changed compared to how the system views it, say you change an Item from Background to Merit.
+
+If you change some Item's type they might just vanish from view of the sheet and at the moment they might get unretrievable. Depening on your group and how you are as a person you might want to restrict your players to be able to do this kind of changes to the Items of their character. And this is when you use this setting.
+
 # Graphical Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_graphics.jpg" width="400px">
 
