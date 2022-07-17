@@ -25,6 +25,17 @@ Armor Ratings are not automatically added to Soak rolls and must be added manual
 
 Active Gifts work as a reminder to what Gifts that has been set to be Active making it easier to see what bonuses the Characted has. Some bonuses like in the example above Razor Claws it is recommended to edit a claw Attack Item to automaticallty add the bonuses Razor Claws has.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
+Rolls a soak roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
+Rolls a generic roll.
+
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" width="500px">
 
