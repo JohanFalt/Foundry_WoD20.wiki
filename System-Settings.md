@@ -9,6 +9,8 @@ If it is unchecked then the system uses the lowest if temporary permanent value.
 A rather simple setting. If it is checked then all 1s removes one success from the roll.\
 If it is unchecked the 1s doesn't do anything - the rule about rolling Botches still remain.
 
+_Certain rules are excluded from the rule of one according to the rules. No successes are removed regardless of the setting if the rules states that no successes should be removed if 1s is rolled._
+
 ## 20th ed/5th ed
 This is not as big setting as it looks at first glance. Instead if it is set at 5th ed then:\
 - Attributes Appearance and Perception are replaced by Composure and Resolve.
