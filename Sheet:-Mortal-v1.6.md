@@ -20,7 +20,7 @@ If you right-click a health box then it will automatically be cleared.
 
 Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
 
-### Conditions
+### Macro buttons
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
 
