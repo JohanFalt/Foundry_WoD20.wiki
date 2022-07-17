@@ -12,7 +12,7 @@ If it is unchecked the 1s doesn't do anything - the rule about rolling Botches s
 _Certain rules are excluded from the rule of one according to the rules. No successes are removed regardless of the setting if the rules states that no successes should be removed if 1s is rolled._
 
 ## 20th ed/5th ed
-This is not as big setting as it looks at first glance. Instead if it is set at 5th ed then.\
+This is not as big setting as it looks at first glance. Instead if it is set at 5th ed then:
 - Attributes Appearance and Perception are replaced by Composure and Resolve.
 - Permanent Willpower is calculated by the sum of Composure and Resolve.
 
