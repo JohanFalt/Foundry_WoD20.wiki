@@ -16,5 +16,9 @@ If you right-click a health box then it will automatically be cleared.
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_combat.jpg" width="500px">
 
+Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
+
 ## Notes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_notes.jpg" width="500px">
+
+By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
