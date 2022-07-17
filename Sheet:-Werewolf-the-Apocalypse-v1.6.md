@@ -26,6 +26,9 @@ Health is handled by you left-click on the health boxes and then they add bashin
 If you right-click a health box then it will automatically be cleared.
 
 ### Rank and Renown
+Only Rank has a mechanical effect on the sheet. These are:
+- Which Gifts that can be added to the sheet.
+- Bonus to Frency Rolls are automatically added based on Rank.
 
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" width="500px">
