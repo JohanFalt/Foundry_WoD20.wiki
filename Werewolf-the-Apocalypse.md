@@ -1,0 +1,33 @@
+The Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and Settings.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_notes.jpg" height="300px">
+
+Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_settings_attributes.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_settings_combat.jpg" height="300px">
+
+### Shapechange
+You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" height="300px">
+
+The total of the altered Attributes are written out beside each Attribute.
+
+### Gifts and Rites
+What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" height="300px">
+
+## Changing Breed
+This sheet is one collection of several different types depending on what specific Fera you wish to set the sheet to. At the moment there are support for: Ajaba, Ananasi, Bastet, Corax, Gurahl, Kitsune, Mokole, Nagah, Nuwisha, Ratkin and Rokea.
+
+The way this sheet works is that you set what type of Fera you are to use under the Bio section, then as you do the sheet adapts for the settings you decide on. Some Fera has different functionallities, especially with Renown and the bonus they get with Shapeshange and these will not be correct untill these as been selected. Before that the sheet might look odd. One typical for this is the Bastet.
+
+- Just as the Werewolf sheet it has Bio, Core, Combat, Gear, Gits, Shapechange, Notes and Settings.  
+- Just as the Werewolf sheet the full values of the attributes are visible as numbers if your form gives the character bonus or penalties to attributes. - For simplicity the ikon that shows your form up in the right corner is the same for Changing Breeds and Werewolf.  
+- Gifts and Rites works just in the same way as with Werewolf.
