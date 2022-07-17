@@ -35,5 +35,10 @@ If you change some Item's type they might just vanish from view of the sheet and
 # Graphical Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_graphics.jpg" width="400px">
 
+## Splat Fonts
+Each sheet has their special font on headlines and such. You can turn this off using an System-wide setting by turning it off for everyone.
+
+You can also have this setting on and then turn the Splat Fonts off on individual sheet under the Sheet's Settings Tab.
+
 
 
