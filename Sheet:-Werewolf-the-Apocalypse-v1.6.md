@@ -25,6 +25,8 @@ Armor Ratings are not automatically added to Soak rolls and must be added manual
 
 Active Gifts work as a reminder to what Gifts that has been set to be Active making it easier to see what bonuses the Characted has. Some bonuses like in the example above Razor Claws it is recommended to edit a claw Attack Item to automaticallty add the bonuses Razor Claws has.
 
+### Conditions
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
 
 Rolls a frenzy roll.
@@ -40,6 +42,8 @@ Rolls a soak roll.
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
 
 Rolls a generic roll.
+
+If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
 
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" width="500px">
