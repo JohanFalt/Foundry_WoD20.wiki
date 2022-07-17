@@ -7,12 +7,16 @@ The Werewolf sheet it has Bio, Core, Combat, Gear, Gifts and Rites, Shapechange,
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
 
 ### Attributes
+Your total attributes with form bonus can be seen next to each.
+
+To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
 
 ### Abilities
 If you want to add Abilities that aren't listed then yo ucan do this under Settings Tab -> Abilities.
 
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
 
+### Advantages
 To clear Gnosis, Rage or Willpower, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
 
 ### Health
