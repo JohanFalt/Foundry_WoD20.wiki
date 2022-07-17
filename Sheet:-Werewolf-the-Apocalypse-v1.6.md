@@ -6,6 +6,9 @@ The Werewolf sheet it has Bio, Core, Combat, Gear, Gifts and Rites, Shapechange,
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
 
+### Attributes
+
+### Abilities
 If you want to add Abilities that aren't listed then yo ucan do this under Settings Tab -> Abilities.
 
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
