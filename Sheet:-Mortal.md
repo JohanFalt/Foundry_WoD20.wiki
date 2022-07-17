@@ -7,6 +7,8 @@ To edit the sheet you need to unlock the sheet by clicking the lock button up to
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_core.jpg" width="500px">
 
+If you want to add Abilities that aren't listed then yo ucan do this under Settings Tab -> Abilities.
+
 To clear Willpower, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
 
 Health is handled by you left-click on the health boxes and then they add bashing damage to them. Clicking on a box with a damage on it already will increase it one step up. If the damage already was Aggravated then it will be cleared.
