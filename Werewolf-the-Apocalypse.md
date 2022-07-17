@@ -25,14 +25,12 @@ What Rank of Gifts are decided on the selected rank of the character. To add a G
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" height="300px">
 
-## Notes
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_notes.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_item_gifts.jpg" height="300px">
 
+## Notes
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_notes.jpg" height="300px">
+
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
-
-
-
 
 ## Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_settings_attributes.jpg" height="300px">
