@@ -13,7 +13,7 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Notes and Settings.
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_combat.jpg" height="300px">
 
 ## Settings
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_abilities.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_abilites.jpg" height="300px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_power.jpg" height="300px">
 
 ## Quinetessence and Paradox
