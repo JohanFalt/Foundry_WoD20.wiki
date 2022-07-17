@@ -34,7 +34,7 @@ Rolls a soak roll.
 
 Rolls a generic roll.
 
-If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
+- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
 
 ## Notes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mortal_notes.jpg" width="500px">
