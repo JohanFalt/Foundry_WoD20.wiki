@@ -41,6 +41,7 @@ The total of the altered Attributes are written out beside each Attribute.
 What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
 
 Example how to order your Gifts in the world:
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_item_gifts.jpg" height="300px">
 
 ## Notes
