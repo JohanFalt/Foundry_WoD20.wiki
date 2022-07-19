@@ -3,8 +3,11 @@ The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Setting
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" height="300px">
 
-### Clan, Generation, moral path
-You set your clan and generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. Then as you select the moral path of the character you selected than under Settings / Attributes. This automatically set which virtues you have.
+### Generation
+You set generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. 
+
+### Moral Path
+Then as you select the moral path of the character you selected than under Settings -> Attributes. This automatically set which virtues you have.
 
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" height="300px">
