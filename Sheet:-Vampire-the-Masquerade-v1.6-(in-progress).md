@@ -1,19 +1,19 @@
 The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Settings.
 
 ## Bio
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" width="500px">
 
 ### Generation
 You set generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. 
 
 ## Core
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" width="500px">
 
 ## Combat
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_combat.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_combat.jpg" width="500px">
 
 ## Disciplines
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" width="500px">
 
 ### Discipline and Paths
 To solve handling of Disciplines and Paths in Vampire the Masquerade these two were separated into two different units.
@@ -31,12 +31,12 @@ But if you wish to be able to roll the different powers within the disciplines o
 As you create these you are asked for what level the power is, if you need to roll it, what you roll and their description and system. Then once you drag them to the sheet they end up as unlisted on the Discipline tab as they hasn't been placed under a Discipline of Discipline Path yet. To do this you click on the headline of the unlisted power. A form will come up of the sheets Disciplines or Discipline Paths depending on what type of Power it is. You select which you want and then click save.\
 If a Power ended up on the wrong place, you just edit the Power on the sheet and click on the Clear connection button and select a new one.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines_unlisted.jpg" height="300px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_discipline_select.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines_unlisted.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_discipline_select.jpg" width="500px">
 
 Example on how it can be organized in the Items of your World:
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" width="500px">
 
 ### Ritual
 Power items with Ritual type are only used by Vampires.
@@ -44,12 +44,12 @@ Power items with Ritual type are only used by Vampires.
 ## Settings
 
 ### Moral Path
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" width="500px">
 
 Then as you select the moral path of the character you selected than under Settings -> Attributes. This automatically set which virtues you have.
 
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" height="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" width="500px">
 
 
 
