@@ -36,7 +36,7 @@ If a Power ended up on the wrong place, you just edit the Power on the sheet and
 
 Example on how it can be organized in the Items of your World:
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
 
 ### Ritual
 Power items with Ritual type are only used by Vampires.
