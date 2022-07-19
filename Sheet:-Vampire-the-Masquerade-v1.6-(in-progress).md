@@ -6,9 +6,6 @@ The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Setting
 ### Generation
 You set generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. 
 
-### Moral Path
-Then as you select the moral path of the character you selected than under Settings -> Attributes. This automatically set which virtues you have.
-
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" height="300px">
 
@@ -45,7 +42,12 @@ Example on how it can be organized in the Items of your World:
 Power items with Ritual type are only used by Vampires.
 
 ## Settings
+
+### Moral Path
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" height="300px">
+
+Then as you select the moral path of the character you selected than under Settings -> Attributes. This automatically set which virtues you have.
+
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" height="300px">
 
