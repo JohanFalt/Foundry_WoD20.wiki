@@ -1,5 +1,10 @@
 # Changelog
 
+## Fix in 2.0.0
+
+### General Additions
+- Support Foundry v10.
+
 ## Fix in 1.6.0
 
 ### General Additions
