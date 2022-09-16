@@ -1,5 +1,7 @@
 # Changelog
 
+## Fix in 2.1.0
+
 ## Fix in 2.0.0
 
 ### General Additions
