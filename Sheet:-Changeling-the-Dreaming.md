@@ -1,1 +1,1 @@
-TBD
+The Changeling sheet has Bio, Core, Dreaming, Combat, Gear, Notes and Settings.
