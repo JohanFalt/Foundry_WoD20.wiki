@@ -2,6 +2,32 @@
 
 ## Fix in 2.1.0
 
+### General Additions
+
+### WtA Additions
+
+### VtM Additions
+
+### MtA Additions
+
+### CtD Additions
+
+### General Changes
+
+### WtA Changes
+
+### VtM Changes
+
+### MtA Changes
+
+### General Bug fixes
+
+### WtA Bug fixes
+
+### VtM Bug fixes
+
+### MtA Bug fixes
+
 ## Fix in 2.0.0
 
 ### General Additions
