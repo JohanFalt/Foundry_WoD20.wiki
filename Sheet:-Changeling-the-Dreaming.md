@@ -1,5 +1,3 @@
-The Changeling sheet has Bio, Core, Dreaming, Combat, Gear, Notes and Settings.
-
 The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Settings.
 
 ## Bio
@@ -27,7 +25,7 @@ The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Setting
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_notes.jpg" width="500px">
 
 ## Settings
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_settings_attributes.jpg" width="500px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_settings_abilities.jpg" width="500px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_settings_combat.jpg" width="500px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_settings_sheet.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_attributes.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_abilities.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_combat.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_sheet.jpg" width="500px">
