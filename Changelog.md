@@ -5,10 +5,14 @@
 ### General Additions
 - Added Changeling the Dreaming sheet. [7][325][225][221][197][127][220][222][272]
 - Added support for ranged weapons to use automatic fire - burst, full-auto and spray fire. [280][275][65]
+- Added possibility to add your own values in select boxes. [187]
+- Added Other Traits under Notes tab. [259][210]
+- Added full support Secondary Abilities where you create your own. [192][213][257][259][233][237][274]
 
 ### WtA Additions
 
 ### VtM Additions
+- Added possibility to add temporary generation value. [217]
 
 ### MtA Additions
 
@@ -30,6 +34,7 @@
 ### VtM Bug fixes
 
 ### MtA Bug fixes
+- Moved Technology to the skills tree. [286]
 
 ## Fix in 2.0.0
 
