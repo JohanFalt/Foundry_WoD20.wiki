@@ -114,6 +114,8 @@ If you right-click a health box then it will automatically be cleared.
 
 ## Settings
 
+### Attributes
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" width="500px">
 
 Value is the value of the attribute in itself.
@@ -121,8 +123,14 @@ Bonus is if you wish to add a permanent dice bonus to the attribute.
 Total is the calculated value of the attribute.
 Max is the max value you can enter of the attribute.
 
-### Moral Path
+#### Select character path
 Then as you select the moral path of the character. This automatically set which virtues you have.
+
+#### Set frenzy bonus 
+The number of bonus dices you have on frenzy.
+
+
+### Abilities
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites.jpg" width="500px">
 
@@ -135,12 +143,16 @@ If you need to add an ability that are not present you can add it as a Secondary
 
 As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
 
+### Combat
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" width="500px">
 
 If you need to alter which type of damage you are allowed to soak. The total soak value is also listed per type of damage in the first box. The second one holds the number of bonus dices you might have in a particular type of damage.
 
 If you for some reason have more health boxes than normal you can alter this in the value box under Health.\
 Altering the penalty box alters the wound penalty for that level.
+
+### Sheet settings
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_sheet.jpg" width="500px">
 
