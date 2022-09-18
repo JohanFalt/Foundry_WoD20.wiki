@@ -72,6 +72,45 @@ Power items with Ritual type are only used by Vampires.
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_combat.jpg" width="500px">
 
+Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet, or click on the add icon.
+
+Armor Ratings are automatically added if the armor is marked as equipped. More than one armor can be equipped at the same time.
+
+### Secondary Abilities
+Some weapons has secondary abilities as ability to use in the roll. To do this you set the ability to be Secondary Ability. Then as you do the roll from the sheet you first pick the correct secondary ability to use and as you do the system save the selected ability and will be using it in the future.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_weapon_secondary.jpg" width="300px">
+
+### Macro buttons
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
+
+Rolls a frenzy roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_frenzyjpg.jpg" width="300px"> 
+
+Dialog.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+
+Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
+
+Rolls a soak roll. Any equipped armor will be added to this roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
+
+Rolls a generic roll.
+
+- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
+
+### Health
+
+Health is handled by you left-click on the health boxes and then they add bashing damage to them. Clicking on a box with a damage on it already will increase it one step up. If the damage already was Aggravated then it will be cleared.
+
+If you right-click a health box then it will automatically be cleared.
+
 
 ## Settings
 
@@ -80,5 +119,6 @@ Power items with Ritual type are only used by Vampires.
 
 Then as you select the moral path of the character you selected than under Settings -> Attributes. This automatically set which virtues you have.
 
-
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_sheet.jpg" width="500px">
