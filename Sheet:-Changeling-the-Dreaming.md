@@ -1,28 +1,94 @@
-The Vampire sheet it has Bio, Core, Combat, Gear, Disciplines, Notes and Settings.
+The Changeling sheet it has Bio, Core, Dreaming, Combat, Gear, Notes and Settings.
 
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_bio.jpg" width="500px">
 
+
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_core.jpg" width="500px">
+
+The sheet shows the added Antithesis, Birthrights and Frailty from the Bio tab.
+
+### Attributes
+If you need to add more than 5 dots in any attribute you can set this under Settings Tab -> Attributes by altering the attribute's max value.
+
+### Abilities
+If you want to add Abilities that aren't listed then you can do this under Settings Tab -> Abilities.
+
+### Advantages
+To clear Glamour, Nightmare, Banality or Willpower, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
+
+### Imbalance
+To record the sheet's imbalance rating you right-click the permanent Willpower dot you wish to turn/unturn to show imbalance or remove it.
+
 
 ## Dreaming
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dreaming.jpg" width="500px">
 
+The different Art powers is listed in order under each Art the sheet has.
+
 ### Arts
+To solve handling of Arts in Changeling the Dreaming you create a Power item of the type Art.
+
+Art is the base power - Contract, Sovereign, and so on. As you add such item to the changeling sheet you can set what level you have on that power. You can't roll them, as it only works as a marking that you have that art and to what degree.
+
+But if you wish to be able to roll the different powers within the art you need to create these as well as individual items.
+
+- The Power item type Art Power
+
+As you create these you are asked for what level the power is, if you need to roll it, what you roll and their description and system. Then once you drag them to the sheet they end up as unlisted on the Dreaming tab as they hasn't been placed under a specific Art yet. To do this you click on the headline of the unlisted power. A form will come up of the sheets Arts. You select which you want and then click save.\
+If a Power ended up on the wrong place, you just edit the Power on the sheet and click on the Clear connection button and select a new one.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dreaming_unlisted.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_art_select.jpg" width="500px">
+
+As you roll a power you fill in the roll dialog for this and then roll. If you are to Unleash then just click that in.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_dreaming_roll.jpg" width="500px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_dreaming_roll_result.jpg" width="500px">
+
+If you have any Imbalance this will come up in the end result of the roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_dreaming_roll_result.jpg" width="200px">
+
 
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_combat.jpg" width="500px">
 
+Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
+
+Armor Ratings are automatically added if the armor is marked as equiped.
+
+### Macro buttons
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+
+Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
+
+Rolls a soak roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
+
+Rolls a generic roll.
+
+- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
+- If Frenzy us checked then any Wound Penalties are ignored in all rolls.
+
+### Health
+
+Health is handled by you left-click on the health boxes and then they add bashing damage to them. Clicking on a box with a damage on it already will increase it one step up. If the damage already was Aggravated then it will be cleared.
+
+If you right-click a health box then it will automatically be cleared.
+
+
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_gear.jpg" width="500px">
 
+
 ## Notes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_notes.jpg" width="500px">
+
 
 ## Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_attributes.jpg" width="500px">
