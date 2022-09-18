@@ -10,6 +10,7 @@
 - Added full support Secondary Abilities where you create your own. [192][213][257][259][233][237][274]
 - All types of items has a reference field. [265]
 - Added so you can alter the shown text for any ability under Settings -> Abilities able you to use specialities e.g Craft. [161]
+- Equipped armor is automatically added to soak rolls. [67]
 
 ### WtA Additions
 - Added a Shapeshift button. [261]
