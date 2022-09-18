@@ -43,7 +43,7 @@ The total of the altered Attributes are written out beside each Attribute.
 ## Gifts and Rites
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
 
-What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
+What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you can create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically. You can also create one by clicking the add button.
 
 Example how to order your Gifts in the world:
 
@@ -59,11 +59,24 @@ Armor Ratings are not automatically added to Soak rolls and must be added manual
 
 Active Gifts work as a reminder to what Gifts that has been set to be Active making it easier to see what bonuses the Characted has. Some bonuses like in the example above Razor Claws it is recommended to edit a claw Attack Item to automaticallty add the bonuses Razor Claws has.
 
+### Secondary Abilities
+Some weapons has secondary abilities as ability to use in the roll. To do this you set the ability to be Secondary Ability. Then as you do the roll from the sheet you first pick the correct secondary ability to use and as you do the system save the selected ability and will be using it in the future.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_weapon_secondary.jpg" width="300px">
+
 ### Macro buttons
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
 
 Rolls a frenzy roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_frenzyjpg.jpg" width="300px">
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/shapechange.svg" width="50px">
+
+Rolls to shift form.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_shapechange.jpg" width="300px">
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
 
@@ -84,7 +97,7 @@ Rolls a generic roll.
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" width="500px">
 
-To add Fetishes or Talens you create them in the World as create Fetish Item then set the correct type on it and then drag the item to the sheet.
+To add Fetishes or Talens you create them in the World as create Fetish Item then set the correct type on it and then drag the item to the sheet, or click on the add icon.
 
 
 ## Notes
@@ -94,8 +107,10 @@ By clicking on the Add-button you automatically add that type of Feature Item to
 
 
 ## Settings
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_settings_attributes.jpg" width="500px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_settings_combat.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_attributes.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilities.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_combat.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_sheet.jpg" width="500px">
 
 
 
