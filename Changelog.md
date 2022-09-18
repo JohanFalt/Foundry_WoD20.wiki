@@ -3,16 +3,18 @@
 ## Fix in 2.1.0
 
 ### General Additions
-- Added Changeling the Dreaming sheet. [7][325][225][221][197][127][220][222][272]
+- Added Changeling the Dreaming sheet. [7][325][225][221][197][127][220][222][272][131]
 - Added support for ranged weapons to use automatic fire - burst, full-auto and spray fire. [280][275][65]
 - Added possibility to add your own values in select boxes. [187]
 - Added Other Traits under Notes tab. [259][210]
 - Added full support Secondary Abilities where you create your own. [192][213][257][259][233][237][274]
+- All types of items has a reference field. [265]
 
 ### WtA Additions
 
 ### VtM Additions
 - Added possibility to add temporary generation value. [217]
+- Some disciplines uses Roads/Path. [270]
 
 ### MtA Additions
 
@@ -28,6 +30,7 @@
 ### MtA Changes
 
 ### General Bug fixes
+- Added bonus vanishes in some cases from dialogs. [268]
 
 ### WtA Bug fixes
 
