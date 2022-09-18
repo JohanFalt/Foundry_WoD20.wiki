@@ -3,69 +3,69 @@
 ## Fix in 2.1.0
 
 ### General Additions
-- Added Changeling the Dreaming sheet. [7][325][225][221][197][127][220][221][222][272][131]
-- Added support for ranged weapons to use automatic fire - burst, full-auto and spray fire. [280][275][65]
-- Added possibility to add your own values in select boxes. [187]
-- Added Other Traits under Notes tab. [259][210]
-- Added full support Secondary Abilities where you create your own. [192][213][257][259][233][237][274]
-- All types of items has a reference field. [265]
-- Added so you can alter the shown text for any ability under Settings -> Abilities able you to use specialities e.g Craft. [161][258]
-- Equipped armor is automatically added to soak rolls. [67]
-- Added so you can set weapon difficulty to variated. [260]
+- Added Changeling the Dreaming sheet. [#7](https://github.com/JohanFalt/Foundry_WoD20/issues/7)[#325](https://github.com/JohanFalt/Foundry_WoD20/issues/325)[#225](https://github.com/JohanFalt/Foundry_WoD20/issues/225)[#221](https://github.com/JohanFalt/Foundry_WoD20/issues/221)[#197](https://github.com/JohanFalt/Foundry_WoD20/issues/197)[#127](https://github.com/JohanFalt/Foundry_WoD20/issues/127)[#220](https://github.com/JohanFalt/Foundry_WoD20/issues/220)[#221](https://github.com/JohanFalt/Foundry_WoD20/issues/221)[#222](https://github.com/JohanFalt/Foundry_WoD20/issues/222)[#272](https://github.com/JohanFalt/Foundry_WoD20/issues/272)[#131](https://github.com/JohanFalt/Foundry_WoD20/issues/131)
+- Added support for ranged weapons to use automatic fire - burst, full-auto and spray fire. [#280](https://github.com/JohanFalt/Foundry_WoD20/issues/280)[#275](https://github.com/JohanFalt/Foundry_WoD20/issues/275)[#65](https://github.com/JohanFalt/Foundry_WoD20/issues/65)
+- Added possibility to add your own values in select boxes. [#187](https://github.com/JohanFalt/Foundry_WoD20/issues/187)
+- Added Other Traits under Notes tab. [#259](https://github.com/JohanFalt/Foundry_WoD20/issues/259)[#210](https://github.com/JohanFalt/Foundry_WoD20/issues/210)
+- Added full support Secondary Abilities where you create your own. [#192](https://github.com/JohanFalt/Foundry_WoD20/issues/192)[#213](https://github.com/JohanFalt/Foundry_WoD20/issues/213)[#257](https://github.com/JohanFalt/Foundry_WoD20/issues/257)[#259](https://github.com/JohanFalt/Foundry_WoD20/issues/259)[#233](https://github.com/JohanFalt/Foundry_WoD20/issues/233)[#237](https://github.com/JohanFalt/Foundry_WoD20/issues/237)[#274](https://github.com/JohanFalt/Foundry_WoD20/issues/274)
+- All types of items has a reference field. [#265](https://github.com/JohanFalt/Foundry_WoD20/issues/265)
+- Added so you can alter the shown text for any ability under Settings -> Abilities able you to use specialities e.g Craft. [#161](https://github.com/JohanFalt/Foundry_WoD20/issues/161)[#258](https://github.com/JohanFalt/Foundry_WoD20/issues/258)
+- Equipped armor is automatically added to soak rolls. [#67](https://github.com/JohanFalt/Foundry_WoD20/issues/67)
+- Added so you can set weapon difficulty to variated. [#260](https://github.com/JohanFalt/Foundry_WoD20/issues/260)
 
 ### WtA Additions
-- Added a Shapeshift button. [261]
-- Added an add button for fetish and talen items. [228][239] 
-- Added an add button for gifts and rites. [238]
+- Added a Shapeshift button. [#261](https://github.com/JohanFalt/Foundry_WoD20/issues/261)
+- Added an add button for fetish and talen items. [#228](https://github.com/JohanFalt/Foundry_WoD20/issues/228)[#239] (https://github.com/JohanFalt/Foundry_WoD20/issues/239)
+- Added an add button for gifts and rites. [#238](https://github.com/JohanFalt/Foundry_WoD20/issues/238)
 
 ### VtM Additions
-- Added possibility to add temporary generation value. [217]
-- Some disciplines uses Roads/Path/Virtues. [270][230]
+- Added possibility to add temporary generation value. [#217](https://github.com/JohanFalt/Foundry_WoD20/issues/217)
+- Some disciplines uses Roads/Path/Virtues. [#270](https://github.com/JohanFalt/Foundry_WoD20/issues/270)[#230](https://github.com/JohanFalt/Foundry_WoD20/issues/230)
 
 ### MtA Additions
-- Added Resonance on Magic tab. [190]
-- Added so you can add Fetish items under Gear tab. [20]
-- Added an add button for Rotes. [227]
+- Added Resonance on Magic tab. [#190](https://github.com/JohanFalt/Foundry_WoD20/issues/190)
+- Added so you can add Fetish items under Gear tab. [#20](https://github.com/JohanFalt/Foundry_WoD20/issues/20)
+- Added an add button for Rotes. [#227](https://github.com/JohanFalt/Foundry_WoD20/issues/227)
 
 ### CtD Additions
-- Creature sheet supports Chimeras [332]
+- Creature sheet supports Chimeras [#332](https://github.com/JohanFalt/Foundry_WoD20/issues/332)
 
 ### General Changes
-- German is up to date. [335]
-- Added editor to format the text of Power descriptions. [271]
-- Added editor to format to description fields in the sheets. [235]
+- German is up to date. [#335](https://github.com/JohanFalt/Foundry_WoD20/issues/335)
+- Added editor to format the text of Power descriptions. [#271](https://github.com/JohanFalt/Foundry_WoD20/issues/271)
+- Added editor to format to description fields in the sheets. [#235](https://github.com/JohanFalt/Foundry_WoD20/issues/235)
 - Health boxes are always listed in a line.
-- Bloodbounds can be seen on all sheets. [218]
-- Updated version of fontawesome icons. [327]
-- As you make an attack the possible damage dialog appears automatically. [281]
+- Bloodbounds can be seen on all sheets. [#218](https://github.com/JohanFalt/Foundry_WoD20/issues/218)
+- Updated version of fontawesome icons. [#327](https://github.com/JohanFalt/Foundry_WoD20/issues/327)
+- As you make an attack the possible damage dialog appears automatically. [#281](https://github.com/JohanFalt/Foundry_WoD20/issues/281)
 - Removed the Roll Damage button from chat.
 
 ### WtA Changes
-- Only Nagah and Garou can reach rank 6. [249]
-- Nagah don't have Rank. [242]
+- Only Nagah and Garou can reach rank 6. [#249](https://github.com/JohanFalt/Foundry_WoD20/issues/249)
+- Nagah don't have Rank. [#242](https://github.com/JohanFalt/Foundry_WoD20/issues/242)
 
 ### VtM Changes
-- Added Inconnu and True Black Hand. [251]
-- Virtues are capped to 5. [244]
+- Added Inconnu and True Black Hand. [#251](https://github.com/JohanFalt/Foundry_WoD20/issues/251)
+- Virtues are capped to 5. [#244](https://github.com/JohanFalt/Foundry_WoD20/issues/244)
 
 ### General Bug fixes
-- Added bonus vanishes in some cases from dialogs. [268]
-- Added a number of different missed texts to translate. [241][246]
-- Fixed graphical errors if using French. [226]
-- Fixed translation for soak. [243]
-- Fixed bug in calculation of wound penalty if more than one health level box. [324]
-- Fixed but that made roll to miss if ability roll and the attribute had a speciallity. [319]
+- Added bonus vanishes in some cases from dialogs. [#268](https://github.com/JohanFalt/Foundry_WoD20/issues/268)
+- Added a number of different missed texts to translate. [#241](https://github.com/JohanFalt/Foundry_WoD20/issues/241)[#246](https://github.com/JohanFalt/Foundry_WoD20/issues/241)
+- Fixed graphical errors if using French. [#226](https://github.com/JohanFalt/Foundry_WoD20/issues/226)
+- Fixed translation for soak. [#243](https://github.com/JohanFalt/Foundry_WoD20/issues/243)
+- Fixed bug in calculation of wound penalty if more than one health level box. [#324](https://github.com/JohanFalt/Foundry_WoD20/issues/324)
+- Fixed but that made roll to miss if ability roll and the attribute had a speciallity. [#319](https://github.com/JohanFalt/Foundry_WoD20/issues/319)
 
 ### WtA Bug fixes
-- Fixed Gurahl renown. [247]
-- Nuwisha don't have Humour. [245]
-- Changing breed rolls used wrong color. [236]
+- Fixed Gurahl renown. [#247](https://github.com/JohanFalt/Foundry_WoD20/issues/247)
+- Nuwisha don't have Humour. [#245](https://github.com/JohanFalt/Foundry_WoD20/issues/245)
+- Changing breed rolls used wrong color. [#236](https://github.com/JohanFalt/Foundry_WoD20/issues/236)
 
 ### VtM Bug fixes
--Fixed description and system tooltip for Disciplines. [263]
+-Fixed description and system tooltip for Disciplines. [#263](https://github.com/JohanFalt/Foundry_WoD20/issues/263)
 
 ### MtA Bug fixes
-- Moved Technology to the skills tree. [286]
+- Moved Technology to the skills tree. [#286](https://github.com/JohanFalt/Foundry_WoD20/issues/286)
 
 ## Fix in 2.0.0
 
