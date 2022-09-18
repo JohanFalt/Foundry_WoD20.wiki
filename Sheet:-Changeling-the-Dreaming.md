@@ -64,6 +64,8 @@ Adding weapons or armors can be done by creating them in the World as create Mel
 Armor Ratings are automatically added if the armor is marked as equipped. More than one armor can be equipped at the same time.
 
 ### Secondary Abilities
+
+[image1][image2]
 Some weapons has secondary abilities as ability to use in the roll. To do this you set the ability to be Secondary Ability. Then as you do the roll from the sheet you first pick the correct secondary ability to use and as you do the system save the selected ability and will be using it in the future.
 
 ### Macro buttons
