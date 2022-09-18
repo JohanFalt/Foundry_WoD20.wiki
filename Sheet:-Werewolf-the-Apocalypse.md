@@ -112,7 +112,7 @@ By clicking on the Add-button you automatically add that type of Feature Item to
 
 ## Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_attributes.jpg" width="500px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilities.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilites.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_combat.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_sheet.jpg" width="500px">
 
