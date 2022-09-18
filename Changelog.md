@@ -9,8 +9,10 @@
 - Added Other Traits under Notes tab. [259][210]
 - Added full support Secondary Abilities where you create your own. [192][213][257][259][233][237][274]
 - All types of items has a reference field. [265]
+- Added so you can alter the shown text for any ability under Settings -> Abilities able you to use specialities e.g Craft. [161]
 
 ### WtA Additions
+- Added a Shapeshift button. [261]
 
 ### VtM Additions
 - Added possibility to add temporary generation value. [217]
@@ -22,6 +24,9 @@
 - Creature sheet supports Chimeras [332]
 
 ### General Changes
+- German is up to date. [335]
+- Added possibility to set format the text of Power descriptions. [271]
+- Added possibility to set format to description fields in the sheets. [235]
 
 ### WtA Changes
 
@@ -31,10 +36,12 @@
 
 ### General Bug fixes
 - Added bonus vanishes in some cases from dialogs. [268]
+- Added a number of different missed texts to translate. [241][246]
 
 ### WtA Bug fixes
 
 ### VtM Bug fixes
+-Fixed description and system tooltip for Disciplines. [263]
 
 ### MtA Bug fixes
 - Moved Technology to the skills tree. [286]
