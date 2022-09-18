@@ -104,6 +104,6 @@ Bonus is if you wish to add a permanent dice bonus to the attribute.\
 Total is the calculated value of the attribute.\
 Max is the max value you can enter of the attribute.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_abilities.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_abilites.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_combat.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_sheet.jpg" width="500px">
