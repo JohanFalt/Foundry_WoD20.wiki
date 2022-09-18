@@ -40,28 +40,31 @@ As you create these you are asked for what level the power is, if you need to ro
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dreaming_unlisted.jpg" width="500px">
 
-Then once you drag them to the sheet they end up as unlisted on the Dreaming tab as they hasn't been placed under a specific Art yet. To do this you click on the headline of the unlisted power. A form will come up of the sheets Arts. You select which you want and then click save.\
+Then once you drag them to the sheet they end up as unlisted on the Dreaming tab as they hasn't been placed under a specific Art yet. 
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_art_select.jpg" width="500px">
+
+To do this you click on the headline of the unlisted power. A form will come up of the sheets Arts. You select which you want and then click save.\
 If a Power ended up on the wrong place, you just edit the Power on the sheet and click on the Clear connection button and select a new one.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_art_select.jpg" width="500px">
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_art_select.jpg" width="500px">
-
-As you roll a power you fill in the roll dialog for this and then roll. If you are to Unleash then just click that in.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_dreaming_roll.jpg" width="500px">
 
-If you have any Imbalance this will come up in the end result of the roll.
+As you roll a power you fill in the roll dialog for this and then roll. If you are to Unleash then just click that in.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_dreaming_roll_result.jpg" width="200px">
+
+If you have any Imbalance this will come up in the end result of the roll.
 
 
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_combat.jpg" width="500px">
 
-Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
+Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet, or click on the add icon.
 
-Armor Ratings are automatically added if the armor is marked as equiped.
+Armor Ratings are automatically added if the armor is marked as equipped. More than one armor can be equipped at the same time.
+
+### Secondary Abilities
+Some weapons has secondary abilities as ability to use in the roll. To do this you set the ability to be Secondary Ability. Then as you do the roll from the sheet you first pick the correct secondary ability to use and as you do the system save the selected ability and will be using it in the future.
 
 ### Macro buttons
 
@@ -71,7 +74,7 @@ Rolls the sheets initiative and if a things are setup in the Scene the result wi
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
 
-Rolls a soak roll.
+Rolls a soak roll. Any equipped armor will be added to this roll.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
 
@@ -91,9 +94,13 @@ Both normal and chimerical health work on the same way. The damag type that is w
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_gear.jpg" width="500px">
 
+Adding trasures can be done by creating them in the World as create an Item Item with the type Treasure and then drag them to the sheet, or click on the add icon.
+
 
 ## Notes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_notes.jpg" width="500px">
+
+By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
 
 
 ## Settings
@@ -105,5 +112,13 @@ Total is the calculated value of the attribute.\
 Max is the max value you can enter of the attribute.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_abilites.jpg" width="500px">
+
+If you need to add an ability that are not displayed on the sheet you just press REMOVED or if you wish to remove one just press ADDED.
+
+### Secondary Abilities
+If you need to add an ability that are not present you can add it as a Secondary Ability. You do this by pressing the add button on the right type of ability you wish to add - Talent, Skill och Knowledge. Then you just edit its name and it will appear among the other abilities as normal.
+
+As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_combat.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_sheet.jpg" width="500px">
