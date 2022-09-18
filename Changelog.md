@@ -3,7 +3,7 @@
 ## Fix in 2.1.0
 
 ### General Additions
-- Added Changeling the Dreaming sheet. [7][325][225][221][197][127][220][222][272][131]
+- Added Changeling the Dreaming sheet. [7][325][225][221][197][127][220][221][222][272][131]
 - Added support for ranged weapons to use automatic fire - burst, full-auto and spray fire. [280][275][65]
 - Added possibility to add your own values in select boxes. [187]
 - Added Other Traits under Notes tab. [259][210]
@@ -32,10 +32,13 @@
 
 ### General Changes
 - German is up to date. [335]
-- Added possibility to set format the text of Power descriptions. [271]
-- Added possibility to set format to description fields in the sheets. [235]
+- Added editor to format the text of Power descriptions. [271]
+- Added editor to format to description fields in the sheets. [235]
 - Health boxes are always listed in a line.
 - Bloodbounds can be seen on all sheets. [218]
+- Updated version of fontawesome icons. [327]
+- As you make an attack the possible damage dialog appears automatically. [281]
+- Removed the Roll Damage button from chat.
 
 ### WtA Changes
 - Only Nagah and Garou can reach rank 6. [249]
@@ -45,13 +48,13 @@
 - Added Inconnu and True Black Hand. [251]
 - Virtues are capped to 5. [244]
 
-### MtA Changes
-
 ### General Bug fixes
 - Added bonus vanishes in some cases from dialogs. [268]
 - Added a number of different missed texts to translate. [241][246]
 - Fixed graphical errors if using French. [226]
 - Fixed translation for soak. [243]
+- Fixed bug in calculation of wound penalty if more than one health level box. [324]
+- Fixed but that made roll to miss if ability roll and the attribute had a speciallity. [319]
 
 ### WtA Bug fixes
 - Fixed Gurahl renown. [247]
