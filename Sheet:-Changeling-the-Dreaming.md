@@ -66,6 +66,7 @@ Armor Ratings are automatically added if the armor is marked as equipped. More t
 ### Secondary Abilities
 
 [image1][image2]
+
 Some weapons has secondary abilities as ability to use in the roll. To do this you set the ability to be Secondary Ability. Then as you do the roll from the sheet you first pick the correct secondary ability to use and as you do the system save the selected ability and will be using it in the future.
 
 ### Macro buttons
@@ -106,6 +107,8 @@ By clicking on the Add-button you automatically add that type of Feature Item to
 
 
 ## Settings
+
+### Attributes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_attributes.jpg" width="500px">
 
 Value is the value of the attribute in itself.\
@@ -113,6 +116,7 @@ Bonus is if you wish to add a permanent dice bonus to the attribute.\
 Total is the calculated value of the attribute.\
 Max is the max value you can enter of the attribute.
 
+### Abilities
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_abilites.jpg" width="500px">
 
 If you need to add an ability that are not displayed on the sheet you just press REMOVED or if you wish to remove one just press ADDED.
@@ -120,8 +124,11 @@ If you need to add an ability that are not displayed on the sheet you just press
 ### Secondary Abilities
 If you need to add an ability that are not present you can add it as a Secondary Ability. You do this by pressing the add button on the right type of ability you wish to add - Talent, Skill och Knowledge. Then you just edit its name and it will appear among the other abilities as normal.
 
+[image1]
+
 As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
 
+### Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_combat.jpg" width="500px">
 
 If you need to alter which type of damage you are allowed to soak. The total soak value is also listed per type of damage in the first box. The second one holds the number of bonus dices you might have in a particular type of damage.
@@ -129,6 +136,7 @@ If you need to alter which type of damage you are allowed to soak. The total soa
 If you for some reason have more health boxes than normal you can alter this in the value box under Health. This alters the number boxes you have for both type of health boxes Changelings has.\
 Altering the penalty box alters the wound penalty for that level.
 
+### Sheet settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_sheet.jpg" width="500px">
 
 This setting is for if you wish the sheet to show the typical creature font or not.
