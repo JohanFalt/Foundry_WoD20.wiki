@@ -78,13 +78,14 @@ Rolls a soak roll.
 Rolls a generic roll.
 
 - If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
-- If Frenzy us checked then any Wound Penalties are ignored in all rolls.
 
 ### Health
 
 Health is handled by you left-click on the health boxes and then they add bashing damage to them. Clicking on a box with a damage on it already will increase it one step up. If the damage already was Aggravated then it will be cleared.
 
 If you right-click a health box then it will automatically be cleared.
+
+Both normal and chimerical health work on the same way. The damag type that is worse decides what level of wound penalty you are experiencing.
 
 
 ## Gear
@@ -97,6 +98,12 @@ If you right-click a health box then it will automatically be cleared.
 
 ## Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_attributes.jpg" width="500px">
+
+Value is the value of the attribute in itself.\
+Bonus is if you wish to add a permanent dice bonus to the attribute.\
+Total is the calculated value of the attribute.\
+Max is the max value you can enter of the attribute.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_abilities.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_combat.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_setting_sheet.jpg" width="500px">
