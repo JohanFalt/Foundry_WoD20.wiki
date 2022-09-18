@@ -30,7 +30,11 @@ The different Art powers is listed in order under each Art the sheet has.
 ### Arts
 To solve handling of Arts in Changeling the Dreaming you create a Power item of the type Art.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_art.jpg" width="500px">
+
 Art is the base power - Contract, Sovereign, and so on. As you add such item to the changeling sheet you can set what level you have on that power. You can't roll them, as it only works as a marking that you have that art and to what degree.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_artpower.jpg" width="500px">
 
 But if you wish to be able to roll the different powers within the art you need to create these as well as individual items.
 
