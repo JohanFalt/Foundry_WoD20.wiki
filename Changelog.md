@@ -9,17 +9,23 @@
 - Added Other Traits under Notes tab. [259][210]
 - Added full support Secondary Abilities where you create your own. [192][213][257][259][233][237][274]
 - All types of items has a reference field. [265]
-- Added so you can alter the shown text for any ability under Settings -> Abilities able you to use specialities e.g Craft. [161]
+- Added so you can alter the shown text for any ability under Settings -> Abilities able you to use specialities e.g Craft. [161][258]
 - Equipped armor is automatically added to soak rolls. [67]
+- Added so you can set weapon difficulty to variated. [260]
 
 ### WtA Additions
 - Added a Shapeshift button. [261]
+- Added an add button for fetish and talen items. [228][239] 
+- Added an add button for gifts and rites. [238]
 
 ### VtM Additions
 - Added possibility to add temporary generation value. [217]
 - Some disciplines uses Roads/Path. [270]
 
 ### MtA Additions
+- Added Resonance on Magic tab. [190]
+- Added so you can add Fetish items under Gear tab. [20]
+- Added an add button for Rotes. [227]
 
 ### CtD Additions
 - Creature sheet supports Chimeras [332]
@@ -30,16 +36,25 @@
 - Added possibility to set format to description fields in the sheets. [235]
 
 ### WtA Changes
+- Only Nagah and Garou can reach rank 6. [249]
+- Nagah don't have Rank. [242]
 
 ### VtM Changes
+- Added Inconnu and True Black Hand. [251]
+- Virtues are capped to 5. [244]
 
 ### MtA Changes
 
 ### General Bug fixes
 - Added bonus vanishes in some cases from dialogs. [268]
 - Added a number of different missed texts to translate. [241][246]
+- Fixed graphical errors if using French. [226]
+- Fixed translation for soak. [243]
 
 ### WtA Bug fixes
+- Fixed Gurahl renown. [247]
+- Nuwisha don't have Humour. [245]
+- Changing breed rolls used wrong color. [236]
 
 ### VtM Bug fixes
 -Fixed description and system tooltip for Disciplines. [263]
