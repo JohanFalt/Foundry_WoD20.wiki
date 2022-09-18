@@ -3,24 +3,24 @@
 ## Fix in 2.1.0
 
 ### General Additions
-- Added Changeling the Dreaming sheet. [#7](https://github.com/JohanFalt/Foundry_WoD20/issues/7)[#325](https://github.com/JohanFalt/Foundry_WoD20/issues/325)[#225](https://github.com/JohanFalt/Foundry_WoD20/issues/225)[#221](https://github.com/JohanFalt/Foundry_WoD20/issues/221)[#197](https://github.com/JohanFalt/Foundry_WoD20/issues/197)[#127](https://github.com/JohanFalt/Foundry_WoD20/issues/127)[#220](https://github.com/JohanFalt/Foundry_WoD20/issues/220)[#221](https://github.com/JohanFalt/Foundry_WoD20/issues/221)[#222](https://github.com/JohanFalt/Foundry_WoD20/issues/222)[#272](https://github.com/JohanFalt/Foundry_WoD20/issues/272)[#131](https://github.com/JohanFalt/Foundry_WoD20/issues/131)
-- Added support for ranged weapons to use automatic fire - burst, full-auto and spray fire. [#280](https://github.com/JohanFalt/Foundry_WoD20/issues/280)[#275](https://github.com/JohanFalt/Foundry_WoD20/issues/275)[#65](https://github.com/JohanFalt/Foundry_WoD20/issues/65)
+- Added Changeling the Dreaming sheet. [#7](https://github.com/JohanFalt/Foundry_WoD20/issues/7), [#325](https://github.com/JohanFalt/Foundry_WoD20/issues/325), [#225](https://github.com/JohanFalt/Foundry_WoD20/issues/225), [#221](https://github.com/JohanFalt/Foundry_WoD20/issues/221), [#197](https://github.com/JohanFalt/Foundry_WoD20/issues/197), [#127](https://github.com/JohanFalt/Foundry_WoD20/issues/127), [#220](https://github.com/JohanFalt/Foundry_WoD20/issues/220), [#221](https://github.com/JohanFalt/Foundry_WoD20/issues/221), [#222](https://github.com/JohanFalt/Foundry_WoD20/issues/222), [#272](https://github.com/JohanFalt/Foundry_WoD20/issues/272), [#131](https://github.com/JohanFalt/Foundry_WoD20/issues/131)
+- Added support for ranged weapons to use automatic fire - burst, full-auto and spray fire. [#280](https://github.com/JohanFalt/Foundry_WoD20/issues/280), [#275](https://github.com/JohanFalt/Foundry_WoD20/issues/275), [#65](https://github.com/JohanFalt/Foundry_WoD20/issues/65)
 - Added possibility to add your own values in select boxes. [#187](https://github.com/JohanFalt/Foundry_WoD20/issues/187)
-- Added Other Traits under Notes tab. [#259](https://github.com/JohanFalt/Foundry_WoD20/issues/259)[#210](https://github.com/JohanFalt/Foundry_WoD20/issues/210)
-- Added full support Secondary Abilities where you create your own. [#192](https://github.com/JohanFalt/Foundry_WoD20/issues/192)[#213](https://github.com/JohanFalt/Foundry_WoD20/issues/213)[#257](https://github.com/JohanFalt/Foundry_WoD20/issues/257)[#259](https://github.com/JohanFalt/Foundry_WoD20/issues/259)[#233](https://github.com/JohanFalt/Foundry_WoD20/issues/233)[#237](https://github.com/JohanFalt/Foundry_WoD20/issues/237)[#274](https://github.com/JohanFalt/Foundry_WoD20/issues/274)
+- Added Other Traits under Notes tab. [#259](https://github.com/JohanFalt/Foundry_WoD20/issues/259), [#210](https://github.com/JohanFalt/Foundry_WoD20/issues/210)
+- Added full support Secondary Abilities where you create your own. [#192](https://github.com/JohanFalt/Foundry_WoD20/issues/192), [#213](https://github.com/JohanFalt/Foundry_WoD20/issues/213), [#257](https://github.com/JohanFalt/Foundry_WoD20/issues/257), [#259](https://github.com/JohanFalt/Foundry_WoD20/issues/259), [#233](https://github.com/JohanFalt/Foundry_WoD20/issues/233), [#237](https://github.com/JohanFalt/Foundry_WoD20/issues/237), [#274](https://github.com/JohanFalt/Foundry_WoD20/issues/274)
 - All types of items has a reference field. [#265](https://github.com/JohanFalt/Foundry_WoD20/issues/265)
-- Added so you can alter the shown text for any ability under Settings -> Abilities able you to use specialities e.g Craft. [#161](https://github.com/JohanFalt/Foundry_WoD20/issues/161)[#258](https://github.com/JohanFalt/Foundry_WoD20/issues/258)
+- Added so you can alter the shown text for any ability under Settings -> Abilities able you to use specialities e.g Craft. [#161](https://github.com/JohanFalt/Foundry_WoD20/issues/161), [#258](https://github.com/JohanFalt/Foundry_WoD20/issues/258)
 - Equipped armor is automatically added to soak rolls. [#67](https://github.com/JohanFalt/Foundry_WoD20/issues/67)
 - Added so you can set weapon difficulty to variated. [#260](https://github.com/JohanFalt/Foundry_WoD20/issues/260)
 
 ### WtA Additions
 - Added a Shapeshift button. [#261](https://github.com/JohanFalt/Foundry_WoD20/issues/261)
-- Added an add button for fetish and talen items. [#228](https://github.com/JohanFalt/Foundry_WoD20/issues/228)[#239] (https://github.com/JohanFalt/Foundry_WoD20/issues/239)
+- Added an add button for fetish and talen items. [#228](https://github.com/JohanFalt/Foundry_WoD20/issues/228), [#239] (https://github.com/JohanFalt/Foundry_WoD20/issues/239)
 - Added an add button for gifts and rites. [#238](https://github.com/JohanFalt/Foundry_WoD20/issues/238)
 
 ### VtM Additions
 - Added possibility to add temporary generation value. [#217](https://github.com/JohanFalt/Foundry_WoD20/issues/217)
-- Some disciplines uses Roads/Path/Virtues. [#270](https://github.com/JohanFalt/Foundry_WoD20/issues/270)[#230](https://github.com/JohanFalt/Foundry_WoD20/issues/230)
+- Some disciplines uses Roads/Path/Virtues. [#270](https://github.com/JohanFalt/Foundry_WoD20/issues/270), [#230](https://github.com/JohanFalt/Foundry_WoD20/issues/230)
 
 ### MtA Additions
 - Added Resonance on Magic tab. [#190](https://github.com/JohanFalt/Foundry_WoD20/issues/190)
@@ -50,7 +50,7 @@
 
 ### General Bug fixes
 - Added bonus vanishes in some cases from dialogs. [#268](https://github.com/JohanFalt/Foundry_WoD20/issues/268)
-- Added a number of different missed texts to translate. [#241](https://github.com/JohanFalt/Foundry_WoD20/issues/241)[#246](https://github.com/JohanFalt/Foundry_WoD20/issues/241)
+- Added a number of different missed texts to translate. [#241](https://github.com/JohanFalt/Foundry_WoD20/issues/241), [#246](https://github.com/JohanFalt/Foundry_WoD20/issues/241)
 - Fixed graphical errors if using French. [#226](https://github.com/JohanFalt/Foundry_WoD20/issues/226)
 - Fixed translation for soak. [#243](https://github.com/JohanFalt/Foundry_WoD20/issues/243)
 - Fixed bug in calculation of wound penalty if more than one health level box. [#324](https://github.com/JohanFalt/Foundry_WoD20/issues/324)
