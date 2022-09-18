@@ -72,6 +72,7 @@ Rolls a frenzy roll.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_frenzyjpg.jpg" width="300px"> 
 
+Dialog.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/shapechange.svg" width="50px">
 
@@ -79,6 +80,7 @@ Rolls to shift form.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_shapechange.jpg" width="300px"> 
 
+Dialog.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
 
