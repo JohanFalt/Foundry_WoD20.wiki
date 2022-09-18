@@ -3,6 +3,8 @@
 ## Fix in 2.1.0
 
 ### General Additions
+- Added Changeling the Dreaming sheet. [7][325][225][221][197][127][220][222][272]
+- Added support for ranged weapons to use automatic fire - burst, full-auto and spray fire. [280][275][65]
 
 ### WtA Additions
 
@@ -11,6 +13,7 @@
 ### MtA Additions
 
 ### CtD Additions
+- Creature sheet supports Chimeras [332]
 
 ### General Changes
 
