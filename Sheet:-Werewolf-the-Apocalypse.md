@@ -1,7 +1,8 @@
-The Werewolf sheet it has Bio, Core, Combat, Gear, Gifts and Rites, Shapechange, Notes and Settings.
+The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear, Notes and Settings.
 
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="500px">
+
 
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
@@ -29,6 +30,25 @@ If you right-click a health box then it will automatically be cleared.
 Only Rank has a mechanical effect on the sheet. These are:
 - Which Gifts that can be added to the sheet.
 - Bonus to Frency Rolls are automatically added based on Rank.
+
+
+## Shapechange
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" width="500px">
+
+You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
+
+The total of the altered Attributes are written out beside each Attribute.
+
+
+## Gifts and Rites
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
+
+What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
+
+Example how to order your Gifts in the world:
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_item_gifts.jpg" height="300px">
+
 
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" width="500px">
@@ -60,31 +80,18 @@ Rolls a generic roll.
 - If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
 - If Frenzy us checked then any Wound Penalties are ignored in all rolls.
 
+
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" width="500px">
 
 To add Fetishes or Talens you create them in the World as create Fetish Item then set the correct type on it and then drag the item to the sheet.
 
-## Shapechange
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" width="500px">
-
-You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
-
-The total of the altered Attributes are written out beside each Attribute.
-
-## Gifts and Rites
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
-
-What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically.
-
-Example how to order your Gifts in the world:
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_item_gifts.jpg" height="300px">
 
 ## Notes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_notes.jpg" width="500px">
 
 By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
+
 
 ## Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_settings_attributes.jpg" width="500px">
