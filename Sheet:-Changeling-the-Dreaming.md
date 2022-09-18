@@ -30,11 +30,11 @@ The different Art powers is listed in order under each Art the sheet has.
 ### Arts
 To solve handling of Arts in Changeling the Dreaming you create a Power item of the type Art.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_art.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_art.jpg" width="300px">
 
 Art is the base power - Contract, Sovereign, and so on. As you add such item to the changeling sheet you can set what level you have on that power. You can't roll them, as it only works as a marking that you have that art and to what degree.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_artpower.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_artpower.jpg" width="300px">
 
 But if you wish to be able to roll the different powers within the art you need to create these as well as individual items.
 
@@ -42,16 +42,16 @@ But if you wish to be able to roll the different powers within the art you need 
 
 As you create these you are asked for what level the power is, if you need to roll it, what you roll and their description and system. 
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dreaming_unlisted.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dreaming_unlisted.jpg" width="400px">
 
 Then once you drag them to the sheet they end up as unlisted on the Dreaming tab as they hasn't been placed under a specific Art yet. 
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_art_select.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_art_select.jpg" width="400px">
 
 To do this you click on the headline of the unlisted power. A form will come up of the sheets Arts. You select which you want and then click save.\
 If a Power ended up on the wrong place, you just edit the Power on the sheet and click on the Clear connection button and select a new one.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_dreaming_roll.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_dreaming_roll.jpg" width="400px">
 
 As you roll a power you fill in the roll dialog for this and then roll. If you are to Unleash then just click that in.
 
