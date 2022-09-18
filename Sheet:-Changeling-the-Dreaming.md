@@ -36,10 +36,15 @@ But if you wish to be able to roll the different powers within the art you need 
 
 - The Power item type Art Power
 
-As you create these you are asked for what level the power is, if you need to roll it, what you roll and their description and system. Then once you drag them to the sheet they end up as unlisted on the Dreaming tab as they hasn't been placed under a specific Art yet. To do this you click on the headline of the unlisted power. A form will come up of the sheets Arts. You select which you want and then click save.\
-If a Power ended up on the wrong place, you just edit the Power on the sheet and click on the Clear connection button and select a new one.
+As you create these you are asked for what level the power is, if you need to roll it, what you roll and their description and system. 
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dreaming_unlisted.jpg" width="500px">
+
+Then once you drag them to the sheet they end up as unlisted on the Dreaming tab as they hasn't been placed under a specific Art yet. To do this you click on the headline of the unlisted power. A form will come up of the sheets Arts. You select which you want and then click save.\
+If a Power ended up on the wrong place, you just edit the Power on the sheet and click on the Clear connection button and select a new one.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_art_select.jpg" width="500px">
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dialog_art_select.jpg" width="500px">
 
 As you roll a power you fill in the roll dialog for this and then roll. If you are to Unleash then just click that in.
