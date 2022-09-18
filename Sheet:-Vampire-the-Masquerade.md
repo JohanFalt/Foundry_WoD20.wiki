@@ -114,11 +114,32 @@ If you right-click a health box then it will automatically be cleared.
 
 ## Settings
 
-### Moral Path
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" width="500px">
 
-Then as you select the moral path of the character you selected than under Settings -> Attributes. This automatically set which virtues you have.
+Value is the value of the attribute in itself.
+Bonus is if you wish to add a permanent dice bonus to the attribute.
+Total is the calculated value of the attribute.
+Max is the max value you can enter of the attribute.
+
+### Moral Path
+Then as you select the moral path of the character. This automatically set which virtues you have.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites.jpg" width="500px">
+
+If you need to add an ability that are not displayed on the sheet you just press REMOVED or if you wish to remove one just press ADDED.
+
+### Secondary Abilities
+If you need to add an ability that are not present you can add it as a Secondary Ability. You do this by pressing the add button on the right type of ability you wish to add - Talent, Skill och Knowledge. Then you just edit its name and it will appear among the other abilities as normal.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_secondaryability.jpg" width="300px">
+
+As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" width="500px">
+
+If you need to alter which type of damage you are allowed to soak. The total soak value is also listed per type of damage in the first box. The second one holds the number of bonus dices you might have in a particular type of damage.
+
+If you for some reason have more health boxes than normal you can alter this in the value box under Health.\
+Altering the penalty box alters the wound penalty for that level.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_sheet.jpg" width="500px">
