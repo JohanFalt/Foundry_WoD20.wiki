@@ -143,3 +143,5 @@ If you for some reason have more health boxes than normal you can alter this in 
 Altering the penalty box alters the wound penalty for that level.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_sheet.jpg" width="500px">
+
+This setting is for if you wish the sheet to show the typical creature font or not.
