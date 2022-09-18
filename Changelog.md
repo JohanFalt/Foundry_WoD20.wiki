@@ -20,7 +20,7 @@
 
 ### VtM Additions
 - Added possibility to add temporary generation value. [217]
-- Some disciplines uses Roads/Path. [270]
+- Some disciplines uses Roads/Path/Virtues. [270][230]
 
 ### MtA Additions
 - Added Resonance on Magic tab. [190]
@@ -34,6 +34,8 @@
 - German is up to date. [335]
 - Added possibility to set format the text of Power descriptions. [271]
 - Added possibility to set format to description fields in the sheets. [235]
+- Health boxes are always listed in a line.
+- Bloodbounds can be seen on all sheets. [218]
 
 ### WtA Changes
 - Only Nagah and Garou can reach rank 6. [249]
