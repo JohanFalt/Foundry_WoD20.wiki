@@ -43,6 +43,7 @@
 ### WtA Changes
 - Only Nagah and Garou can reach rank 6. [#249](https://github.com/JohanFalt/Foundry_WoD20/issues/249)
 - Nagah don't have Rank. [#242](https://github.com/JohanFalt/Foundry_WoD20/issues/242)
+- If your temporary Rage goes beyond your permanent one a warning pops up.
 
 ### VtM Changes
 - Added Inconnu and True Black Hand. [#251](https://github.com/JohanFalt/Foundry_WoD20/issues/251)
