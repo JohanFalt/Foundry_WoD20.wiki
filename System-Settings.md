@@ -15,6 +15,7 @@ _Certain rules are excluded from the rule of one according to the rules. No succ
 This is not as big setting as it looks at first glance. Instead if it is set at 5th ed then:
 - Attributes Appearance and Perception are replaced by Composure and Resolve.
 - Permanent Willpower is calculated by the sum of Composure and Resolve.
+- Possible speciallities in Composure or Resolve is automatically calculated with Willpower rolls regarding the outcome of a 0.
 
 If it is set to 20th edition, which is default of the System then you go by the rules in the book.
 
