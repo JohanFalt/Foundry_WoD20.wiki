@@ -3,12 +3,21 @@
 ## Fix in 2.2.0
 
 ### General Additions
-- Added Hunter the Reckoning sheet. [#8](https://github.com/JohanFalt/Foundry_WoD20/issues/8), [#412](https://github.com/JohanFalt/Foundry_WoD20/issues/412), [#417](https://github.com/JohanFalt/Foundry_WoD20/issues/417)
+- Added Hunter the Reckoning sheet. [#8](https://github.com/JohanFalt/Foundry_WoD20/issues/8), [#412]
+(https://github.com/JohanFalt/Foundry_WoD20/issues/412), [#417](https://github.com/JohanFalt/Foundry_WoD20/issues/417)
 
 ### General Changes
+- Everyone can change item's names. [#416](https://github.com/JohanFalt/Foundry_WoD20/issues/416)
+- Other traits can now be rolled and have descritions as any power. [#411](https://github.com/JohanFalt/Foundry_WoD20/issues/411)
+
+### WtA Changes
+- Kinfolk can roll fetishes. [#398](https://github.com/JohanFalt/Foundry_WoD20/issues/398)
 
 ### General Bug fixes
+
 ### MtA Bug fixes
+- Fixed rolling Rotes caused name be undefined. [#396](https://github.com/JohanFalt/Foundry_WoD20/issues/396)
+- Fixed problems with saving Foxus. [#399](https://github.com/JohanFalt/Foundry_WoD20/issues/399)
 - Fixed problems with setting Time ratings on Rotes. [#419](https://github.com/JohanFalt/Foundry_WoD20/issues/419)
 
 ## Fix in 2.1.0
