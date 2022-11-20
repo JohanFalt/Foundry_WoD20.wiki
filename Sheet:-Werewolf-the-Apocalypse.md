@@ -82,6 +82,10 @@ Rolls to shift form.
 
 Dialog.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/remainactive.svg" width="50px">
+
+Rolls a remains active roll.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
 
 Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
