@@ -4,20 +4,30 @@
 
 ### General Additions
 - Added Hunter the Reckoning sheet. [#8](https://github.com/JohanFalt/Foundry_WoD20/issues/8), [#412](https://github.com/JohanFalt/Foundry_WoD20/issues/412), [#417](https://github.com/JohanFalt/Foundry_WoD20/issues/417)
+- Added so Mortals can get the other sheets advantages. [#87](https://github.com/JohanFalt/Foundry_WoD20/issues/87)
 - Added Mortals to be kinfolk. [#390](https://github.com/JohanFalt/Foundry_WoD20/issues/390)
 - Added Mortals to be ghouls. [#84](https://github.com/JohanFalt/Foundry_WoD20/issues/84)
 - Added so you are able to see wound penalty in rolls and able to ignore the penalty. [#376](https://github.com/JohanFalt/Foundry_WoD20/issues/376), [#377](https://github.com/JohanFalt/Foundry_WoD20/issues/377)
+- Added so the max rating of abilities can be set in the Settings. [#333](https://github.com/JohanFalt/Foundry_WoD20/issues/333)
 
 ### WtA Additions
 - Added a remain active icon. [#375](https://github.com/JohanFalt/Foundry_WoD20/issues/375)
+- As you change forms, the form is visible on the token. [#229](https://github.com/JohanFalt/Foundry_WoD20/issues/229)
 
 ### General Changes
 - Everyone can change item's names. [#416](https://github.com/JohanFalt/Foundry_WoD20/issues/416)
 - Other traits can now be rolled and have descritions as any power. [#411](https://github.com/JohanFalt/Foundry_WoD20/issues/411)
+- Background area on Bio has editor. [#370](https://github.com/JohanFalt/Foundry_WoD20/issues/370)
+- Fixed so some abilities can both be listed in different areas depending on the sheet. [#374](https://github.com/JohanFalt/Foundry_WoD20/issues/374)
+- Removed the clear icon. Instead you just click on the values to set value to 0. [#189](https://github.com/JohanFalt/Foundry_WoD20/issues/189), [#252](https://github.com/JohanFalt/Foundry_WoD20/issues/252)
+- Items now use splat fonts. [#214](https://github.com/JohanFalt/Foundry_WoD20/issues/214)
 
 ### WtA Changes
 - Kinfolk can roll fetishes. [#398](https://github.com/JohanFalt/Foundry_WoD20/issues/398)
 - Icons are visible on Core/Shift/Combat tab. [#364](https://github.com/JohanFalt/Foundry_WoD20/issues/364)
+
+### MtA Changes
+- Showing health on Core tab. [#366](https://github.com/JohanFalt/Foundry_WoD20/issues/366)
 
 ### CtD Changes
 - Fixed the graphics of the dreaming tab. [#362](https://github.com/JohanFalt/Foundry_WoD20/issues/362)
@@ -26,6 +36,7 @@
 - Fixed Tooltip on Creature sheet. [#388](https://github.com/JohanFalt/Foundry_WoD20/issues/388)
 - Fixed rolling power graphics on Creature sheet. [#389](https://github.com/JohanFalt/Foundry_WoD20/issues/389)
 - Fixed translation problems. [#392](https://github.com/JohanFalt/Foundry_WoD20/issues/392)
+- Fixed newly created power items, some had problems with description. [#368](https://github.com/JohanFalt/Foundry_WoD20/issues/368)
 
 ### WtA Bug fixes
 - Fixed tooltip on active gifts not visible on combat tab. [#386](https://github.com/JohanFalt/Foundry_WoD20/issues/386)
