@@ -3,8 +3,12 @@
 ## Fix in 2.2.0
 
 ### General Additions
-### WtA Additions
-### VtM Additions
+
+### General Changes
+
+### General Bug fixes
+### MtA Bug fixes
+- Fixed problems with setting Time ratings on Rotes. [#419](https://github.com/JohanFalt/Foundry_WoD20/issues/419)
 
 ## Fix in 2.1.0
 
