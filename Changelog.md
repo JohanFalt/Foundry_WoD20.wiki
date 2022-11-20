@@ -17,6 +17,13 @@
 - Fixed Tooltip on Creature sheet. [#388](https://github.com/JohanFalt/Foundry_WoD20/issues/388)
 - Fixed rolling power graphics on Creature sheet. [#389](https://github.com/JohanFalt/Foundry_WoD20/issues/389)
 
+### WtA Bug fixes
+- Fixed tooltip on active gifts not visible on combat tab. [#386](https://github.com/JohanFalt/Foundry_WoD20/issues/386)
+- Fixed problems with rolling fetish or talens. [#385](https://github.com/JohanFalt/Foundry_WoD20/issues/385)
+
+### VtM Bug fixes
+- Fixed graphical problems with disciplines without rolling. [#387](https://github.com/JohanFalt/Foundry_WoD20/issues/387)
+
 ### MtA Bug fixes
 - Fixed rolling Rotes caused name be undefined. [#396](https://github.com/JohanFalt/Foundry_WoD20/issues/396)
 - Fixed problems with saving Foxus. [#399](https://github.com/JohanFalt/Foundry_WoD20/issues/399)
