@@ -72,7 +72,7 @@ Rolls a frenzy roll.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_frenzyjpg.jpg" width="300px"> 
 
-Dialog.
+Select the current moon phase and then just roll.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/shapechange.svg" width="50px">
 
@@ -80,7 +80,7 @@ Rolls to shift form.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_shapechange.jpg" width="300px"> 
 
-Dialog.
+Select what form you are to change into, the present form will be already selected. If not enough successes are rolled continue the next turn.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/remainactive.svg" width="50px">
 
