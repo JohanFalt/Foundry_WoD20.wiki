@@ -4,6 +4,7 @@
 
 ### General Additions
 - Added Hunter the Reckoning sheet. [#8](https://github.com/JohanFalt/Foundry_WoD20/issues/8), [#412](https://github.com/JohanFalt/Foundry_WoD20/issues/412), [#417](https://github.com/JohanFalt/Foundry_WoD20/issues/417)
+- Added a new World setting so you can decide the form of getting Edges in Hunter the Reckoning. [#417](https://github.com/JohanFalt/Foundry_WoD20/issues/417)
 - Added so Mortals can get the other sheets advantages. [#87](https://github.com/JohanFalt/Foundry_WoD20/issues/87)
 - Added Mortals to be kinfolk. [#390](https://github.com/JohanFalt/Foundry_WoD20/issues/390)
 - Added Mortals to be ghouls. [#84](https://github.com/JohanFalt/Foundry_WoD20/issues/84)
