@@ -1,5 +1,11 @@
 # Changelog
 
+## Fix in 2.2.0
+
+### General Additions
+### WtA Additions
+### VtM Additions
+
 ## Fix in 2.1.0
 
 ### General Additions
