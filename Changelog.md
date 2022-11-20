@@ -4,6 +4,7 @@
 
 ### General Additions
 - Added Hunter the Reckoning sheet. [#8](https://github.com/JohanFalt/Foundry_WoD20/issues/8), [#412](https://github.com/JohanFalt/Foundry_WoD20/issues/412), [#417](https://github.com/JohanFalt/Foundry_WoD20/issues/417)
+- Added Mortals to be kinfolk. [#390](https://github.com/JohanFalt/Foundry_WoD20/issues/390)
 
 ### General Changes
 - Everyone can change item's names. [#416](https://github.com/JohanFalt/Foundry_WoD20/issues/416)
@@ -13,6 +14,8 @@
 - Kinfolk can roll fetishes. [#398](https://github.com/JohanFalt/Foundry_WoD20/issues/398)
 
 ### General Bug fixes
+- Fixed Tooltip on Creature sheet. [#388](https://github.com/JohanFalt/Foundry_WoD20/issues/388)
+- Fixed rolling power graphics on Creature sheet. [#389](https://github.com/JohanFalt/Foundry_WoD20/issues/389)
 
 ### MtA Bug fixes
 - Fixed rolling Rotes caused name be undefined. [#396](https://github.com/JohanFalt/Foundry_WoD20/issues/396)
