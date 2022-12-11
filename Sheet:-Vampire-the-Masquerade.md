@@ -34,6 +34,10 @@ Health is handled by you left-click on the health boxes and then they add bashin
 If you right-click a health box then it will automatically be cleared.
 
 ## Disciplines
+To add a Discipline you first need to create it. You do this in the Item section of Foundry. Create a Power item, set its type to Discipline or Discipline Power and as you are done, then you drag the power itself to the sheet that are to have it.
+
+To clarify the meaning of these two types - A Power item that has the type of Discipline are the disciplines themselves, Auspec, Potence and so on. The Power item that have the type of Discipline Power are the individual power of a Discipline. See below for further explenation.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" width="500px">
 
 ### Discipline and Paths
