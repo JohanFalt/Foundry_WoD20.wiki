@@ -103,6 +103,8 @@ Total is the calculated value of the attribute.
 Max is the max value you can enter of the attribute.
 
 ### Abilities
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_setting_abilites.jpg" width="500px">
+
 If you need to add an ability that are not displayed on the sheet you just press REMOVED or if you wish to remove one just press ADDED.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_setting_abilites_edit.jpg" width="500px">
@@ -114,13 +116,19 @@ The setting of Max rating is used in those cases you have the need to be able to
 #### Secondary Abilities
 If you need to add an ability that are not present you can add it as a Secondary Ability. You do this by pressing the add button on the right type of ability you wish to add - Talent, Skill och Knowledge. Then you just edit its name and it will appear among the other abilities as normal.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_secondaryability.jpg" width="300px">
+
 As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
 
 ### Combat
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_setting_combat.jpg" width="500px">
+
 If you need to alter which type of damage you are allowed to soak. The total soak value is also listed per type of damage in the first box. The second one holds the number of bonus dices you might have in a particular type of damage.
 
 If you for some reason have more health boxes than normal you can alter this in the value box under Health.\
 Altering the penalty box alters the wound penalty for that level.
 
 ### Sheet settings
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_setting_sheet.jpg" width="500px">
+
 This setting is for if you wish the sheet to show the typical creature font or not.
