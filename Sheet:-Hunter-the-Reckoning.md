@@ -84,6 +84,9 @@ Health is handled by you left-click on the health boxes and then they add bashin
 If you right-click a health box then it will automatically be cleared.
 
 
+## Gear
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_gear.jpg" width="500px">
+
 ## Settings
 
 ### Attributes
