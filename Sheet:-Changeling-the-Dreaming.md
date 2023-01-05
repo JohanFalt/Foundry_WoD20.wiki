@@ -13,7 +13,7 @@ The sheet shows the added Antithesis, Birthrights and Frailty from the Bio tab.
 If you need to add more than 5 dots in any attribute you can set this under Settings Tab -> Attributes by altering the attribute's max value.
 
 ### Abilities
-If you want to add Abilities that aren't listed then you can do this under Settings Tab -> Abilities.
+If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
 ### Advantages
 To clear Glamour, Nightmare, Banality or Willpower, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
