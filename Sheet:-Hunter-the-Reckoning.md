@@ -87,6 +87,11 @@ If you right-click a health box then it will automatically be cleared.
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_gear.jpg" width="500px">
 
+
+## Notes
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_notes.jpg" width="500px">
+
+
 ## Settings
 
 ### Attributes
