@@ -123,7 +123,7 @@ By clicking on the Add-button you automatically add that type of Feature Item to
 ### Attributes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_attributes.jpg" width="500px">
 
-Value is the value of the attribute in itself.
+Value is the value of the attribute in itself.\ 
 Bonus is if you wish to add a permanent dice bonus to the attribute.
 Total is the calculated value of the attribute.
 Max is the max value you can enter of the attribute.
