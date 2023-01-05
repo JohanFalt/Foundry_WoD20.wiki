@@ -12,7 +12,7 @@ Your total attributes with form bonus can be seen next to each.
 To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
 
 ### Abilities
-If you want to add Abilities that aren't listed then you can do this under Settings Tab -> Abilities.
+If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
 ### Advantages
 To clear Arete or Willpower reduce it to 1, then click on '1' again and it will clear.
