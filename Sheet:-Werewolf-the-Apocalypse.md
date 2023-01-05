@@ -13,7 +13,7 @@ Your total attributes with form bonus can be seen next to each.
 To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
 
 ### Abilities
-If you want to add Abilities that aren't listed then you can do this under Settings Tab -> Abilities.
+If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
 
