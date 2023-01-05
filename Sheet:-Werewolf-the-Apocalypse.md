@@ -156,6 +156,8 @@ If you need to alter which type of damage you are allowed to soak. The total soa
 If you for some reason have more health boxes than normal you can alter this in the value box under Health.\
 Altering the penalty box alters the wound penalty for that level.
 
+
+### Sheet settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_sheet.jpg" width="500px">
 
 This setting is for if you wish the sheet to show the typical creature font or not.
