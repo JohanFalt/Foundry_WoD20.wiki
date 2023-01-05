@@ -91,6 +91,8 @@ If you right-click a health box then it will automatically be cleared.
 ## Notes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_notes.jpg" width="500px">
 
+By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
+
 
 ## Settings
 
