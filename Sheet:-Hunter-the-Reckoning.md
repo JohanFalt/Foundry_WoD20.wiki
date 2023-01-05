@@ -42,7 +42,11 @@ But if you wish to be able to roll the different powers within the disciplines o
 
 - The Power item type Edge Power
 
-As you create these you are asked for what level the power is, if you need to roll it, what you roll and their description and system. Then once you drag them to the sheet they end up as unlisted on the Edge tab as they hasn't been placed under an Edge yet. To do this you click on the headline of the unlisted power. A form will come up of the sheets Edge depending on what type of Power it is. You select which you want and then click save.\
+As you create these you are asked for what level the power is, if you need to roll it, what you roll and their description and system. 
+
+
+
+Then once you drag them to the sheet they end up as unlisted on the Edge tab as they hasn't been placed under an Edge yet. To do this you click on the headline of the unlisted power. A form will come up of the sheets Edge depending on what type of Power it is. You select which you want and then click save.\
 If a Power ended up on the wrong place, you just edit the Power on the sheet and click on the Clear connection button and select a new one.
 
 
