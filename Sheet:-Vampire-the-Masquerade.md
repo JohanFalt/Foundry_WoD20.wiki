@@ -140,6 +140,12 @@ The number of bonus dices you have on frenzy.
 
 If you need to add an ability that are not displayed on the sheet you just press REMOVED or if you wish to remove one just press ADDED.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites_edit.jpg" width="500px">
+
+If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
+
+The setting of Max rating is used in those cases you have the need to be able to set an ability to above 5, or for that matter limit the ratings of all abilities below 5. If a vampire has a low generation enough to alter this then it is handled automatically by the system as you change the generation in Bio.
+
 ### Secondary Abilities
 If you need to add an ability that are not present you can add it as a Secondary Ability. You do this by pressing the add button on the right type of ability you wish to add - Talent, Skill och Knowledge. Then you just edit its name and it will appear among the other abilities as normal.
 
