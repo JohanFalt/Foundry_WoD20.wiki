@@ -101,6 +101,8 @@ As you edit it you can set if the ability is some kind of weapon ability. If thi
 ### Power
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_power.jpg" width="500px">
 
+In those cases the Mage has gotten permanent Paradox you edit this here. This is then added to the paradox rating on the sheet automatically.
+
 
 ### Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_combat.jpg" width="500px">
