@@ -19,6 +19,11 @@ This is not as big setting as it looks at first glance. Instead if it is set at 
 
 If it is set to 20th edition, which is default of the System then you go by the rules in the book.
 
+# Hunter Settings
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_hunter.jpg" width="400px">
+
+## Gaining Edge settings
+
 # Permission Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_permission.jpg" width="400px">
 
