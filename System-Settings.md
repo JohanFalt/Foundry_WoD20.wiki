@@ -23,6 +23,7 @@ If it is set to 20th edition, which is default of the System then you go by the 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_hunter.jpg" width="400px">
 
 ## Gaining Edge settings
+In Hunter the Reckoning there are two possible ways to gain Edges. You can either spend Virtue Points or Experience. Depending on what rule you use the graphics on the Hunter sheet adapts to it.
 
 # Permission Settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/settings_permission.jpg" width="400px">
