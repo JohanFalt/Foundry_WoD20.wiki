@@ -1,5 +1,6 @@
 The Vampire sheet it has Bio, Core, Disciplines, Combat, Gear, Notes and Settings.
 
+
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" width="500px">
 
@@ -8,7 +9,7 @@ You set generation in Bio tab. The selected generation then adapts the sheet bas
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio_generation.jpg" width="500px">
 
-If you need to add temporary generation you set the sheet to edit mode and then set the temporary generation you have for the moment.
+If you need to add temporary generation you set the sheet to edit mode and then click on the the "-" icon. If you then wish to clear it again you click on the eraser icon.
 
 
 ## Core
@@ -32,6 +33,7 @@ To set your decided morality e.g Humanity you set this at Settings -> Attributes
 Health is handled by you left-click on the health boxes and then they add bashing damage to them. Clicking on a box with a damage on it already will increase it one step up. If the damage already was Aggravated then it will be cleared.
 
 If you right-click a health box then it will automatically be cleared.
+
 
 ## Disciplines
 To add a Discipline you first need to create it. You do this in the Item section of Foundry. Create a Power item, set its type to Discipline or Discipline Power and as you are done, then you drag the power itself to the sheet that are to have it.
