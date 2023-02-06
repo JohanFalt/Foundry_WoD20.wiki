@@ -21,11 +21,20 @@
 ### WtA Changes
 - The bonus' a werewolf has in hispo and lupus in perception rolls is automatically calculated. [#494](https://github.com/JohanFalt/Foundry_WoD20/issues/494)
 
+### CtD Changes
+- Able to roll Realms with rating 0. [#428](https://github.com/JohanFalt/Foundry_WoD20/issues/428)
+
 ### General Bug fixes
 - Fixed problem with that player's couldn't read an item's description unless it was connected to a sheet. [#502](https://github.com/JohanFalt/Foundry_WoD20/issues/502)
 
 ### VtM Bug fixes
 - Fixed so new secondary abilities and powers get the correct max value based on generation. [#472](https://github.com/JohanFalt/Foundry_WoD20/issues/472)
+
+### MtA Bug fixes
+- Fixed so the top Rote can be selected. [#447](https://github.com/JohanFalt/Foundry_WoD20/issues/447)
+
+### CtD Bug fixes
+- Fixed difficulty error using Time/Scene. [#436](https://github.com/JohanFalt/Foundry_WoD20/issues/436)
 
 ### Spirit Bug fixes
 - Fixed problem with Essence handling. [#471](https://github.com/JohanFalt/Foundry_WoD20/issues/471)
