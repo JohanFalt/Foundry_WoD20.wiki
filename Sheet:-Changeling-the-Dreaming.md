@@ -71,11 +71,6 @@ Adding weapons or armors can be done by creating them in the World as create Mel
 
 Armor Ratings are automatically added if the armor is marked as equipped. More than one armor can be equipped at the same time.
 
-### Secondary Abilities
-Some weapons has secondary abilities as ability to use in the roll. To do this you set the ability to be Secondary Ability. Then as you do the roll from the sheet you first pick the correct secondary ability to use and as you do the system save the selected ability and will be using it in the future.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_weapon_secondary.jpg" width="300px">
-
 ### Macro buttons
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
