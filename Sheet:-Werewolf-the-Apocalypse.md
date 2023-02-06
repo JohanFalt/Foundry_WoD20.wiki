@@ -59,11 +59,6 @@ Armor Ratings are not automatically added to Soak rolls and must be added manual
 
 Active Gifts work as a reminder to what Gifts that has been set to be Active making it easier to see what bonuses the Characted has. Some bonuses like in the example above Razor Claws it is recommended to edit a claw Attack Item to automaticallty add the bonuses Razor Claws has.
 
-### Secondary Abilities
-Some weapons has secondary abilities as ability to use in the roll. To do this you set the ability to be Secondary Ability. Then as you do the roll from the sheet you first pick the correct secondary ability to use and as you do the system save the selected ability and will be using it in the future.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_weapon_secondary.jpg" width="300px">
-
 ### Macro buttons
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
