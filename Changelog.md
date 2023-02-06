@@ -3,13 +3,16 @@
 ## Fix in 2.3.0
 
 ### General Additions 
-- Added [bonus system](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Bonuses). [#352](https://github.com/JohanFalt/Foundry_WoD20/issues/352), [#479](https://github.com/JohanFalt/Foundry_WoD20/issues/479), [#488](https://github.com/JohanFalt/Foundry_WoD20/issues/488), [#489](https://github.com/JohanFalt/Foundry_WoD20/issues/489), [#490](https://github.com/JohanFalt/Foundry_WoD20/issues/490), [#223](https://github.com/JohanFalt/Foundry_WoD20/issues/223), [#223](https://github.com/JohanFalt/Foundry_WoD20/issues/223)
+- Added Demon the Fallen. [#139](https://github.com/JohanFalt/Foundry_WoD20/issues/139)
+- Added [bonus system](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Bonuses). [#352](https://github.com/JohanFalt/Foundry_WoD20/issues/352), [#479](https://github.com/JohanFalt/Foundry_WoD20/issues/479), [#488](https://github.com/JohanFalt/Foundry_WoD20/issues/488), [#489](https://github.com/JohanFalt/Foundry_WoD20/issues/489), [#490](https://github.com/JohanFalt/Foundry_WoD20/issues/490), [#223](https://github.com/JohanFalt/Foundry_WoD20/issues/223), [#223](https://github.com/JohanFalt/Foundry_WoD20/issues/223), [#485](https://github.com/JohanFalt/Foundry_WoD20/issues/485)
 - Added system setting to view sheet as limited. [#470](https://github.com/JohanFalt/Foundry_WoD20/issues/470), [#106](https://github.com/JohanFalt/Foundry_WoD20/issues/106), [#487](https://github.com/JohanFalt/Foundry_WoD20/issues/487)
 - Added money under gear. [#500](https://github.com/JohanFalt/Foundry_WoD20/issues/500)
 
 ### General Changes
 - Altered how speciallities are edited and shown. [#465](https://github.com/JohanFalt/Foundry_WoD20/issues/465)
 - All text areas are now using the editors albing you to drag/drop Foundry entities into them. [#495](https://github.com/JohanFalt/Foundry_WoD20/issues/495)
+- Added so you can collapse the lists in the Notes tab. [#476](https://github.com/JohanFalt/Foundry_WoD20/issues/476)
+- As you add main powers to the world the system adds these to lists that can be selected as you open an unconnected power. Once this is done if a character already have this power on their sheet the power is then automatically connected to it. [#483](https://github.com/JohanFalt/Foundry_WoD20/issues/483)
 
 ### WtA Changes
 - The bonus' a werewolf has in hispo and lupus in perception rolls is automatically calculated. [#494](https://github.com/JohanFalt/Foundry_WoD20/issues/494)
