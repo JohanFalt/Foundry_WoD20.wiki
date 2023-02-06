@@ -149,11 +149,7 @@ If you set the sheet to edit then you will be able to change what names an exist
 The setting of Max rating is used in those cases you have the need to be able to set an ability to above 5, or for that matter limit the ratings of all abilities below 5. If a vampire has a low generation enough to alter this then it is handled automatically by the system as you change the generation in Bio.
 
 #### Secondary Abilities
-If you need to add an ability that are not present you can add it as a Secondary Ability. You do this by pressing the add button on the right type of ability you wish to add - Talent, Skill och Knowledge. Then you just edit its name and it will appear among the other abilities as normal.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_secondaryability.jpg" width="300px">
-
-As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
+To read more about [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) click the link.
 
 ### Combat
 
