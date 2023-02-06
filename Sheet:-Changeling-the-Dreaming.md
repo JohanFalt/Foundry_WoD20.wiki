@@ -25,14 +25,9 @@ To record the sheet's imbalance rating you right-click the permanent Willpower d
 ## Dreaming
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_dreaming.jpg" width="500px">
 
-The different Art powers is listed in order under each Art the sheet has.
+The different Art powers is listed in order under each Art the sheet has. All realms are automatically added to the sheet. To add an Art you first need to create it.  You do this in the Item section of Foundry. Create a Power item, set its type to Art or Art Power and as you are done, then you drag the power itself to the sheet that are to have it.
 
-### Arts
-To add an Art you first need to create it. You do this in the Item section of Foundry. Create a Power item, set its type to Art or Art Power and as you are done, then you drag the power itself to the sheet that are to have it.
-
-To clarify the meaning of these two types - A Power item that has the type of Art are the arts themselves, Autumn, Spring and so on. The Power item that have the type of Art Power are the individual power of an Art. See below for further explenation.
-
-To solve handling of Arts in Changeling the Dreaming you create a Power item of the type Art.
+How this is done can be read [HERE](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Powers).
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_art.jpg" width="300px">
 
