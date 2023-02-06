@@ -32,6 +32,10 @@ To add an Edge you first need to create it. You do this in the Item section of F
 To clarify the meaning of these two types - A Power item that has the type of Edge are the edges themselves, Innocence, Judge and so on. The Power item that have the type of Edge Power are the individual power of an Edge. See below for further explenation.
 
 ### Edges
+To add an Edge you first need to create it. You do this in the Item section of Foundry. Create a Power item, set its type to Edge or Edge Power and as you are done, then you drag the power itself to the sheet that are to have it.
+
+How this is done can be read [HERE](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Powers).
+
 To solve handling of Edges Hunter the Reckoning these two were separated into two different units.
 
 - The Power item type Edge
