@@ -8,11 +8,10 @@ You add a new ability by pressing the add button on the right type of ability yo
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_secondaryability.jpg" width="300px">
 
+
+## Weapons
 As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
 
 To be able to let a weapon use a secondary ability you select CUSTOM on the ability selection, then when you use the weapon for the first time you get the opportunitet to select which secondary ability you wish to use.
-
-### Secondary Abilities
-Some weapons has secondary abilities as ability to use in the roll. To do this you set the ability to be Secondary Ability. Then as you do the roll from the sheet you first pick the correct secondary ability to use and as you do the system save the selected ability and will be using it in the future.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_weapon_secondary.jpg" width="300px">
