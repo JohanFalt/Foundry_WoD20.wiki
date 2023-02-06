@@ -1,5 +1,25 @@
 # Changelog
 
+## Fix in 2.3.0
+
+### General Additions 
+- Added [bonus system](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Bonuses). [#352](https://github.com/JohanFalt/Foundry_WoD20/issues/352), [#479](https://github.com/JohanFalt/Foundry_WoD20/issues/479), [#488](https://github.com/JohanFalt/Foundry_WoD20/issues/488), [#489](https://github.com/JohanFalt/Foundry_WoD20/issues/489), [#490](https://github.com/JohanFalt/Foundry_WoD20/issues/490), [#223](https://github.com/JohanFalt/Foundry_WoD20/issues/223), [#223](https://github.com/JohanFalt/Foundry_WoD20/issues/223)
+- Added system setting to view sheet as limited. [#470](https://github.com/JohanFalt/Foundry_WoD20/issues/470), [#106](https://github.com/JohanFalt/Foundry_WoD20/issues/106), [#487](https://github.com/JohanFalt/Foundry_WoD20/issues/487)
+- Added money under gear. [#500](https://github.com/JohanFalt/Foundry_WoD20/issues/500)
+
+### General Changes
+- Altered how speciallities are edited and shown. [#465](https://github.com/JohanFalt/Foundry_WoD20/issues/465)
+- All text areas are now using the editors albing you to drag/drop Foundry entities into them. [#495](https://github.com/JohanFalt/Foundry_WoD20/issues/495)
+
+### WtA Changes
+- The bonus' a werewolf has in hispo and lupus in perception rolls is automatically calculated. [#494](https://github.com/JohanFalt/Foundry_WoD20/issues/494)
+
+### General Bug fixes
+- Fixed problem with that player's couldn't read an item's description unless it was connected to a sheet. [#502](https://github.com/JohanFalt/Foundry_WoD20/issues/502)
+
+### Spirit Bug fixes
+- Fixed problem with Essence handling. [#471](https://github.com/JohanFalt/Foundry_WoD20/issues/471)
+
 ## Fix in 2.2.0
 
 ### General Additions
