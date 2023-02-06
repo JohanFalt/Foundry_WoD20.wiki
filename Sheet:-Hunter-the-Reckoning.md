@@ -25,33 +25,9 @@ If you right-click a health box then it will automatically be cleared.
 
 
 ## Edges
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_edges.jpg" width="500px">
-
-To add an Edge you first need to create it. You do this in the Item section of Foundry. Create a Power item, set its type to Edge or Edge Power and as you are done, then you drag the power itself to the sheet that are to have it.
-
-To clarify the meaning of these two types - A Power item that has the type of Edge are the edges themselves, Innocence, Judge and so on. The Power item that have the type of Edge Power are the individual power of an Edge. See below for further explenation.
-
-### Edges
 To add an Edge you first need to create it. You do this in the Item section of Foundry. Create a Power item, set its type to Edge or Edge Power and as you are done, then you drag the power itself to the sheet that are to have it.
 
 How this is done can be read [HERE](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Powers).
-
-To solve handling of Edges Hunter the Reckoning these two were separated into two different units.
-
-- The Power item type Edge
-
-Both Edge and Edge Path are the base power - Innocence, Judge, and so on. As you add such items to the vampire sheet you can set what level you have on that power. You can't roll it, as it only works as a marking that you have that discipline of path, and for some this might fully be enough.
-
-But if you wish to be able to roll the different powers within the disciplines or path you need to create these as well as individual items.
-
-- The Power item type Edge Power
-
-As you create these you are asked for what level the power is, if you need to roll it, what you roll and their description and system. 
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/hunter_edges_unlisted.jpg" width="500px">
-
-Then once you drag them to the sheet they end up as unlisted on the Edge tab as they hasn't been placed under an Edge yet. To do this you click on the headline of the unlisted power. A form will come up of the sheets Edge depending on what type of Power it is. You select which you want and then click save.\
-If a Power ended up on the wrong place, you just edit the Power on the sheet and click on the Clear connection button and select a new one.
 
 
 ## Combat
