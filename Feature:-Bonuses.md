@@ -8,7 +8,8 @@ Fortitude
         - Fortitude normal (add level dice to soak)
 
 Potence
-	- Potence normal (add level dice to roll with strength value)\.
+	- Potence normal (add level dice to roll with strength value)
+
 	- Potence with blood (add level number automatic strength successes)
 	
 You then activate the discipline power as you use the "correct" bonus. You also need to update the bonus as the level of the discipline increase.
