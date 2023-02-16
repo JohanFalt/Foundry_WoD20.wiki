@@ -1,4 +1,4 @@
-##Potence and Celerity
+## Potence and Celerity
 Celerity, Fortitude and Potence are special. They have effect in itself so what you do is add discipline powers containing the bonus you need when it is active.
 
 Celerity
