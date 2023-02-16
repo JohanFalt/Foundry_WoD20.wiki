@@ -36,7 +36,7 @@ If you right-click a health box then it will automatically be cleared.
 
 
 ## Disciplines
-To add a Discipline, Discipline Path or a Ritual you first need to create it. You do this in the Item section of Foundry. Create a Power item, set its type and then you are done. You then drag the power itself to the sheet that are to have it.
+To add a Discipline, Discipline Path or a Ritual you can either click on the + icon or you can create them as items in Foundry. Create a Power item, set its type and then you are done. You then drag the power itself to the sheet that are to have it.
 
 How this is done can be read [HERE](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Powers).
 
