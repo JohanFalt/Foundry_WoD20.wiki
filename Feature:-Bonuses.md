@@ -1,6 +1,8 @@
 ## Bonus types
 There are several types of bonuses in the system that can be used in most powers and abilities. All bonuses stacks.
 
+To add a bonus you create it on the sheet connected to the feature you wish to have it.
+
 ### Attribute bonus
 This is a bonus that adds to the total of attribute itself.
 
