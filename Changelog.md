@@ -1,5 +1,10 @@
 # Changelog
 
+## Fix in 3.0.0
+
+### General Additions
+Support Foundry v11.
+
 ## Fix in 2.3.0
 
 ### General Additions 
