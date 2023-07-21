@@ -24,7 +24,7 @@
 - If you wish to use rage penalty is a setting. [#619](https://github.com/JohanFalt/Foundry_WoD20/issues/619)
 
 ### General Changes
-- Changed the graphics on all sheets, items and dialogs. [#351](https://github.com/JohanFalt/Foundry_WoD20/issues/351), [#601](https://github.com/JohanFalt/Foundry_WoD20/issues/601), [#591](https://github.com/JohanFalt/Foundry_WoD20/issues/591), [#623](https://github.com/JohanFalt/Foundry_WoD20/issues/623)
+- Changed the graphics on all sheets, items and dialogs. [#351](https://github.com/JohanFalt/Foundry_WoD20/issues/351), [#601](https://github.com/JohanFalt/Foundry_WoD20/issues/601), [#591](https://github.com/JohanFalt/Foundry_WoD20/issues/591), [#623](https://github.com/JohanFalt/Foundry_WoD20/issues/623), [#566](https://github.com/JohanFalt/Foundry_WoD20/issues/566), [#593](https://github.com/JohanFalt/Foundry_WoD20/issues/593), [#598](https://github.com/JohanFalt/Foundry_WoD20/issues/598), [#592](https://github.com/JohanFalt/Foundry_WoD20/issues/592), [#596](https://github.com/JohanFalt/Foundry_WoD20/issues/596), [#597](https://github.com/JohanFalt/Foundry_WoD20/issues/597), [#585](https://github.com/JohanFalt/Foundry_WoD20/issues/585)
 - Fixed so all rolls are done with the same appearance and rules. [#16](https://github.com/JohanFalt/Foundry_WoD20/issues/16), [#41](https://github.com/JohanFalt/Foundry_WoD20/issues/41), [#600](https://github.com/JohanFalt/Foundry_WoD20/issues/600), [#621](https://github.com/JohanFalt/Foundry_WoD20/issues/621)
 
 ### MtA Changes
@@ -32,6 +32,7 @@
 - Extended casting text visible in roll. [#211](https://github.com/JohanFalt/Foundry_WoD20/issues/211)
 
 ### General Bug fixes
+- Some dialogs couldn't scroll the description fields. [#527](https://github.com/JohanFalt/Foundry_WoD20/issues/527)
 
 ### MtA Bug fixes
 - Spellcasting dialog now calculates the difficulty correctly. [#603](https://github.com/JohanFalt/Foundry_WoD20/issues/603)
