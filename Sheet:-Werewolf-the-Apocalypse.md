@@ -130,7 +130,7 @@ Max is the max value you can enter of the attribute.
 ### Abilities
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilites.jpg" width="500px">
 
-If you need to add an ability that are not displayed on the sheet you just press REMOVED or if you wish to remove one just press ADDED.
+If you need to add an ability that are not displayed on the sheet you just press eye icon.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilites_edit.jpg" width="500px">
 
