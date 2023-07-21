@@ -9,6 +9,8 @@
 - Added so you can alter how the dice rules work in your own game, exploding 10s, lowest difficulty possible. [#557](https://github.com/JohanFalt/Foundry_WoD20/issues/557), [#577](https://github.com/JohanFalt/Foundry_WoD20/issues/577), [#589](https://github.com/JohanFalt/Foundry_WoD20/issues/589)
 - In World settings you can set to show some of the bio tab to non-owners. [#542](https://github.com/JohanFalt/Foundry_WoD20/issues/542)
 - Added so if you click on the dice by the chat that opens a dice roller. [#264](https://github.com/JohanFalt/Foundry_WoD20/issues/264)
+- With the new design you now adds speciality by editing the attribute, ability, sphere and so on. [#568](https://github.com/JohanFalt/Foundry_WoD20/issues/568)
+- Storytellers have a new field in Bio tab called Roleplay Tip. [#584](https://github.com/JohanFalt/Foundry_WoD20/issues/584)
 
 ### CtD Additions
 - Possible to customize your own kith. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
@@ -23,7 +25,8 @@
 
 ### VtM Additions
 - Added possible to categorize rituals into what kind of blood sorcery they are. [#522](https://github.com/JohanFalt/Foundry_WoD20/issues/522)
-- Possible to customize your own sect, clan and path. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534), [#168](https://github.com/JohanFalt/Foundry_WoD20/issues/168)
+- Possible to customize your own sect, clan and path. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534), [#168](https://github.com/JohanFalt/Foundry_WoD20/issues/168), [#277](https://github.com/JohanFalt/Foundry_WoD20/issues/277), [#547](https://github.com/JohanFalt/Foundry_WoD20/issues/547)
+- Type of boons a Boon has. [#586](https://github.com/JohanFalt/Foundry_WoD20/issues/586)
 
 ### WtA Additions
 - Possible to customize your own tribe. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
@@ -41,6 +44,9 @@
 - Spell modifiers visible in roll. [#212](https://github.com/JohanFalt/Foundry_WoD20/issues/212)
 - Extended casting text visible in roll. [#211](https://github.com/JohanFalt/Foundry_WoD20/issues/211)
 - Improved how affinity sphere looks. [#604](https://github.com/JohanFalt/Foundry_WoD20/issues/604)
+
+### VtM Changes
+- Bearing text is altered in settings/attributes. [#569](https://github.com/JohanFalt/Foundry_WoD20/issues/569)
 
 ### Creature Changes
 - Added combat and notes tab. [#518](https://github.com/JohanFalt/Foundry_WoD20/issues/518), [#477](https://github.com/JohanFalt/Foundry_WoD20/issues/477)
