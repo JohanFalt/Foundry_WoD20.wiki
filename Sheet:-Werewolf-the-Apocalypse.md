@@ -65,7 +65,7 @@ Active Gifts work as a reminder to what Gifts that has been set to be Active mak
 
 Rolls a frenzy roll.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_frenzyjpg.jpg" width="300px"> 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_frenzy.jpg" width="300px"> 
 
 Select the current moon phase and then just roll.
 
