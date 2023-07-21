@@ -6,7 +6,7 @@
 - Added Era as a concept.
 - In Dark Ages weapons uses Armor Piercing and Minimum Strength. [#561](https://github.com/JohanFalt/Foundry_WoD20/issues/561)
 - Added so you can add paths, virtues and blood pool on WtA, CtD and MtA. [#572](https://github.com/JohanFalt/Foundry_WoD20/issues/572)
-- Added so you can alter how the dice rules work in your own game, exploding 10s. [#557](https://github.com/JohanFalt/Foundry_WoD20/issues/557), [#577](https://github.com/JohanFalt/Foundry_WoD20/issues/577)
+- Added so you can alter how the dice rules work in your own game, exploding 10s, lowest difficulty possible. [#557](https://github.com/JohanFalt/Foundry_WoD20/issues/557), [#577](https://github.com/JohanFalt/Foundry_WoD20/issues/577), [#589](https://github.com/JohanFalt/Foundry_WoD20/issues/589)
 
 ### CtD Additions
 - Possible to customize your own kith. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
@@ -32,6 +32,9 @@
 - Extended casting text visible in roll. [#211](https://github.com/JohanFalt/Foundry_WoD20/issues/211)
 
 ### General Bug fixes
+
+### MtA Bug fixes
+- Spellcasting dialog now calculates the difficulty correctly. [#603](https://github.com/JohanFalt/Foundry_WoD20/issues/603)
 
 ## Fix in 3.0.0
 
