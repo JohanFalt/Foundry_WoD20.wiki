@@ -3,11 +3,12 @@
 ## Fix in 3.1.0
 
 ### General Additions 
-- Added Era as a concept.
+- Added Era as a concept. [#160](https://github.com/JohanFalt/Foundry_WoD20/issues/160)
+- Object items now has a era settings. [#160](https://github.com/JohanFalt/Foundry_WoD20/issues/160)
 - In Dark Ages weapons uses Armor Piercing and Minimum Strength. [#561](https://github.com/JohanFalt/Foundry_WoD20/issues/561)
 - Added so you can add paths, virtues and blood pool on WtA, CtD and MtA. [#572](https://github.com/JohanFalt/Foundry_WoD20/issues/572)
 - Added so you can alter how the dice rules work in your own game, exploding 10s, lowest difficulty possible. [#557](https://github.com/JohanFalt/Foundry_WoD20/issues/557), [#577](https://github.com/JohanFalt/Foundry_WoD20/issues/577), [#589](https://github.com/JohanFalt/Foundry_WoD20/issues/589)
-- In World settings you can set to show some of the bio tab to non-owners. [#542](https://github.com/JohanFalt/Foundry_WoD20/issues/542)
+- In World settings you can set to show some of the bio tab to non-owners. [#542](https://github.com/JohanFalt/Foundry_WoD20/issues/542), [#583](https://github.com/JohanFalt/Foundry_WoD20/issues/583)
 - Added so if you click on the dice by the chat that opens a dice roller. [#264](https://github.com/JohanFalt/Foundry_WoD20/issues/264)
 - With the new design you now adds speciality by editing the attribute, ability, sphere and so on. [#568](https://github.com/JohanFalt/Foundry_WoD20/issues/568)
 - Storytellers have a new field in Bio tab called Roleplay Tip. [#584](https://github.com/JohanFalt/Foundry_WoD20/issues/584)
@@ -16,21 +17,31 @@
 - Possible to customize your own kith. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
 - Added possible to replace with Nightmare dice. [#605](https://github.com/JohanFalt/Foundry_WoD20/issues/605)
 - Added so an art can be Chimerical or Wyld. [#614](https://github.com/JohanFalt/Foundry_WoD20/issues/614)
+- Added as the other sheets already have an Add power button. [#524](https://github.com/JohanFalt/Foundry_WoD20/issues/524)
+
+### DtF Additions
+- Added as the other sheets already have an Add power button. [#525](https://github.com/JohanFalt/Foundry_WoD20/issues/525)
+
+### HtR Additions
+- Added as the other sheets already have an Add power button. [#523](https://github.com/JohanFalt/Foundry_WoD20/issues/523)
 
 ### MtA Additions
 - Added Wonders. [#19](https://github.com/JohanFalt/Foundry_WoD20/issues/19), [#498](https://github.com/JohanFalt/Foundry_WoD20/issues/498)
 - Possible to customize your own allfiliation and sect. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
 - Possible to set the spheres to technocracy veriants. [#499](https://github.com/JohanFalt/Foundry_WoD20/issues/499)
 - Rearanged the design of the Magic tab. [#571](https://github.com/JohanFalt/Foundry_WoD20/issues/571)
+- Added support Victorian Age, in Settings/Sheet. [#160](https://github.com/JohanFalt/Foundry_WoD20/issues/160)
 
 ### VtM Additions
 - Added possible to categorize rituals into what kind of blood sorcery they are. [#522](https://github.com/JohanFalt/Foundry_WoD20/issues/522)
 - Possible to customize your own sect, clan and path. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534), [#168](https://github.com/JohanFalt/Foundry_WoD20/issues/168), [#277](https://github.com/JohanFalt/Foundry_WoD20/issues/277), [#547](https://github.com/JohanFalt/Foundry_WoD20/issues/547)
 - Type of boons a Boon has. [#586](https://github.com/JohanFalt/Foundry_WoD20/issues/586)
+- Added support Victorian Age and Dark Ages, in Settings/Sheet. [#160](https://github.com/JohanFalt/Foundry_WoD20/issues/160)
 
 ### WtA Additions
 - Possible to customize your own tribe. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
 - If you wish to use rage penalty is a setting. [#619](https://github.com/JohanFalt/Foundry_WoD20/issues/619)
+- Added support Wild West and Dark Ages, in Settings/Sheet. [#160](https://github.com/JohanFalt/Foundry_WoD20/issues/160)
 
 ### General Changes
 - Changed the graphics on all sheets, items and dialogs. [#351](https://github.com/JohanFalt/Foundry_WoD20/issues/351), [#601](https://github.com/JohanFalt/Foundry_WoD20/issues/601), [#591](https://github.com/JohanFalt/Foundry_WoD20/issues/591), [#623](https://github.com/JohanFalt/Foundry_WoD20/issues/623), [#566](https://github.com/JohanFalt/Foundry_WoD20/issues/566), [#593](https://github.com/JohanFalt/Foundry_WoD20/issues/593), [#598](https://github.com/JohanFalt/Foundry_WoD20/issues/598), [#592](https://github.com/JohanFalt/Foundry_WoD20/issues/592), [#596](https://github.com/JohanFalt/Foundry_WoD20/issues/596), [#597](https://github.com/JohanFalt/Foundry_WoD20/issues/597), [#585](https://github.com/JohanFalt/Foundry_WoD20/issues/585), [#620](https://github.com/JohanFalt/Foundry_WoD20/issues/620), [#618](https://github.com/JohanFalt/Foundry_WoD20/issues/618), [#613](https://github.com/JohanFalt/Foundry_WoD20/issues/613), [#599](https://github.com/JohanFalt/Foundry_WoD20/issues/599)
@@ -54,12 +65,13 @@
 ### General Bug fixes
 - Some dialogs couldn't scroll the description fields. [#527](https://github.com/JohanFalt/Foundry_WoD20/issues/527)
 - Fixed CSS problems with some modules. [#555](https://github.com/JohanFalt/Foundry_WoD20/issues/555)
+- Edit/remove button was missing for some backgrounds. [#580](https://github.com/JohanFalt/Foundry_WoD20/issues/580)
 
 ### MtA Bug fixes
 - Spellcasting dialog now calculates the difficulty correctly. [#603](https://github.com/JohanFalt/Foundry_WoD20/issues/603)
 
 ### Spirit Bug fixes
-- Fixed a number of problems with sheet itself. [#581](https://github.com/JohanFalt/Foundry_WoD20/issues/581)
+- Fixed a number of problems with sheet itself. [#581](https://github.com/JohanFalt/Foundry_WoD20/issues/581), [#579](https://github.com/JohanFalt/Foundry_WoD20/issues/579)
 - Visual error on rolling Charms. [#564](https://github.com/JohanFalt/Foundry_WoD20/issues/564)
 
 ## Fix in 3.0.0
