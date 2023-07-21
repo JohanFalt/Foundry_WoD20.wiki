@@ -6,15 +6,25 @@
 - Added Era as a concept.
 - In Dark Ages weapons uses Armor Piercing and Minimum Strength. [#561](https://github.com/JohanFalt/Foundry_WoD20/issues/561)
 - Added so you can add paths, virtues and blood pool on WtA, CtD and MtA. [#572](https://github.com/JohanFalt/Foundry_WoD20/issues/572)
+- Added so you can alter how the dice rules work in your own game, exploding 10s. [#557](https://github.com/JohanFalt/Foundry_WoD20/issues/557), [#577](https://github.com/JohanFalt/Foundry_WoD20/issues/577)
+
+### CtD Additions
+- Possible to customize your own kith. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
 
 ### MtA Additions
 - Added Wonders. [#19](https://github.com/JohanFalt/Foundry_WoD20/issues/19), [#498](https://github.com/JohanFalt/Foundry_WoD20/issues/498)
+- Possible to customize your own allfiliation and sect. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
 
 ### VtM Additions
 - Added possible to categorize rituals into what kind of blood sorcery they are. [#522](https://github.com/JohanFalt/Foundry_WoD20/issues/522)
+- Possible to customize your own sect, clan and path. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
+
+### WtA Additions
+- Possible to customize your own tribe. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
+- If you wish to use rage penalty is a setting. [#619](https://github.com/JohanFalt/Foundry_WoD20/issues/619)
 
 ### General Changes
-- Changed the graphics on all sheets, items and dialogs. [#601](https://github.com/JohanFalt/Foundry_WoD20/issues/601), [#591](https://github.com/JohanFalt/Foundry_WoD20/issues/591), [#623](https://github.com/JohanFalt/Foundry_WoD20/issues/623)
+- Changed the graphics on all sheets, items and dialogs. [#351](https://github.com/JohanFalt/Foundry_WoD20/issues/351), [#601](https://github.com/JohanFalt/Foundry_WoD20/issues/601), [#591](https://github.com/JohanFalt/Foundry_WoD20/issues/591), [#623](https://github.com/JohanFalt/Foundry_WoD20/issues/623)
 - Fixed so all rolls are done with the same appearance and rules. [#16](https://github.com/JohanFalt/Foundry_WoD20/issues/16), [#41](https://github.com/JohanFalt/Foundry_WoD20/issues/41), [#600](https://github.com/JohanFalt/Foundry_WoD20/issues/600), [#621](https://github.com/JohanFalt/Foundry_WoD20/issues/621)
 
 ### MtA Changes
