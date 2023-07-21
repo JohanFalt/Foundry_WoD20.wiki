@@ -10,6 +10,8 @@
 
 ### CtD Additions
 - Possible to customize your own kith. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
+- Added possible to replace with Nightmare dice. [#605](https://github.com/JohanFalt/Foundry_WoD20/issues/605)
+- Added so an art can be Chimerical or Wyld. [#614](https://github.com/JohanFalt/Foundry_WoD20/issues/614)
 
 ### MtA Additions
 - Added Wonders. [#19](https://github.com/JohanFalt/Foundry_WoD20/issues/19), [#498](https://github.com/JohanFalt/Foundry_WoD20/issues/498)
@@ -24,18 +26,24 @@
 - If you wish to use rage penalty is a setting. [#619](https://github.com/JohanFalt/Foundry_WoD20/issues/619)
 
 ### General Changes
-- Changed the graphics on all sheets, items and dialogs. [#351](https://github.com/JohanFalt/Foundry_WoD20/issues/351), [#601](https://github.com/JohanFalt/Foundry_WoD20/issues/601), [#591](https://github.com/JohanFalt/Foundry_WoD20/issues/591), [#623](https://github.com/JohanFalt/Foundry_WoD20/issues/623), [#566](https://github.com/JohanFalt/Foundry_WoD20/issues/566), [#593](https://github.com/JohanFalt/Foundry_WoD20/issues/593), [#598](https://github.com/JohanFalt/Foundry_WoD20/issues/598), [#592](https://github.com/JohanFalt/Foundry_WoD20/issues/592), [#596](https://github.com/JohanFalt/Foundry_WoD20/issues/596), [#597](https://github.com/JohanFalt/Foundry_WoD20/issues/597), [#585](https://github.com/JohanFalt/Foundry_WoD20/issues/585), [#620](https://github.com/JohanFalt/Foundry_WoD20/issues/620), [#618](https://github.com/JohanFalt/Foundry_WoD20/issues/618)
+- Changed the graphics on all sheets, items and dialogs. [#351](https://github.com/JohanFalt/Foundry_WoD20/issues/351), [#601](https://github.com/JohanFalt/Foundry_WoD20/issues/601), [#591](https://github.com/JohanFalt/Foundry_WoD20/issues/591), [#623](https://github.com/JohanFalt/Foundry_WoD20/issues/623), [#566](https://github.com/JohanFalt/Foundry_WoD20/issues/566), [#593](https://github.com/JohanFalt/Foundry_WoD20/issues/593), [#598](https://github.com/JohanFalt/Foundry_WoD20/issues/598), [#592](https://github.com/JohanFalt/Foundry_WoD20/issues/592), [#596](https://github.com/JohanFalt/Foundry_WoD20/issues/596), [#597](https://github.com/JohanFalt/Foundry_WoD20/issues/597), [#585](https://github.com/JohanFalt/Foundry_WoD20/issues/585), [#620](https://github.com/JohanFalt/Foundry_WoD20/issues/620), [#618](https://github.com/JohanFalt/Foundry_WoD20/issues/618), [#613](https://github.com/JohanFalt/Foundry_WoD20/issues/613)
 - Fixed so all rolls are done with the same appearance and rules. [#16](https://github.com/JohanFalt/Foundry_WoD20/issues/16), [#41](https://github.com/JohanFalt/Foundry_WoD20/issues/41), [#600](https://github.com/JohanFalt/Foundry_WoD20/issues/600), [#621](https://github.com/JohanFalt/Foundry_WoD20/issues/621)
+
+### CtD Changes
+- Improved how affinity realm looks. [#611](https://github.com/JohanFalt/Foundry_WoD20/issues/611)
+- Reworked Core and Bio tabs. [#608](https://github.com/JohanFalt/Foundry_WoD20/issues/608), [#606](https://github.com/JohanFalt/Foundry_WoD20/issues/606), [#610](https://github.com/JohanFalt/Foundry_WoD20/issues/610), [#609](https://github.com/JohanFalt/Foundry_WoD20/issues/609), [#607](https://github.com/JohanFalt/Foundry_WoD20/issues/607)
 
 ### MtA Changes
 - Spell modifiers visible in roll. [#212](https://github.com/JohanFalt/Foundry_WoD20/issues/212)
 - Extended casting text visible in roll. [#211](https://github.com/JohanFalt/Foundry_WoD20/issues/211)
+- Improved how affinity sphere looks. [#604](https://github.com/JohanFalt/Foundry_WoD20/issues/604)
 
 ### Creature Changes
 - Added combat and notes tab. [#518](https://github.com/JohanFalt/Foundry_WoD20/issues/518), [#477](https://github.com/JohanFalt/Foundry_WoD20/issues/477)
 
 ### General Bug fixes
 - Some dialogs couldn't scroll the description fields. [#527](https://github.com/JohanFalt/Foundry_WoD20/issues/527)
+- Fixed CSS problems with some modules. [#555](https://github.com/JohanFalt/Foundry_WoD20/issues/555)
 
 ### MtA Bug fixes
 - Spellcasting dialog now calculates the difficulty correctly. [#603](https://github.com/JohanFalt/Foundry_WoD20/issues/603)
