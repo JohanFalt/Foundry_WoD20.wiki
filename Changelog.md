@@ -7,6 +7,8 @@
 - In Dark Ages weapons uses Armor Piercing and Minimum Strength. [#561](https://github.com/JohanFalt/Foundry_WoD20/issues/561)
 - Added so you can add paths, virtues and blood pool on WtA, CtD and MtA. [#572](https://github.com/JohanFalt/Foundry_WoD20/issues/572)
 - Added so you can alter how the dice rules work in your own game, exploding 10s, lowest difficulty possible. [#557](https://github.com/JohanFalt/Foundry_WoD20/issues/557), [#577](https://github.com/JohanFalt/Foundry_WoD20/issues/577), [#589](https://github.com/JohanFalt/Foundry_WoD20/issues/589)
+- In World settings you can set to show some of the bio tab to non-owners. [#542](https://github.com/JohanFalt/Foundry_WoD20/issues/542)
+- Added so if you click on the dice by the chat that opens a dice roller. [#264](https://github.com/JohanFalt/Foundry_WoD20/issues/264)
 
 ### CtD Additions
 - Possible to customize your own kith. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
@@ -16,17 +18,19 @@
 ### MtA Additions
 - Added Wonders. [#19](https://github.com/JohanFalt/Foundry_WoD20/issues/19), [#498](https://github.com/JohanFalt/Foundry_WoD20/issues/498)
 - Possible to customize your own allfiliation and sect. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
+- Possible to set the spheres to technocracy veriants. [#499](https://github.com/JohanFalt/Foundry_WoD20/issues/499)
+- Rearanged the design of the Magic tab. [#571](https://github.com/JohanFalt/Foundry_WoD20/issues/571)
 
 ### VtM Additions
 - Added possible to categorize rituals into what kind of blood sorcery they are. [#522](https://github.com/JohanFalt/Foundry_WoD20/issues/522)
-- Possible to customize your own sect, clan and path. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
+- Possible to customize your own sect, clan and path. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534), [#168](https://github.com/JohanFalt/Foundry_WoD20/issues/168)
 
 ### WtA Additions
 - Possible to customize your own tribe. [#534](https://github.com/JohanFalt/Foundry_WoD20/issues/534)
 - If you wish to use rage penalty is a setting. [#619](https://github.com/JohanFalt/Foundry_WoD20/issues/619)
 
 ### General Changes
-- Changed the graphics on all sheets, items and dialogs. [#351](https://github.com/JohanFalt/Foundry_WoD20/issues/351), [#601](https://github.com/JohanFalt/Foundry_WoD20/issues/601), [#591](https://github.com/JohanFalt/Foundry_WoD20/issues/591), [#623](https://github.com/JohanFalt/Foundry_WoD20/issues/623), [#566](https://github.com/JohanFalt/Foundry_WoD20/issues/566), [#593](https://github.com/JohanFalt/Foundry_WoD20/issues/593), [#598](https://github.com/JohanFalt/Foundry_WoD20/issues/598), [#592](https://github.com/JohanFalt/Foundry_WoD20/issues/592), [#596](https://github.com/JohanFalt/Foundry_WoD20/issues/596), [#597](https://github.com/JohanFalt/Foundry_WoD20/issues/597), [#585](https://github.com/JohanFalt/Foundry_WoD20/issues/585), [#620](https://github.com/JohanFalt/Foundry_WoD20/issues/620), [#618](https://github.com/JohanFalt/Foundry_WoD20/issues/618), [#613](https://github.com/JohanFalt/Foundry_WoD20/issues/613)
+- Changed the graphics on all sheets, items and dialogs. [#351](https://github.com/JohanFalt/Foundry_WoD20/issues/351), [#601](https://github.com/JohanFalt/Foundry_WoD20/issues/601), [#591](https://github.com/JohanFalt/Foundry_WoD20/issues/591), [#623](https://github.com/JohanFalt/Foundry_WoD20/issues/623), [#566](https://github.com/JohanFalt/Foundry_WoD20/issues/566), [#593](https://github.com/JohanFalt/Foundry_WoD20/issues/593), [#598](https://github.com/JohanFalt/Foundry_WoD20/issues/598), [#592](https://github.com/JohanFalt/Foundry_WoD20/issues/592), [#596](https://github.com/JohanFalt/Foundry_WoD20/issues/596), [#597](https://github.com/JohanFalt/Foundry_WoD20/issues/597), [#585](https://github.com/JohanFalt/Foundry_WoD20/issues/585), [#620](https://github.com/JohanFalt/Foundry_WoD20/issues/620), [#618](https://github.com/JohanFalt/Foundry_WoD20/issues/618), [#613](https://github.com/JohanFalt/Foundry_WoD20/issues/613), [#599](https://github.com/JohanFalt/Foundry_WoD20/issues/599)
 - Fixed so all rolls are done with the same appearance and rules. [#16](https://github.com/JohanFalt/Foundry_WoD20/issues/16), [#41](https://github.com/JohanFalt/Foundry_WoD20/issues/41), [#600](https://github.com/JohanFalt/Foundry_WoD20/issues/600), [#621](https://github.com/JohanFalt/Foundry_WoD20/issues/621)
 
 ### CtD Changes
