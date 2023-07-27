@@ -55,7 +55,7 @@ Rolls the sheets initiative and if a things are setup in the Scene the result wi
 
 Rolls a soak roll.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_soak.jpg" width="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_soak.jpg" width="300px">
 
 Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
 
