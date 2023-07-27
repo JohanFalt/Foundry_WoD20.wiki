@@ -6,7 +6,7 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
 
-This icon opens up the [Bio tab](Bio).
+This icon opens up the [Bio tab](#bio).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/skills.svg" width="50px">
 
@@ -85,6 +85,7 @@ Rolls a generic roll.
 
 #Sheet tabs
 
+[bio]
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="500px">
 
