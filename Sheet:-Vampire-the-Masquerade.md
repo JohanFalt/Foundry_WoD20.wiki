@@ -54,7 +54,7 @@ Armor Ratings are automatically added if the armor is marked as equipped. More t
 
 Rolls a frenzy roll.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_frenzyjpg.jpg" width="300px"> 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_frenzy.jpg" width="300px"> 
 
 Dialog.
 
