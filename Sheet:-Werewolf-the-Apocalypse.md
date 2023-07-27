@@ -85,13 +85,13 @@ Rolls a generic roll.
 
 # Sheet tabs
 
-## [Bio]
+## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="500px">
 
 The Bio tab holds the base information about the character as a person, its history, background and such. It is possible to customize what tribe a werewolf belongs to by selecting custom in the selections of tribes.
 
 
-## [Core]
+## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
 
 The Core tab holds attributes, abilities and those advantages that are active on the sheet. 
