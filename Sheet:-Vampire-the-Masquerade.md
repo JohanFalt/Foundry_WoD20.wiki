@@ -158,13 +158,17 @@ You are able to change the base values of an attribute by either giving it a per
 
 * **Max** is the max value you can enter of the attribute.
 
+**Character path**
+
+By default the sheet uses Humanity but if something else to be used or something entierly customized you do that here.
+
+**Selected Virtues**
+
+If other than Conscience or Self-Control is used just change that here.
+
 **Give bonus to frenzy rolls**
 
 Adds an automatic dice (or removes) to the base dice pool of frenzy rolls.
-
-**Adding Advantages to the sheet**
-
-As title says, you can add so the sheet has a path (Humanity), a blood pool or Virtues.
 
 
 ### Abilities
