@@ -177,7 +177,7 @@ Adds an automatic dice (or removes) to the base dice pool of frenzy rolls.
 
 If you need to add an ability that are not displayed on the sheet you just press eye icon.
 
-The setting of Max rating is used in those cases you have the need to be able to set an ability to above 5, or for that matter limit the ratings of all abilities below 5. If a vampire has a low generation enough to alter this then it is handled automatically by the system as you change the generation in Bio.
+If a vampire has a low generation enough to alter this then it is handled automatically by the system as you change the generation in Bio and can't be altered.
 
 #### Secondary Abilities
 To read more about [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) click the link.
@@ -195,4 +195,10 @@ Altering the penalty box alters the wound penalty for that level.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_sheet.jpg" width="500px">
 
+**Graphics**
+
 This setting is for if you wish the sheet to show the typical creature font or not.
+
+**Era**
+
+By default the sheet belongs to Modern Era. But if you wish to shift a sheet to an alternative Era just click the appropriate button. This will shift the abilities around so correct abilities are visible.
