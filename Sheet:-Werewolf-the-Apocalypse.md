@@ -16,19 +16,21 @@ This icon opens up the Core tab.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
 
-The Core tab holds attributes, abilities and those advantages that are active on the sheet. To edit an ability to give it a new name or to add to the name just unlock the sheet and click the edit icon on the ability.
-
-If an attribute or ability has 4 or more in its stat it will be highlighted. To add what speciality it is to have you use the same edit function to add this.
+The Core tab holds attributes, abilities and those advantages that are active on the sheet. 
 
 ### Attributes
 Your total attributes with form bonus can be seen next to each.
 
 To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
 
+To edit an attribute's specialty just edit that attribute, only visible if it has 4 or more in its stat.
+
 ### Abilities
 If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
-Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage.
+To edit an ability's specialty just edit it by clicking it edit icon. In the same fashion you can alter an ability's name by edit it.
+
+Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage. If your table don't use this rule there are a World Setting that removes it.
 
 ### Advantages
 To clear Gnosis, Rage or Willpower, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
@@ -46,6 +48,10 @@ Only Rank has a mechanical effect on the sheet. These are:
 
 
 ## Shapechange
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/wolf-howl.svg" width="50px">
+
+This icon opens up the Shift tab.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" width="500px">
 
 You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
