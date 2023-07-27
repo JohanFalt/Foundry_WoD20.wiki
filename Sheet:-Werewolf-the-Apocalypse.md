@@ -1,8 +1,9 @@
 The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear, Notes and Settings.
 
 ## Bio
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="500px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="500px">
 
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
