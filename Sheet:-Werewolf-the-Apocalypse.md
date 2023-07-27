@@ -1,5 +1,46 @@
 The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear, Notes and Settings.
 
+## Macro buttons
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
+
+Rolls a frenzy roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_frenzy.jpg" width="300px"> 
+
+Select the current moon phase and then just roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/shapechange.svg" width="50px">
+
+Rolls to shift form.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_shapechange.jpg" width="300px"> 
+
+Select what form you are to change into, the present form will be already selected. If not enough successes are rolled continue the next turn.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/remainactive.svg" width="50px">
+
+Rolls a remains active roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+
+Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
+
+Rolls a soak roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_soak.jpg" width="300px">
+
+Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
+
+Rolls a generic roll.
+
+- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
+- If Frenzy us checked then any Wound Penalties are ignored in all rolls.
+
 ## Bio
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
 
@@ -86,46 +127,7 @@ Armor Ratings are not automatically added to Soak rolls and must be added manual
 
 Active Gifts work as a reminder to what Gifts that has been set to be Active making it easier to see what bonuses the Characted has. Some bonuses like in the example above Razor Claws it is recommended to edit a claw Attack Item to automaticallty add the bonuses Razor Claws has.
 
-### Macro buttons
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
-
-Rolls a frenzy roll.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_frenzy.jpg" width="300px"> 
-
-Select the current moon phase and then just roll.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/shapechange.svg" width="50px">
-
-Rolls to shift form.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_shapechange.jpg" width="300px"> 
-
-Select what form you are to change into, the present form will be already selected. If not enough successes are rolled continue the next turn.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/remainactive.svg" width="50px">
-
-Rolls a remains active roll.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
-
-Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
-
-Rolls a soak roll.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_soak.jpg" width="300px">
-
-Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
-
-Rolls a generic roll.
-
-- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
-- If Frenzy us checked then any Wound Penalties are ignored in all rolls.
 
 
 ## Gear
