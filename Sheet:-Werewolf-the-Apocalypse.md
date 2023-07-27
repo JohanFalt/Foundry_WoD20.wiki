@@ -1,12 +1,12 @@
 The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear, Notes and Settings.
 
-#Sheet Icons
+# Sheet Icons
 
-##Menu
+## Menu
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
 
-This icon opens up the [Bio tab](##Bio).
+This icon opens up the [Bio tab](Bio).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/skills.svg" width="50px">
 
@@ -41,7 +41,7 @@ This icon opens up the Settings tab.
 This icon opens up this Wiki page.
 
 
-##Macro
+## Macro
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
 
@@ -85,7 +85,7 @@ Rolls a generic roll.
 
 #Sheet tabs
 
-##Bio
+## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="500px">
 
 The Bio tab holds the base information about the character as a person, its history, background and such. It is possible to customize what tribe a werewolf belongs to by selecting custom in the selections of tribes.
