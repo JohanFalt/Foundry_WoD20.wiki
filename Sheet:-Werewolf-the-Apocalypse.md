@@ -83,7 +83,7 @@ Rolls a generic roll.
 - If Frenzy us checked then any Wound Penalties are ignored in all rolls.
 
 
-#Sheet tabs
+# Sheet tabs
 
 [bio]
 ## Bio
