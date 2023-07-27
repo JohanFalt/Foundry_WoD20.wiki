@@ -106,7 +106,7 @@ To edit an attribute's specialty just edit that attribute, only visible if it ha
 ### Abilities
 If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilites_edit.jpg" width="300px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilites_edit.jpg" width="400px">
 
 If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
 
