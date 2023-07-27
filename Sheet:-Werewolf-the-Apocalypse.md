@@ -24,6 +24,22 @@ This icon opens up the Gift tab.
 
 This icon opens up the Combat tab.
 
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/gym-bag.svg" width="50px">
+
+This icon opens up the Gear tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/notebook.svg" width="50px">
+
+This icon opens up the Notes tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/cog.svg" width="50px">
+
+This icon opens up the Settings tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/perspective-dice-six-faces-random.svg" width="50px">
+
+This icon opens up this Wiki page.
+
 
 ## Macro
 
