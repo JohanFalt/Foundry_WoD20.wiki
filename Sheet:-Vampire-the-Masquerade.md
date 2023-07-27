@@ -76,8 +76,6 @@ Rolls a generic roll.
 ### Generation
 You set generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. 
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio_generation.jpg" width="500px">
-
 If you need to add temporary generation you set the sheet to edit mode and then click on the the "-" icon. If you then wish to clear it again you click on the eraser icon.
 
 
