@@ -60,6 +60,10 @@ The total of the altered Attributes are written out beside each Attribute.
 
 
 ## Gifts and Rites
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/moon.svg" width="50px">
+
+This icon opens up the Gift tab.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
 
 What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you can create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically. You can also create one by clicking the add button.
@@ -70,6 +74,10 @@ Example how to order your Gifts in the world:
 
 
 ## Combat
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/pistol-gun.svg" width="50px">
+
+This icon opens up the Gift tab.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" width="500px">
 
 Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
