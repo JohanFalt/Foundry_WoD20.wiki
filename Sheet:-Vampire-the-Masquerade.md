@@ -88,6 +88,10 @@ Your total attributes with form bonus can be seen next to each.
 To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
 
 ### Abilities
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites_edit.jpg" width="400px">
+
+If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
+
 If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
 ### Advantages
@@ -125,33 +129,49 @@ Health is handled by you left-click on the health boxes and then they add bashin
 If you right-click a health box then it will automatically be cleared.
 
 
+## Gear
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_gear.jpg" width="500px">
+
+
+## Notes
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_notes.jpg" width="500px">
+
+By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards. 
+
+If the character has any Boons you add these here.
+
+
 ## Settings
 
 ### Attributes
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" width="500px">
 
-Value is the value of the attribute in itself.
-Bonus is if you wish to add a permanent dice bonus to the attribute.
-Total is the calculated value of the attribute.
-Max is the max value you can enter of the attribute.
+**Altering values**
+You are able to change the base values of an attribute by either giving it a permanent bonus or increase its maximum base value.
 
-#### Select character path
-Then as you select the moral path of the character. This automatically set which virtues you have.
+* **Value** is the value of the attribute in itself.
 
-#### Set frenzy bonus 
-The number of bonus dices you have on frenzy.
+* **Bonus** is if you wish to add a permanent dice bonus to the attribute.
+
+* **Total** is the calculated value of the attribute.
+
+* **Max** is the max value you can enter of the attribute.
+
+**Give bonus to frenzy rolls**
+
+Adds an automatic dice (or removes) to the base dice pool of frenzy rolls.
+
+**Adding Advantages to the sheet**
+
+As title says, you can add so the sheet has a path (Humanity), a blood pool or Virtues.
 
 
 ### Abilities
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites.jpg" width="500px">
 
-If you need to add an ability that are not displayed on the sheet you just press REMOVED or if you wish to remove one just press ADDED.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites_edit.jpg" width="500px">
-
-If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
+If you need to add an ability that are not displayed on the sheet you just press eye icon.
 
 The setting of Max rating is used in those cases you have the need to be able to set an ability to above 5, or for that matter limit the ratings of all abilities below 5. If a vampire has a low generation enough to alter this then it is handled automatically by the system as you change the generation in Bio.
 
