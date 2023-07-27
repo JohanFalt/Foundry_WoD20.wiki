@@ -6,7 +6,7 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
 
-This icon opens up the Bio tab.
+This icon opens up the [Bio tab](#Bio).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/skills.svg" width="50px">
 
