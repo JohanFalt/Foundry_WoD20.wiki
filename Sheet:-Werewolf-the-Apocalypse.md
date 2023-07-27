@@ -106,6 +106,10 @@ To edit an attribute's specialty just edit that attribute, only visible if it ha
 ### Abilities
 If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilites_edit.jpg" width="300px">
+
+If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
+
 To edit an ability's specialty just edit it by clicking it edit icon. In the same fashion you can alter an ability's name by edit it.
 
 Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage. If your table don't use this rule there are a World Setting that removes it.
@@ -198,10 +202,6 @@ As title says, you can add so the sheet has a path (Humanity), a blood pool or V
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilites.jpg" width="500px">
 
 If you need to add an ability that are not displayed on the sheet you just press eye icon.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilites_edit.jpg" width="500px">
-
-If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
 
 The setting of Max rating is used in those cases you have the need to be able to set an ability to above 5, or for that matter limit the ratings of all abilities below 5.
 
