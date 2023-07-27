@@ -117,29 +117,6 @@ Adding weapons or armors can be done by creating them in the World as create Mel
 
 Armor Ratings are automatically added if the armor is marked as equipped. More than one armor can be equipped at the same time.
 
-### Macro buttons
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
-
-Rolls a frenzy roll.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_frenzy.jpg" width="300px"> 
-
-Dialog.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
-
-Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
-
-Rolls a soak roll. Any equipped armor will be added to this roll.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
-
-Rolls a generic roll.
-
-- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
 
 ### Health
 
