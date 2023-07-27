@@ -10,7 +10,15 @@ This icon opens up the Bio tab.
 The Bio tab holds the base information about the character as a person, its history, background and such. It is possible to customize what tribe a werewolf belongs to by selecting custom in the selections of tribes.
 
 ## Core
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/skills.svg" width="50px">
+
+This icon opens up the Core tab.
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
+
+The Core tab holds attributes, abilities and those advantages that are active on the sheet. To edit an ability to give it a new name or to add to the name just unlock the sheet and click the edit icon on the ability.
+
+If an attribute or ability has 4 or more in its stat it will be highlighted. To add what speciality it is to have you use the same edit function to add this.
 
 ### Attributes
 Your total attributes with form bonus can be seen next to each.
