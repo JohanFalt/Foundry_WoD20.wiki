@@ -1,6 +1,8 @@
 The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear, Notes and Settings.
 
-## Menu buttons
+# Sheet Icons
+
+## Menu
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
 
@@ -23,7 +25,7 @@ This icon opens up the Gift tab.
 This icon opens up the Combat tab.
 
 
-## Macro buttons
+## Macro
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
 
