@@ -66,6 +66,9 @@ Rolls a generic roll.
 - If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
 - If Frenzy us checked then any Wound Penalties are ignored in all rolls.
 
+
+# Sheet tabs
+
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="500px">
 
