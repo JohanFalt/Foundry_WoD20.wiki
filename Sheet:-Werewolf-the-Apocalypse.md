@@ -174,22 +174,22 @@ By clicking on the Add-button you automatically add that type of Feature Item to
 ### Attributes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_attributes.jpg" width="500px">
 
-#### Altering values
+**Altering values**
 You are able to change the base values of an attribute by either giving it a permanent bonus or increase its maximum base value.
 
-**Value** is the value of the attribute in itself.
+* **Value** is the value of the attribute in itself.
 
-**Bonus** is if you wish to add a permanent dice bonus to the attribute.
+* **Bonus** is if you wish to add a permanent dice bonus to the attribute.
 
-**Total** is the calculated value of the attribute.
+* **Total** is the calculated value of the attribute.
 
-**Max** is the max value you can enter of the attribute.
+* **Max** is the max value you can enter of the attribute.
 
-#### Give bonus to frenzy rolls
+**Give bonus to frenzy rolls**
 
 Adds an automatic dice (or removes) to the base dice pool of frenzy rolls.
 
-#### Adding Advantages to the sheet
+**Adding Advantages to the sheet**
 
 As title says, you can add so the sheet has a path (Humanity), a blood pool or Virtues.
 
