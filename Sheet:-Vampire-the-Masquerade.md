@@ -32,7 +32,7 @@ This icon opens up the Notes tab.
 
 This icon opens up the Settings tab.
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/perspective-dice-six-faces-random.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/vampire/perspective-dice-six-faces-random.svg" width="50px">
 
 This icon opens up this Wiki page.
 
