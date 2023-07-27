@@ -6,35 +6,35 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
 
-This icon opens up the [Bio tab](#Bio).
+This icon opens up the Bio tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/skills.svg" width="50px">
 
-This icon opens up the [Core tab](#Core).
+This icon opens up the Core tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/wolf-howl.svg" width="50px">
 
-This icon opens up the [Shapechange tab](#shapechange).
+This icon opens up the Shapechange tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/moon.svg" width="50px">
 
-This icon opens up the [Gift tab](#gift).
+This icon opens up the Gift tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/pistol-gun.svg" width="50px">
 
-This icon opens up the [Combat tab](#combat).
+This icon opens up the Combat tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/gym-bag.svg" width="50px">
 
-This icon opens up the [Gear tab](#gear).
+This icon opens up the Gear tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/notebook.svg" width="50px">
 
-This icon opens up the [Notes tab](#note).
+This icon opens up the Notes tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/cog.svg" width="50px">
 
-This icon opens up the [Settings tab](setting).
+This icon opens up the Settings tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/perspective-dice-six-faces-random.svg" width="50px">
 
@@ -125,7 +125,6 @@ Only Rank has a mechanical effect on the sheet. These are:
 - Bonus to Frency Rolls are automatically added based on Rank.
 
 
-[shapechange]
 ## Shapechange
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" width="500px">
 
@@ -134,7 +133,6 @@ You shift to a new form by clicking on the correct form in the Shapechange secti
 The total of the altered Attributes are written out beside each Attribute.
 
 
-[gift]
 ## Gifts and Rites
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
 
@@ -145,7 +143,6 @@ Example how to order your Gifts in the world:
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_item_gifts.jpg" height="300px">
 
 
-[combat]
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" width="500px">
 
@@ -160,21 +157,18 @@ Conditions are if the character has an special conditions active that effect rol
 Movement are calculated at the current attributes.
 
 
-[gear]
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" width="500px">
 
 To add Fetishes or Talens you create them in the World as create Fetish Item then set the correct type on it and then drag the item to the sheet, or click on the add icon.
 
 
-[note]
 ## Notes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_notes.jpg" width="500px">
 
 By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
 
 
-[setting]
 ## Settings
 
 ### Attributes
