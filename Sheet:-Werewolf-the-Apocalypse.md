@@ -10,11 +10,11 @@ This icon opens up the [Bio tab](#bio).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/skills.svg" width="50px">
 
-This icon opens up the Core tab.
+This icon opens up the [Core tab](#core).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/wolf-howl.svg" width="50px">
 
-This icon opens up the Shift tab.
+This icon opens up the [Shapechange tab](#[shapechange]).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/moon.svg" width="50px">
 
@@ -91,6 +91,7 @@ Rolls a generic roll.
 
 The Bio tab holds the base information about the character as a person, its history, background and such. It is possible to customize what tribe a werewolf belongs to by selecting custom in the selections of tribes.
 
+[core]
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
 
@@ -125,6 +126,7 @@ Only Rank has a mechanical effect on the sheet. These are:
 - Bonus to Frency Rolls are automatically added based on Rank.
 
 
+[shapechange]
 ## Shapechange
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" width="500px">
 
