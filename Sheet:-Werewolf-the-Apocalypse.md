@@ -14,27 +14,27 @@ This icon opens up the [Core tab](#core).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/wolf-howl.svg" width="50px">
 
-This icon opens up the [Shapechange tab](#[shapechange]).
+This icon opens up the [Shapechange tab](#shapechange).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/moon.svg" width="50px">
 
-This icon opens up the Gift tab.
+This icon opens up the [Gift tab](#gift).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/pistol-gun.svg" width="50px">
 
-This icon opens up the Combat tab.
+This icon opens up the [Combat tab](#combat).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/gym-bag.svg" width="50px">
 
-This icon opens up the Gear tab.
+This icon opens up the [Gear tab](#gear).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/notebook.svg" width="50px">
 
-This icon opens up the Notes tab.
+This icon opens up the [Notes tab](#note).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/cog.svg" width="50px">
 
-This icon opens up the Settings tab.
+This icon opens up the [Settings tab](setting).
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/perspective-dice-six-faces-random.svg" width="50px">
 
