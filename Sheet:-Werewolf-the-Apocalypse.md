@@ -1,5 +1,28 @@
 The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear, Notes and Settings.
 
+## Menu buttons
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
+
+This icon opens up the Bio tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/skills.svg" width="50px">
+
+This icon opens up the Core tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/wolf-howl.svg" width="50px">
+
+This icon opens up the Shift tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/moon.svg" width="50px">
+
+This icon opens up the Gift tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/pistol-gun.svg" width="50px">
+
+This icon opens up the Combat tab.
+
+
 ## Macro buttons
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
@@ -42,19 +65,11 @@ Rolls a generic roll.
 - If Frenzy us checked then any Wound Penalties are ignored in all rolls.
 
 ## Bio
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
-
-This icon opens up the Bio tab.
-
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="500px">
 
 The Bio tab holds the base information about the character as a person, its history, background and such. It is possible to customize what tribe a werewolf belongs to by selecting custom in the selections of tribes.
 
 ## Core
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/skills.svg" width="50px">
-
-This icon opens up the Core tab.
-
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
 
 The Core tab holds attributes, abilities and those advantages that are active on the sheet. 
@@ -89,10 +104,6 @@ Only Rank has a mechanical effect on the sheet. These are:
 
 
 ## Shapechange
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/wolf-howl.svg" width="50px">
-
-This icon opens up the Shift tab.
-
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" width="500px">
 
 You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
@@ -101,10 +112,6 @@ The total of the altered Attributes are written out beside each Attribute.
 
 
 ## Gifts and Rites
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/moon.svg" width="50px">
-
-This icon opens up the Gift tab.
-
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
 
 What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you can create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically. You can also create one by clicking the add button.
@@ -115,19 +122,17 @@ Example how to order your Gifts in the world:
 
 
 ## Combat
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/pistol-gun.svg" width="50px">
-
-This icon opens up the Gift tab.
-
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" width="500px">
 
 Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
 
 Armor Ratings are not automatically added to Soak rolls and must be added manually.
 
-Active Gifts work as a reminder to what Gifts that has been set to be Active making it easier to see what bonuses the Characted has. Some bonuses like in the example above Razor Claws it is recommended to edit a claw Attack Item to automaticallty add the bonuses Razor Claws has.
+Active Gifts work as a reminder to what Gifts that has been set to be Active making it easier to see what bonuses the Characted has. Some bonuses like in the example above Razor Claws it is recommended to edit a claw Attack Item to automatically add the bonuses Razor Claws has.
 
+Conditions are if the character has an special conditions active that effect rolls. These are visible as you roll with the sheet.
 
+Movement are calculated at the current attributes.
 
 
 ## Gear
