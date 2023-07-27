@@ -213,6 +213,8 @@ To read more about [Secondary Abilities](https://github.com/JohanFalt/Foundry_Wo
 
 If you need to alter which type of damage you are allowed to soak. The total soak value is also listed per type of damage in the first box. The second one holds the number of bonus dices you might have in a particular type of damage.
 
+If the sheet has a permanent bonus or penalty to Initiative it can be added here.
+
 If you for some reason have more health boxes than normal you can alter this in the value box under Health.\
 Altering the penalty box alters the wound penalty for that level.
 
@@ -220,7 +222,13 @@ Altering the penalty box alters the wound penalty for that level.
 ### Sheet settings
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_sheet.jpg" width="500px">
 
-This setting is for if you wish the sheet to show the typical creature font or not.
+**Graphics**
+
+This is to be used if you don't want this sheet to have the special font for this sheet. It is possible to turn it off for the whole World under World Settings.
+
+**Era**
+
+By default the sheet belongs to Modern Era. But if you wish to shift a sheet to an alternative Era just click the appropriate button. This will shift the abilities around so correct abilities are visible.
 
 
 
