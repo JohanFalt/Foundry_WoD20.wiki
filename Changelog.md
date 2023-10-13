@@ -1,5 +1,63 @@
 # Changelog
 
+## Fix in 3.2.0
+
+### General Additions 
+
+- Added support Wraith the Oblivion 20th ed. [#5](https://github.com/JohanFalt/Foundry_WoD20/issues/5), [#729](https://github.com/JohanFalt/Foundry_WoD20/issues/729), [#731](https://github.com/JohanFalt/Foundry_WoD20/issues/731)
+
+- Removed support for Spirit sheet, use Creature sheet instead. [#695](https://github.com/JohanFalt/Foundry_WoD20/issues/695)
+
+- Added support for Variant sheets. There are availible for Mortals, Changelings, Wraith, Changing Breeds and Creature.
+
+- Added world setting to activate rule of 1s on Soak and/or Damage rolls. [#736](https://github.com/JohanFalt/Foundry_WoD20/issues/736), [#709](https://github.com/JohanFalt/Foundry_WoD20/issues/709)
+
+- Added a world setting to be able to set the deafult Era. [#643](https://github.com/JohanFalt/Foundry_WoD20/issues/643)
+
+### CtD Additions
+
+- Added Inanimae, Menehune, Nunnehi, Dark-kin, Dauntain and Thallain variants. [#672](https://github.com/JohanFalt/Foundry_WoD20/issues/672), [#671](https://github.com/JohanFalt/Foundry_WoD20/issues/671), [#670](https://github.com/JohanFalt/Foundry_WoD20/issues/670), [#669](https://github.com/JohanFalt/Foundry_WoD20/issues/669), [#667](https://github.com/JohanFalt/Foundry_WoD20/issues/667), [#668](https://github.com/JohanFalt/Foundry_WoD20/issues/668)
+
+- Added Oaths under Notes. [#707](https://github.com/JohanFalt/Foundry_WoD20/issues/707)
+
+- Added possiblity to select Both Chimerical and Wyld on Art Powers. [#706](https://github.com/JohanFalt/Foundry_WoD20/issues/706)
+
+### MtA Additions
+
+- Added possiblity to cast spells with extended mode without increasing difficulty per roll. [#711](https://github.com/JohanFalt/Foundry_WoD20/issues/711)
+
+### WtO Additions
+
+- Added a Wraith variant to handle the Shadow variant. [#726](https://github.com/JohanFalt/Foundry_WoD20/issues/726)
+
+### Mortal Additions
+
+- Added Autumn people, Enchanted, Ghoul, Kinfolk and True Faith variant. [#719](https://github.com/JohanFalt/Foundry_WoD20/issues/719)
+
+### Creature Additions
+
+- Added Mockery Breed variants. [#722](https://github.com/JohanFalt/Foundry_WoD20/issues/722)
+
+### General Changes
+
+- New bonus names are based on type of bonus. [#697](https://github.com/JohanFalt/Foundry_WoD20/issues/697)
+
+
+### General Bug fixes
+
+- Fixed the checkbox on rolls to ignore Wound Penarly. [#716](https://github.com/JohanFalt/Foundry_WoD20/issues/716)
+
+- Renamed Abilities didn't show the correct name in rolls. [#706](https://github.com/JohanFalt/Foundry_WoD20/issues/706)
+
+- Fixed a number of localisation key problems. [#732](https://github.com/JohanFalt/Foundry_WoD20/issues/732), [#733](https://github.com/JohanFalt/Foundry_WoD20/issues/733), [#734](https://github.com/JohanFalt/Foundry_WoD20/issues/734), [#699](https://github.com/JohanFalt/Foundry_WoD20/issues/699)
+
+### MtA Bug fixes
+
+- Fixed the number toggles e.g spending extra time to show correct. [#710](https://github.com/JohanFalt/Foundry_WoD20/issues/710)
+
+- Fixed a problem that an era change didn't change the abilities. [#715](https://github.com/JohanFalt/Foundry_WoD20/issues/715)
+
+
 ## Fix in 3.1.0
 
 ### General Additions 
