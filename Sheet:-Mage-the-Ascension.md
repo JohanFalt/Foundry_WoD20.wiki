@@ -1,18 +1,89 @@
 The Mage sheet it has Bio, Core, Magic, Combat, Gear, Notes and Settings.
 
+# Sheet Icons
+
+## Menu
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/open-book.svg" width="50px">
+
+This icon opens up the Bio tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/skills.svg" width="50px">
+
+This icon opens up the Core tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/skills.svg" width="50px">
+
+This icon opens up the Magic tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/magic.svg" width="50px">
+
+This icon opens up the Combat tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/gym-bag.svg" width="50px">
+
+This icon opens up the Gear tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/notebook.svg" width="50px">
+
+This icon opens up the Notes tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/cog.svg" width="50px">
+
+This icon opens up the Settings tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/perspective-dice-six-faces-random.svg" width="50px">
+
+This icon opens up this Wiki page.
+
+
+## Macro
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/castspell.svg" width="50px">
+
+Opens up the cast spell form.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+
+Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
+
+Rolls a soak roll.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
+
+Rolls a generic roll.
+
+- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
+
+
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_bio.jpg" width="500px">
 
+The Bio tab holds the base information about the character as a person, its history, background and such. It is possible to customize what sect and affiliation a mage belongs to by selecting custom in the selections.
+
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_core.jpg" width="500px">
+
+The Core tab holds attributes, abilities and those advantages that are active on the sheet. 
 
 ### Attributes
 Your total attributes with form bonus can be seen next to each.
 
 To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
 
+To edit an attribute's specialty just edit that attribute, only visible if it has 4 or more in its stat.
+
 ### Abilities
 If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_abilites_edit.jpg" width="400px">
+
+If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
+
+To edit an ability's specialty just edit it by clicking it edit icon. In the same fashion you can alter an ability's name by edit it.
+
 
 ### Advantages
 To clear Arete or Willpower reduce it to 1, then click on '1' again and it will clear.
