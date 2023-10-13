@@ -136,6 +136,8 @@ You shift to a new form by clicking on the correct form in the Shapechange secti
 
 The total of the altered Attributes are written out beside each Attribute.
 
+Perception bonus to rolls are automatically calculated in the roll as the default difficulty is set based on the form.
+
 
 ## Gifts and Rites
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
