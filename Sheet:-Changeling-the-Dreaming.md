@@ -1,5 +1,63 @@
 The Changeling sheet it has Bio, Core, Dreaming, Combat, Gear, Notes and Settings.
 
+# Sheet Icons
+
+## Menu
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/changeling/open-book.svg" width="50px">
+
+This icon opens up the Bio tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/changeling/skills.svg" width="50px">
+
+This icon opens up the Core tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/changeling/cigale.svg" width="50px">
+
+This icon opens up the Discipline tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/changeling/pistol-gun.svg" width="50px">
+
+This icon opens up the Combat tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/changeling/gym-bag.svg" width="50px">
+
+This icon opens up the Gear tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/changeling/notebook.svg" width="50px">
+
+This icon opens up the Notes tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/changeling/cog.svg" width="50px">
+
+This icon opens up the Settings tab.
+
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/changeling/perspective-dice-six-faces-random.svg" width="50px">
+
+This icon opens up this Wiki page.
+
+
+## Macro
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+
+Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
+
+Rolls a soak roll.
+
+Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
+
+Rolls a generic roll.
+
+- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
+
+
+# Sheet tabs
+
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/changeling_bio.jpg" width="500px">
 
