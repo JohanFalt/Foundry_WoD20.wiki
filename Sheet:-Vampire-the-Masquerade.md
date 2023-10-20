@@ -71,15 +71,18 @@ Rolls a generic roll.
 
 
 ## Bio
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" width="500px">
 
 ### Generation
+
 You set generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. 
 
 If you need to add temporary generation you set the sheet to edit mode and then click on the the "-" icon. If you then wish to clear it again you click on the eraser icon.
 
 
 ## Core
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" width="500px">
 
 ### Attributes
@@ -88,6 +91,7 @@ Your total attributes with form bonus can be seen next to each.
 To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
 
 ### Abilities
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites_edit.jpg" width="400px">
 
 If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
@@ -95,6 +99,7 @@ If you set the sheet to edit then you will be able to change what names an exist
 If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
 ### Advantages
+
 To clear Willpower or Blood Pool, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
 
 To set your decided morality e.g Humanity you set this at Settings -> Attributes.
@@ -107,6 +112,7 @@ If you right-click a health box then it will automatically be cleared.
 
 
 ## Disciplines
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" width="500px">
 
 To add a Discipline, Discipline Path or a Ritual you can either click on the + icon or you can create them as items in Foundry. Create a Power item, set its type and then you are done. You then drag the power itself to the sheet that are to have it.
@@ -115,6 +121,7 @@ How this is done can be read [HERE](https://github.com/JohanFalt/Foundry_WoD20/w
 
 
 ## Combat
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_combat.jpg" width="500px">
 
 Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet, or click on the add icon.
@@ -130,10 +137,12 @@ If you right-click a health box then it will automatically be cleared.
 
 
 ## Gear
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_gear.jpg" width="500px">
 
 
 ## Notes
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_notes.jpg" width="500px">
 
 By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards. 
@@ -170,7 +179,6 @@ If other than Conscience or Self-Control is used just change that here.
 
 Adds an automatic dice (or removes) to the base dice pool of frenzy rolls.
 
-
 ### Abilities
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites.jpg" width="500px">
@@ -180,6 +188,7 @@ If you need to add an ability that are not displayed on the sheet you just press
 If a vampire has a low generation enough to alter this then it is handled automatically by the system as you change the generation in Bio and can't be altered.
 
 #### Secondary Abilities
+
 To read more about [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) click the link.
 
 ### Combat
