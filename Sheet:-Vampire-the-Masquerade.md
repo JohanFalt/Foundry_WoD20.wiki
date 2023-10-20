@@ -39,13 +39,9 @@ This icon opens up this Wiki page.
 
 ## Macro
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
-
-Rolls a frenzy roll.
-
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_frenzy.jpg" width="300px"> 
 
-Select the current moon phase and then just roll.
+Rolls a frenzy roll.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
 
