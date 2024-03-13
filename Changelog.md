@@ -1,5 +1,62 @@
 # Changelog
 
+## Fix in 4.0.0
+
+### General Additions
+
+- Added Brawl as a Range Weapon ability choice. [#783](https://github.com/JohanFalt/Foundry_WoD20/issues/783)
+
+### DtF Additions
+
+- New world setting able for apocalyptic forms not to be created automatically. [#812](https://github.com/JohanFalt/Foundry_WoD20/issues/812)
+
+- New world setting able for use of normal 20th edition abilities. [#758](https://github.com/JohanFalt/Foundry_WoD20/issues/758)
+
+### MtA Additions
+
+- Magic items can have bonus. [#795](https://github.com/JohanFalt/Foundry_WoD20/issues/795)
+
+### VtM Additions
+
+- Added Combination Disciplines. [#467](https://github.com/JohanFalt/Foundry_WoD20/issues/467), [#799](https://github.com/JohanFalt/Foundry_WoD20/issues/799)
+
+### WtA Additions
+
+- Added shifter variants of lost breeds: Apis, Camazotz and Grondr. [#250](https://github.com/JohanFalt/Foundry_WoD20/issues/250)
+
+- Added shapeshift and frenzy button for changing breeds. [#357](https://github.com/JohanFalt/Foundry_WoD20/issues/357)
+
+- Added so you can alter Anansi's blood pool. [#794](https://github.com/JohanFalt/Foundry_WoD20/issues/794)
+
+
+### Creature Additions
+
+- Added Familiar and Construct variants. [#797](https://github.com/JohanFalt/Foundry_WoD20/issues/797)
+
+### General Changes
+
+- Altered how bonuses are handled. Main this with new bonus system is that you can add a bonus to an item not connected to an actor. [#787](https://github.com/JohanFalt/Foundry_WoD20/issues/787)
+
+### MtA Changes
+
+- Added description fields to Resonance and the ability to roll these. [#800](https://github.com/JohanFalt/Foundry_WoD20/issues/800)
+
+- Fixed problems with Rotes with long names. [#800](https://github.com/JohanFalt/Foundry_WoD20/issues/800)
+
+### Creature Changes
+
+- Fixed up the spirit variant. [#790](https://github.com/JohanFalt/Foundry_WoD20/issues/790)
+
+- Depending on what variant the creature sheet has the font changes with it. [#779](https://github.com/JohanFalt/Foundry_WoD20/issues/779)
+
+### General Bug fixes
+
+- Bonus that altered attribute roll difficulty added bonus twice. [#798](https://github.com/JohanFalt/Foundry_WoD20/issues/798)
+
+### CtD Bug fixes
+
+- Cantrips are not Wyrd, not Wyld. [#802](https://github.com/JohanFalt/Foundry_WoD20/issues/802)
+
 ## Fix in 3.2.0
 
 ### General Additions 
