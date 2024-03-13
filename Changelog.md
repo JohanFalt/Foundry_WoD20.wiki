@@ -6,6 +6,12 @@
 
 - Added Brawl as a Range Weapon ability choice. [#783](https://github.com/JohanFalt/Foundry_WoD20/issues/783)
 
+- Added Dark Mode setting. [#780](https://github.com/JohanFalt/Foundry_WoD20/issues/780)
+
+- Spirit sheet is now deprecated and can't be used. [#789](https://github.com/JohanFalt/Foundry_WoD20/issues/789)
+
+- Added support for Drag Rules module. [#781](https://github.com/JohanFalt/Foundry_WoD20/issues/781)
+
 ### DtF Additions
 
 - New world setting able for apocalyptic forms not to be created automatically. [#812](https://github.com/JohanFalt/Foundry_WoD20/issues/812)
@@ -37,6 +43,10 @@
 
 - Altered how bonuses are handled. Main this with new bonus system is that you can add a bonus to an item not connected to an actor. [#787](https://github.com/JohanFalt/Foundry_WoD20/issues/787)
 
+- Some abilities can have specialties earlier than rank 4. [#777](https://github.com/JohanFalt/Foundry_WoD20/issues/777)
+
+- Localized more keys about sheet names and titles. [#740](https://github.com/JohanFalt/Foundry_WoD20/issues/740)
+
 ### MtA Changes
 
 - Added description fields to Resonance and the ability to roll these. [#800](https://github.com/JohanFalt/Foundry_WoD20/issues/800)
@@ -51,11 +61,21 @@
 
 ### General Bug fixes
 
-- Bonus that altered attribute roll difficulty added bonus twice. [#798](https://github.com/JohanFalt/Foundry_WoD20/issues/798)
+- Bonus that altered attribute roll difficulty added bonus twice. [#798](https://github.com/JohanFalt/Foundry_WoD20/issues/798), [#785](https://github.com/JohanFalt/Foundry_WoD20/issues/785), [#784](https://github.com/JohanFalt/Foundry_WoD20/issues/784)
+
+- If many items in world start of world is extremely slow. [#791](https://github.com/JohanFalt/Foundry_WoD20/issues/791)
 
 ### CtD Bug fixes
 
-- Cantrips are not Wyrd, not Wyld. [#802](https://github.com/JohanFalt/Foundry_WoD20/issues/802)
+- Cantrips are not Wyrd, not Wyld. [#802](https://github.com/JohanFalt/Foundry_WoD20/issues/802), 
+
+### MtA bug fixes
+
+- Fixed maximum net difficulty change for Arete rolls. [#771](https://github.com/JohanFalt/Foundry_WoD20/issues/771)
+
+### WtO bug fixes
+
+- Fixed so you can edit Fetters and Passions. [#792](https://github.com/JohanFalt/Foundry_WoD20/issues/792)
 
 ## Fix in 3.2.0
 
@@ -99,6 +119,7 @@
 
 - New bonus names are based on type of bonus. [#697](https://github.com/JohanFalt/Foundry_WoD20/issues/697)
 
+- Added possiblity to roll more than 10 dices in general roll. [#773](https://github.com/JohanFalt/Foundry_WoD20/issues/773)
 
 ### General Bug fixes
 
