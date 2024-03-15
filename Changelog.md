@@ -1,6 +1,6 @@
 # Changelog
 
-## Fix in 4.0.0
+## Fix in 3.3.0
 
 ### General Additions
 
