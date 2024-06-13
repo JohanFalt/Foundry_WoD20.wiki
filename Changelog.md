@@ -1,5 +1,11 @@
 # Changelog
 
+## Fix in 4.0.0
+
+### General Additions
+
+- Foundry version 12 support
+
 ## Fix in 3.3.0
 
 ### General Additions
