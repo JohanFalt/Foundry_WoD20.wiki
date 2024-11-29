@@ -2,6 +2,36 @@
 
 ## Fix in 4.1.0
 
+### General Changes
+
+- As you create an Item to an Actor the Item's editor form is opened automatically. [#897](https://github.com/JohanFalt/Foundry_WoD20/issues/897)
+
+- Textboxes can alter size. [#837](https://github.com/JohanFalt/Foundry_WoD20/issues/837)
+
+- Added size rules for screens under width 1024px. [#841](https://github.com/JohanFalt/Foundry_WoD20/issues/841)
+
+- Soak uses Bashing as default damage type. [#882](https://github.com/JohanFalt/Foundry_WoD20/issues/882)
+
+### MtA Changes
+
+- Altered how Rotes are listed on in the Magic tab. [#805](https://github.com/JohanFalt/Foundry_WoD20/issues/805), [#813](https://github.com/JohanFalt/Foundry_WoD20/issues/813)
+
+### VtM Changes
+
+- You can now set a discipline to have higher rating than your generation allow. [#835](https://github.com/JohanFalt/Foundry_WoD20/issues/835)
+
+### MtA Bug fixes
+
+- Altering to Technocracy version of spheres now work. [#848](https://github.com/JohanFalt/Foundry_WoD20/issues/848), [#888](https://github.com/JohanFalt/Foundry_WoD20/issues/888)
+
+### WtA Bug fixes
+
+- Ajaba uses Obligation, not Honor. [#862](https://github.com/JohanFalt/Foundry_WoD20/issues/862)
+
+### Creature Bug fixes
+
+- You can now set a power rating higher than 5.
+
 ## Fix in 4.0.0
 
 ### General Additions
