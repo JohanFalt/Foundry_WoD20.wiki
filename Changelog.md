@@ -2,6 +2,10 @@
 
 ## Fix in 4.1.0
 
+### General Additions
+
+- Added so you can mark that you are spending Willpower in the rolls. If you do this is automatically calculated in on the successes. [#865](https://github.com/JohanFalt/Foundry_WoD20/issues/865)
+
 ### General Changes
 
 - As you create an Item to an Actor the Item's editor form is opened automatically. [#897](https://github.com/JohanFalt/Foundry_WoD20/issues/897)
@@ -12,6 +16,10 @@
 
 - Soak uses Bashing as default damage type. [#882](https://github.com/JohanFalt/Foundry_WoD20/issues/882)
 
+- Added new world setting to be able you to decide how to calculate Willpower. [#871](https://github.com/JohanFalt/Foundry_WoD20/issues/871)
+
+- Added new world setting to be able to add health penalties to damage roll. [#869](https://github.com/JohanFalt/Foundry_WoD20/issues/869)
+
 ### MtA Changes
 
 - Altered how Rotes are listed on in the Magic tab. [#805](https://github.com/JohanFalt/Foundry_WoD20/issues/805), [#813](https://github.com/JohanFalt/Foundry_WoD20/issues/813)
@@ -20,6 +28,16 @@
 
 - You can now set a discipline to have higher rating than your generation allow. [#835](https://github.com/JohanFalt/Foundry_WoD20/issues/835)
 
+### General Bug Fixes
+
+- Rolling Other Traits now works. [#881](https://github.com/JohanFalt/Foundry_WoD20/issues/881)
+
+- A weapon even if it didn't do damage still opened the damage window. [#847](https://github.com/JohanFalt/Foundry_WoD20/issues/847)
+
+- Bonuses wasn't getting saved. [#844](https://github.com/JohanFalt/Foundry_WoD20/issues/844)
+
+- Fixed translation problem with selections like breed, clan, and so on. [#838](https://github.com/JohanFalt/Foundry_WoD20/issues/838)
+
 ### MtA Bug fixes
 
 - Altering to Technocracy version of spheres now work. [#848](https://github.com/JohanFalt/Foundry_WoD20/issues/848), [#888](https://github.com/JohanFalt/Foundry_WoD20/issues/888)
@@ -27,6 +45,8 @@
 ### WtA Bug fixes
 
 - Ajaba uses Obligation, not Honor. [#862](https://github.com/JohanFalt/Foundry_WoD20/issues/862)
+
+- Fixed difficulty bug on shapechanging. Fun one, system has existed for 2.5 years and now we notice it :) [#826](https://github.com/JohanFalt/Foundry_WoD20/issues/826)
 
 ### Creature Bug fixes
 
