@@ -1,5 +1,7 @@
 # Changelog
 
+## Fix in 4.1.0
+
 ## Fix in 4.0.0
 
 ### General Additions
