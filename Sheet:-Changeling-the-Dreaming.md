@@ -4,7 +4,7 @@ The Changeling sheet it has Bio, Core, Dreaming, Combat, Gear, Notes and Setting
 
 ## Menu
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/changeling/open-book.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/open-book.svg" width="50px">
 
 This icon opens up the Bio tab.
 
