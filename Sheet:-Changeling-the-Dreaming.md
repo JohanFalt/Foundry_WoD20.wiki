@@ -14,7 +14,7 @@ This icon opens up the Core tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/cigale.svg" width="50px">
 
-This icon opens up the Discipline tab.
+This icon opens up the Art tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/pistol-gun.svg" width="50px">
 
