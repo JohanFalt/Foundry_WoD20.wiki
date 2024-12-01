@@ -16,7 +16,7 @@ This icon opens up the Core tab.
 
 This icon opens up the Magic tab.
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/magic.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/pistol-gun.svg" width="50px">
 
 This icon opens up the Combat tab.
 
