@@ -4,15 +4,15 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Notes and Settings.
 
 ## Menu
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/open-book.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/open-book.svg" width="50px">
 
 This icon opens up the Bio tab.
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/skills.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/skills.svg" width="50px">
 
 This icon opens up the Core tab.
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/skills.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/castspell.svg" width="50px">
 
 This icon opens up the Magic tab.
 
@@ -20,19 +20,19 @@ This icon opens up the Magic tab.
 
 This icon opens up the Combat tab.
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/gym-bag.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/gym-bag.svg" width="50px">
 
 This icon opens up the Gear tab.
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/notebook.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/notebook.svg" width="50px">
 
 This icon opens up the Notes tab.
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/cog.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/cog.svg" width="50px">
 
 This icon opens up the Settings tab.
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/mage/perspective-dice-six-faces-random.svg" width="50px">
+<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/perspective-dice-six-faces-random.svg" width="50px">
 
 This icon opens up this Wiki page.
 
