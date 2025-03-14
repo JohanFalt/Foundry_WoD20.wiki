@@ -1,5 +1,178 @@
 # Changelog
 
+## Fix in 4.2.0
+
+### General Additions
+
+- New Sheet: [Exalted vs WoD](https://holdenshearer.wordpress.com/2021/10/26/exalted-vs-world-of-darkness-revised/). [#904](https://github.com/JohanFalt/Foundry_WoD20/issues/904)
+
+- New Sheet: Mummy the Resurrection Revised. [#140](https://github.com/JohanFalt/Foundry_WoD20/issues/140), [#878](https://github.com/JohanFalt/Foundry_WoD20/issues/878), [#1007](https://github.com/JohanFalt/Foundry_WoD20/issues/1007)
+
+- New Variant Mortal Sheet: Opheus. [#907](https://github.com/JohanFalt/Foundry_WoD20/issues/907)
+
+- New Variant Mortal Sheet: Sorcerer 20th ed. [#391](https://github.com/JohanFalt/Foundry_WoD20/issues/391), [#880](https://github.com/JohanFalt/Foundry_WoD20/issues/880)
+
+- New Variant VtM Sheet: Kindred of the East. [#503](https://github.com/JohanFalt/Foundry_WoD20/issues/503), [#926](https://github.com/JohanFalt/Foundry_WoD20/issues/926), [#983](https://github.com/JohanFalt/Foundry_WoD20/issues/983)
+
+- New Variant Creature Sheet: Earthbound. [#959](https://github.com/JohanFalt/Foundry_WoD20/issues/959)
+
+- Added new tab for all sheets: Effects. On this tab you can see all bonuses and edit these that the sheet has. [#916](https://github.com/JohanFalt/Foundry_WoD20/issues/916)
+
+- Reworked how adding items to a sheet worked. Instead of using specified add buttons for each type of item you instead have a general add button down to the right on all tabs. [#935](https://github.com/JohanFalt/Foundry_WoD20/issues/935), [#1005](https://github.com/JohanFalt/Foundry_WoD20/issues/1005)
+
+- Reworked how stat boxes was presented. [#966](https://github.com/JohanFalt/Foundry_WoD20/issues/966)
+
+- The Dark Pack logo is now visible in the Foundry Game Settings. [#936](https://github.com/JohanFalt/Foundry_WoD20/issues/936)
+
+- In the Sheet Settings you can now set what dice color the sheet is to use. [#914](https://github.com/JohanFalt/Foundry_WoD20/issues/914)
+
+- Added in the Setting attribute tab so mortal and creature sheets can use Quintessence. [#931](https://github.com/JohanFalt/Foundry_WoD20/issues/931)
+
+- Added new type of Bonus type where you can change the difficulty of your soak rolls. [#1012](https://github.com/JohanFalt/Foundry_WoD20/issues/1012)
+
+
+### VtM Additions
+
+- Support Classical Age and Age of Living Gods as new eras to the vampire sheet. [#912](https://github.com/JohanFalt/Foundry_WoD20/issues/912)
+
+- Support 16th generation vampires. [#1009](https://github.com/JohanFalt/Foundry_WoD20/issues/1009)
+
+
+### DtF Additions
+
+- Added Compendium for Demon the Fallen handling Apocalyptic Forms. [#1015](https://github.com/JohanFalt/Foundry_WoD20/issues/1015)
+
+- You can now see the total attribute values beside your base ones. [#994](https://github.com/JohanFalt/Foundry_WoD20/issues/994)
+
+
+### Exalted vs WoD Additions
+
+- Added Compendium for Exalted vs WoD handling Lunar Exalted character generation. [#989](https://github.com/JohanFalt/Foundry_WoD20/issues/989)
+
+- Added Compendium for Exalted vs WoD handling Infernal Exalted character generation. [#991](https://github.com/JohanFalt/Foundry_WoD20/issues/991)
+
+- Support Solar Exalted as variant sheet.
+
+- Support Dragon-Born Exalted as variant sheet.
+
+- Support Lunar Exalted as variant sheet.
+
+- Support Sidereal Exalted as variant sheet.
+
+- Support Abyssal Exalted as variant sheet.
+
+- Support Infernal Exalted as variant sheet.
+
+- Support Alchemical Exalted as variant sheet.
+
+- Support Liminal Exalted as variant sheet.
+
+
+### General Changes
+
+- Reworked all Actor creations.
+
+- Reworked how Tool tip works.
+
+- As an item is created to a sheet it is automatically opened for edit.
+
+- The macro icons to the right side of the sheet now uses the same color scheme as the buttons to the left side of the sheet. [#954](https://github.com/JohanFalt/Foundry_WoD20/issues/954), [#955](https://github.com/JohanFalt/Foundry_WoD20/issues/955)
+
+- The gear tab now lists all different gear items in one lists and these items can be viewed on all sheets. [#833](https://github.com/JohanFalt/Foundry_WoD20/issues/833), [#934](https://github.com/JohanFalt/Foundry_WoD20/issues/934)
+
+- The notes tab now lists all different features and traits in one lists. 
+
+- The Health level bonus now gives you the opportunity to select what health level the bonus is to be add to and not only bruised level. [#1013](https://github.com/JohanFalt/Foundry_WoD20/issues/1013), [#977](https://github.com/JohanFalt/Foundry_WoD20/issues/977), [#978](https://github.com/JohanFalt/Foundry_WoD20/issues/978)
+
+- All Actors with the old Spirit sheet has not been removed. [#940](https://github.com/JohanFalt/Foundry_WoD20/issues/940), [#942](https://github.com/JohanFalt/Foundry_WoD20/issues/942)
+
+- Added design rules if the sheets gets too narrow. [#684](https://github.com/JohanFalt/Foundry_WoD20/issues/684)
+
+- Widened the amount you can add or remove difficulty or bonus on Bonuses from +5/-5 to +10/-10. [#1014](https://github.com/JohanFalt/Foundry_WoD20/issues/1014)
+
+
+### WtA Changes
+
+- Changed how form modifiers are handled, the new way is by bonuses directly making them come up on the new Effect tab. [#918](https://github.com/JohanFalt/Foundry_WoD20/issues/918)
+
+
+### DtF Changes
+
+- Apocalyptic Forms now show their bonuses in the tool tip. [#968](https://github.com/JohanFalt/Foundry_WoD20/issues/968)
+
+- On a newly created world Apocalyptic Forms are now not created by default.
+
+- Apocalyptic Forms has been reworked to fit the new shapeshift system.
+
+
+### CtD Changes
+
+- Imbalance is now shown in the correct order. [#963](https://github.com/JohanFalt/Foundry_WoD20/issues/963), [#985](https://github.com/JohanFalt/Foundry_WoD20/issues/985), [#964](https://github.com/JohanFalt/Foundry_WoD20/issues/964)
+
+
+### General Bug Fixes
+
+- As you opened a power's sheet after it was created the color scheme that always was used was the mortal one. [#1002](https://github.com/JohanFalt/Foundry_WoD20/issues/1002)
+
+- A player with viewing permission could roll any macro icons. [#986](https://github.com/JohanFalt/Foundry_WoD20/issues/886)
+
+- If you spent a Willpower you added a success, but this is wrong according to the rules. You are to have minimum one success regardless number of '1's you roll. [#980](https://github.com/JohanFalt/Foundry_WoD20/issues/980)
+
+- When you rolled Willpower you got the settings for wounded visible. [#962](https://github.com/JohanFalt/Foundry_WoD20/issues/962)
+
+- Fixed so the different variant sheets now use the correct color schema. [#930](https://github.com/JohanFalt/Foundry_WoD20/issues/93096)
+
+- Fixed problem with Ability bonuses on power rolls. [#921](https://github.com/JohanFalt/Foundry_WoD20/issues/921)
+
+- Fixed problem where Ability difficulty bonus corrupted the power's difficulty. [#922](https://github.com/JohanFalt/Foundry_WoD20/issues/922)
+
+- Fixed problem where Ability bonus was not calculated with power rolls at all. [#923](https://github.com/JohanFalt/Foundry_WoD20/issues/923)
+
+- Fixed problem where Ability bonus didn't work on genereal rolls. [#919](https://github.com/JohanFalt/Foundry_WoD20/issues/919)
+
+- Fixed problem where Movement Bonus wasn't added to movement calculations correctly. [#1021](https://github.com/JohanFalt/Foundry_WoD20/issues/1021)
+
+- Fixed some graphical problems where items like feature, traits and powers showed some boxes it shouldn't before you had selected the item's type. 
+
+
+### VtM Bug Fixes
+
+- You could not set the correct bonus discipline level to a discipline based on your real generation. [#996](https://github.com/JohanFalt/Foundry_WoD20/issues/996), [#958](https://github.com/JohanFalt/Foundry_WoD20/issues/958), [#908](https://github.com/JohanFalt/Foundry_WoD20/issues/908)
+
+- Fixed width on the Settings tab for ghouls. [#929](https://github.com/JohanFalt/Foundry_WoD20/issues/929)
+
+- Fixed design for virtues for the ghoul variant sheet. [#927](https://github.com/JohanFalt/Foundry_WoD20/issues/927)
+
+- Fixed so combination discipline use correct icon. [#933](https://github.com/JohanFalt/Foundry_WoD20/issues/933)
+
+
+### WtA Bug Fixes
+
+- In some cases the form bonuses wasn't correctly calculated. [#1009](https://github.com/JohanFalt/Foundry_WoD20/issues/1009)
+
+- The frenzy menu didn't work properly in some cases. [#981](https://github.com/JohanFalt/Foundry_WoD20/issues/981)
+
+- Changing breed's rank name was not visible. [#943](https://github.com/JohanFalt/Foundry_WoD20/issues/943)
+
+- All existing old fetishes are now rollable. [#938](https://github.com/JohanFalt/Foundry_WoD20/issues/938)
+
+- Fixed black spiral dancers renown names. [#857](https://github.com/JohanFalt/Foundry_WoD20/issues/857)
+
+
+### CtD Bug Fixes
+
+- If Wyrd type of the art wasn't been selected rolls didn't came out correctly. [#965](https://github.com/JohanFalt/Foundry_WoD20/issues/965)
+
+
+### DtF Bug Fixes
+
+- As you used bonuses on the apocalyptic forms that game difficulty bonuses on ability, this bonus was added each time you used it. [#995(https://github.com/JohanFalt/Foundry_WoD20/issues/995)
+
+
+### WtO Bug Fixes
+
+- Fixed a few graphical glitches. [#1022(https://github.com/JohanFalt/Foundry_WoD20/issues/1022)
+
 ## Fix in 4.1.0
 
 ### General Additions
