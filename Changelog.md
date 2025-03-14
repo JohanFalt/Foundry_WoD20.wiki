@@ -166,12 +166,13 @@
 
 ### DtF Bug Fixes
 
-- As you used bonuses on the apocalyptic forms that game difficulty bonuses on ability, this bonus was added each time you used it. [#995(https://github.com/JohanFalt/Foundry_WoD20/issues/995)
+- As you used bonuses on the apocalyptic forms that game difficulty bonuses on ability, this bonus was added each time you used it. [#995](https://github.com/JohanFalt/Foundry_WoD20/issues/995)
 
 
 ### WtO Bug Fixes
 
-- Fixed a few graphical glitches. [#1022(https://github.com/JohanFalt/Foundry_WoD20/issues/1022)
+- Fixed a few graphical glitches. [#1022](https://github.com/JohanFalt/Foundry_WoD20/issues/1022)
+
 
 ## Fix in 4.1.0
 
