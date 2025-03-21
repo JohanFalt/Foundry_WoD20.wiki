@@ -167,7 +167,7 @@ You are able to change the base values of an attribute by either giving it a per
 
 * **Total** is the calculated value of the attribute.
 
-* **Max** is the max value you can enter of the attribute.
+* **Max** has no function on the vampire sheet.
 
 **Character path**
 
