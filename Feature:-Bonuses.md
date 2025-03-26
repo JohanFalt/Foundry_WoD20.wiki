@@ -8,6 +8,7 @@ To add a bonus to a sheet you can do this in two different ways:
 
 ![{D3A1357B-4F5B-4F43-AC47-90513C35EA8F}](https://github.com/user-attachments/assets/ba40a5ff-7c3e-47dd-bb91-2616327d04a4)
 
+
 ### Attribute bonus
 This is a bonus that adds to the total of attribute itself.
 
