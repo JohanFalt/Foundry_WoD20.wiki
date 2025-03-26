@@ -42,9 +42,11 @@ If you already have Disciplines createde in the World the system detect these an
 
 <img src="https://github.com/user-attachments/assets/49130d29-2ca2-479c-814d-f5befd63464a" width="400px">
 
-As you drag the Discipline Power to the sheet it tries to find the Discipline you have set it up with if that is found it is immediatly connected to that one. If it does not find it then it is added to the unconnected powers on the sheet. See sheet for detail.
+As you drag the Discipline Power to the sheet it tries to find the Discipline you have set it up with if that is found it is immediatly connected to that one. If it does not find it then it is added to the unconnected powers on the sheet. See sheet for detail. To add an unconnected Discipline Power you click on its name.
 
 <img src="https://github.com/user-attachments/assets/d4ee8156-3c02-4b89-9171-57fd6f80bf88" width="600px">
+
+Then a popup appears and you can select which of the added Powers you want to connect the Discipline Power too.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_discipline_select.jpg" width="500px">
 
