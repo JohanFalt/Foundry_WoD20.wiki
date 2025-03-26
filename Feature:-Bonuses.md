@@ -34,6 +34,8 @@ This is a bonus that adds to the total of ability itself.
 ### Ability difficulty
 With this bonus you can set the default difficulty with the modifier set by adding or subtracting from the default value of 6.
 
+## Other bonuses
+
 ### Soak bonus
 This bonus adds to all soak rolls.
 
