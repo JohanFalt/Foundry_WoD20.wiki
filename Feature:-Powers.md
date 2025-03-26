@@ -22,16 +22,18 @@ In this example you are to create a Discipline and Discipline Power to Vampire
 
 <img src="https://github.com/user-attachments/assets/501c1114-7acb-4eb6-858d-6c2a5c8cc104" width="400px">
 
+Discipline
+
 <img src="https://github.com/user-attachments/assets/c300c060-4349-4c57-9035-6539e23becea" width="400px">
+
+Discipline Power
 
 <img src="https://github.com/user-attachments/assets/9a9e9fbb-9001-404f-bdd8-ea96d521309a" width="400px">
 
+If you already have Disciplines createde in the World the system detect these and present them as possible connections to the Discipline Power. If no Disciplines are presented or the one you are looking for doesn't exist try to reload Foundry.
+
 <img src="https://github.com/user-attachments/assets/49130d29-2ca2-479c-814d-f5befd63464a" width="400px">
 
-
-Create a Item of type Power then set the Power Item to the Game and type of Power you wish to use. Then as it is done you drag the power to the sheet and it will connect automatically.
-
-The second one is a bit more complicated due to how Foundry works but check the example below. I use Vampire the Masquerade as an example.
 
 ## E.g Vampire the Masquerade
 To add a Discipline you first need to create it. You do this in the Item section of Foundry. Create a Power item, set its type to Discipline or Discipline Power and as you are done, then you drag the power itself to the sheet that are to have it.
