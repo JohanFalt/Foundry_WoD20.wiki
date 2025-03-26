@@ -10,9 +10,6 @@ You add a new ability by pressing the add button and then select what type of Se
 
 ![{C1379852-1750-4DA7-B362-1BF04BA65FD2}](https://github.com/user-attachments/assets/dfd4b31e-c240-45a2-8572-1c129bfee0a6)
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_secondaryability.jpg" width="300px">
-
-
 ## Weapons
 As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
 
