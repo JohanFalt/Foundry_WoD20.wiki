@@ -1,7 +1,10 @@
 ## Bonus types
-There are several types of bonuses in the system that can be used in most powers and abilities. All bonuses stacks.
+There are several types of bonuses in the system that can be used in most powers and abilities. All bonuses stack with eachother.
 
-To add a bonus you create it on the sheet connected to the feature you wish to have it.
+To add a bonus to a sheet you can do this in two different ways: 
+
+- Either you can just create a bonus in the world and then drag it to the sheet. It will then become visible in the Effect tab.
+- You can also create it as you edit a feature/trait/power. You can have more than one bonus connected to the same Item that way. The bonus/bonuses then gets active/deactive when you activate the feature/trait/power.
 
 ### Attribute bonus
 This is a bonus that adds to the total of attribute itself.
