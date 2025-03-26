@@ -1,6 +1,12 @@
 ## Bonus types
 There are several types of bonuses in the system that can be used in most powers and abilities. All bonuses stack with eachother.
 
+![{43250C0E-E92E-417D-904D-29A23604E629}](https://github.com/user-attachments/assets/60d38054-edba-4567-8e7f-e1a2de1c7fbe)
+
+<img src="https://github.com/user-attachments/assets/60d38054-edba-4567-8e7f-e1a2de1c7fbe" width="300px">
+
+See below for deatils on each of them.
+
 To add a bonus to a sheet you can do this in two different ways: 
 
 - Either you can just create a bonus in the world and then drag it to the sheet. It will then become visible in the Effect tab. See the sheet for details.
