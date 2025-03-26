@@ -6,9 +6,14 @@ You add a new ability by pressing the add button and then select what type of Se
 
 <img src="https://github.com/user-attachments/assets/bac68e3a-8db7-466d-8665-7193a5d7b601" width="400px">
 
- Then you just edit its name and it will appear among the other abilities as normal.
+ Then you just edit its name and it will appear in the listings of the Secondary Abilities.
 
 <img src="https://github.com/user-attachments/assets/dfd4b31e-c240-45a2-8572-1c129bfee0a6" width="400px">
+
+The added Secondary Ability Acting is then listed among the other Abilities automatically.
+
+<img src="https://github.com/user-attachments/assets/3bdd1a4d-1e87-4221-92dc-5569748a942f" width="600px">
+
 
 ## Weapons
 As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
