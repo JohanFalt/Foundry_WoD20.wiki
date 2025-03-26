@@ -44,6 +44,9 @@ As you drag the Discipline Power to the sheet it tries to find the Discipline yo
 
 <img src="https://github.com/user-attachments/assets/49130d29-2ca2-479c-814d-f5befd63464a" width="400px">
 
+![{98E4F1D5-5E1E-4867-BBE2-330AF429C326}](https://github.com/user-attachments/assets/d4ee8156-3c02-4b89-9171-57fd6f80bf88)
+
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines_unlisted.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_discipline_select.jpg" width="500px">
 
