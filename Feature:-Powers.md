@@ -28,19 +28,25 @@ In this example you are to create a Discipline and Discipline Power to Vampire
 
 <img src="https://github.com/user-attachments/assets/501c1114-7acb-4eb6-858d-6c2a5c8cc104" width="400px">
 
-### E.g. Discipline
+
+### Discipline (e.g.)
 
 <img src="https://github.com/user-attachments/assets/c300c060-4349-4c57-9035-6539e23becea" width="400px">
 
-### E.g. Discipline Power
+
+### Discipline Power (e.g.)
 
 <img src="https://github.com/user-attachments/assets/9a9e9fbb-9001-404f-bdd8-ea96d521309a" width="400px">
+
 
 #### Automatic connection
 
 If you already have Disciplines createde in the World the system detect these and present them as possible connections to the Discipline Power. If no Disciplines are presented or the one you are looking for doesn't exist try to reload Foundry.
 
 <img src="https://github.com/user-attachments/assets/49130d29-2ca2-479c-814d-f5befd63464a" width="400px">
+
+
+#### Connect unconnected power (e.g.)
 
 As you drag the Discipline Power to the sheet it tries to find the Discipline you have set it up with if that is found it is immediatly connected to that one. If it does not find it then it is added to the unconnected powers on the sheet. See sheet for detail. To add an unconnected Discipline Power you click on its name.
 
@@ -49,6 +55,7 @@ As you drag the Discipline Power to the sheet it tries to find the Discipline yo
 Then a popup appears and you can select which of the added Powers you want to connect the Discipline Power too.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_discipline_select.jpg" width="500px">
+
 
 ## Organize powers within world
 
