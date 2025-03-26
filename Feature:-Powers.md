@@ -44,13 +44,13 @@ As you drag the Discipline Power to the sheet it tries to find the Discipline yo
 
 <img src="https://github.com/user-attachments/assets/49130d29-2ca2-479c-814d-f5befd63464a" width="400px">
 
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines_unlisted.jpg" width="500px">
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_discipline_select.jpg" width="500px">
 
-## E.g Vampire the Masquerade
-To add a Discipline you first need to create it. You do this in the Item section of Foundry. Create a Power item, set its type to Discipline or Discipline Power and as you are done, then you drag the power itself to the sheet that are to have it.
+Example on how it can be organized in the Items of your World:
 
-To clarify the meaning of these two types - A Power item that has the type of Discipline are the disciplines themselves, Auspec, Potence and so on. The Power item that have the type of Discipline Power are the individual power of a Discipline. See below for further explenation.
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" width="500px">
 
 ### Discipline and Paths
 To solve handling of Disciplines and Paths in Vampire the Masquerade these two were separated into two different units.
