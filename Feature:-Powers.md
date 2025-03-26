@@ -44,45 +44,10 @@ As you drag the Discipline Power to the sheet it tries to find the Discipline yo
 
 <img src="https://github.com/user-attachments/assets/49130d29-2ca2-479c-814d-f5befd63464a" width="400px">
 
-![{98E4F1D5-5E1E-4867-BBE2-330AF429C326}](https://github.com/user-attachments/assets/d4ee8156-3c02-4b89-9171-57fd6f80bf88)
+<img src="https://github.com/user-attachments/assets/d4ee8156-3c02-4b89-9171-57fd6f80bf88" width="600px">
 
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines_unlisted.jpg" width="500px">
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_discipline_select.jpg" width="500px">
 
 Example on how it can be organized in the Items of your World:
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
-
-
-### Discipline and Paths
-To solve handling of Disciplines and Paths in Vampire the Masquerade these two were separated into two different units.
-
-- The Power item type Discipline
-- The Power item type Discipline Path
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_discipline.jpg" width="300px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_disciplinepath.jpg" width="300px">
-
-Both Discipline and Discipline Path are the base power - Auspex, Dominate, and so on. The Discipline Path is base path power - Path of Blood, Lure of Flames, and so on. As you add such items to the vampire sheet you can set what level you have on that power. You can't roll it, as it only works as a marking that you have that discipline of path, and for some this might fully be enough.
-
-But if you wish to be able to roll the different powers within the disciplines or path you need to create these as well as individual items.
-
-- The Power item type Discipline Power
-- The Power item type Discipline Path Power
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_disciplinepower.jpg" width="300px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_pathpower.jpg" width="300px">
-
-As you create these you are asked for what level the power is, if you need to roll it, what you roll and their description and system. Then once you drag them to the sheet they end up as unlisted on the Discipline tab as they hasn't been placed under a Discipline of Discipline Path yet. To do this you click on the headline of the unlisted power. A form will come up of the sheets Disciplines or Discipline Paths depending on what type of Power it is. You select which you want and then click save.\
-If a Power ended up on the wrong place, you just edit the Power on the sheet and click on the Clear connection button and select a new one.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines_unlisted.jpg" width="500px">
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_discipline_select.jpg" width="500px">
-
-Example on how it can be organized in the Items of your World:
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_item_disciplines.jpg" height="300px">
-
-### Ritual
-Power items with Ritual type are only used by Vampires.
