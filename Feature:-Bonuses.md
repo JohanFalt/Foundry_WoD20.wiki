@@ -39,8 +39,11 @@ With this bonus you can set the default difficulty with the modifier set by addi
 ### Soak bonus
 This bonus adds to all soak rolls.
 
+### Soak difficulty bonus
+This bonus alters the difficulty to succeed in soak rolls. 
+
 ### Health level bonus
-This bonus adds bruised levels to the sheet.
+This bonus adds health levels of a selected type to the sheet.
 
 ### Initiative bonus
 This bonus adds to the total initiative.
