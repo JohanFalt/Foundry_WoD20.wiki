@@ -10,9 +10,15 @@ The first type is simple - you create a power either directly on the sheet or in
 
 ## Create Power in Foundry
 
+First create an Item of the type Power.
+
 <img src="https://github.com/user-attachments/assets/7063094c-0f21-4219-9c97-3484e572ae9d" width="300px">
 
+You then need to set what game the Power comes from. This is to mimimize the length of the selection.
+
 <img src="https://github.com/user-attachments/assets/b5458cf3-ae2b-4000-a90f-23818dbdc0f5" width="400px">
+
+In this example you are to create a Discipline and Discipline Power to Vampire
 
 <img src="https://github.com/user-attachments/assets/501c1114-7acb-4eb6-858d-6c2a5c8cc104" width="400px">
 
