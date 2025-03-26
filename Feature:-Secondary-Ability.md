@@ -16,8 +16,5 @@ The added Secondary Ability Acting is then listed among the other Abilities auto
 
 
 ## Weapons
-As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
 
-To be able to let a weapon use a secondary ability you select CUSTOM on the ability selection, then when you use the weapon for the first time you get the opportunitet to select which secondary ability you wish to use.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_weapon_secondary.jpg" width="300px">
+Sometimes you wish to add a Secondary Ability as a weapon ability. You do this as you edit it and then you check if it is to be a melee and/or ranged weapon ability.
