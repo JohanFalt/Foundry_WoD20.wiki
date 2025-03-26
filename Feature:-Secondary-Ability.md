@@ -1,6 +1,6 @@
 More often than not you end up in a situation where you want to add an ability that doesn't exister OR the ability itself is a secondary ability. To do this you select the cog-wheel (Settings) and then go to the tab Ability.
 
-<img src="https://github.com/user-attachments/assets/738af6e6-1ff0-4afc-a7f9-b681c2560789" width="500px">
+<img src="https://github.com/user-attachments/assets/738af6e6-1ff0-4afc-a7f9-b681c2560789" width="600px">
 
 
 This example is from the Changeling sheet.
