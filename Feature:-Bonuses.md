@@ -3,7 +3,7 @@ There are several types of bonuses in the system that can be used in most powers
 
 To add a bonus to a sheet you can do this in two different ways: 
 
-- Either you can just create a bonus in the world and then drag it to the sheet. It will then become visible in the Effect tab.
+- Either you can just create a bonus in the world and then drag it to the sheet. It will then become visible in the Effect tab. See the sheet for details.
 - You can also create it as you edit a feature/trait/power. You can have more than one bonus connected to the same Item that way. The bonus/bonuses then gets active/deactive when you activate the feature/trait/power.
 
 ### Attribute bonus
