@@ -8,6 +8,8 @@ You add a new ability by pressing the add button and then select what type of Se
 
  Then you just edit its name and it will appear among the other abilities as normal.
 
+![{C1379852-1750-4DA7-B362-1BF04BA65FD2}](https://github.com/user-attachments/assets/dfd4b31e-c240-45a2-8572-1c129bfee0a6)
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_secondaryability.jpg" width="300px">
 
 
