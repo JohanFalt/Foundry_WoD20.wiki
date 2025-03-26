@@ -12,15 +12,15 @@ The first type is simple - you create a power either directly on the sheet or in
 
 <img src="https://github.com/user-attachments/assets/7063094c-0f21-4219-9c97-3484e572ae9d" width="300px">
 
-<img src="https://github.com/user-attachments/assets/b5458cf3-ae2b-4000-a90f-23818dbdc0f5" width="300px">
+<img src="https://github.com/user-attachments/assets/b5458cf3-ae2b-4000-a90f-23818dbdc0f5" width="400px">
 
-<img src="https://github.com/user-attachments/assets/501c1114-7acb-4eb6-858d-6c2a5c8cc104" width="300px">
+<img src="https://github.com/user-attachments/assets/501c1114-7acb-4eb6-858d-6c2a5c8cc104" width="400px">
 
-<img src="https://github.com/user-attachments/assets/c300c060-4349-4c57-9035-6539e23becea" width="300px">
+<img src="https://github.com/user-attachments/assets/c300c060-4349-4c57-9035-6539e23becea" width="400px">
 
-<img src="https://github.com/user-attachments/assets/9a9e9fbb-9001-404f-bdd8-ea96d521309a" width="300px">
+<img src="https://github.com/user-attachments/assets/9a9e9fbb-9001-404f-bdd8-ea96d521309a" width="400px">
 
-<img src="https://github.com/user-attachments/assets/49130d29-2ca2-479c-814d-f5befd63464a" width="300px">
+<img src="https://github.com/user-attachments/assets/49130d29-2ca2-479c-814d-f5befd63464a" width="400px">
 
 
 Create a Item of type Power then set the Power Item to the Game and type of Power you wish to use. Then as it is done you drag the power to the sheet and it will connect automatically.
