@@ -36,7 +36,7 @@ In this example you are to create a Discipline and Discipline Power to Vampire
 
 <img src="https://github.com/user-attachments/assets/9a9e9fbb-9001-404f-bdd8-ea96d521309a" width="400px">
 
-### Automatic connection
+#### Automatic connection
 
 If you already have Disciplines createde in the World the system detect these and present them as possible connections to the Discipline Power. If no Disciplines are presented or the one you are looking for doesn't exist try to reload Foundry.
 
@@ -49,6 +49,8 @@ As you drag the Discipline Power to the sheet it tries to find the Discipline yo
 Then a popup appears and you can select which of the added Powers you want to connect the Discipline Power too.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_discipline_select.jpg" width="500px">
+
+## Organize powers within world
 
 Example on how it can be organized in the Items of your World:
 
