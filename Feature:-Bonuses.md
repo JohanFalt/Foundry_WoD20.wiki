@@ -12,6 +12,8 @@ To add a bonus to a sheet you can do this in two different ways:
 
 <img src="https://github.com/user-attachments/assets/ba40a5ff-7c3e-47dd-bb91-2616327d04a4" width="600px">
 
+## Attribute bonuses
+
 ### Attribute bonus
 This is a bonus that adds to the total of attribute itself.
 
@@ -23,6 +25,8 @@ With this bonus you can set the default difficulty with the modifier set by addi
 
 ### Automatic attribute successes
 This bonus gives the user automatic successes with the attribute when rolled.
+
+## Ability bonuses
 
 ### Ability bonus
 This is a bonus that adds to the total of ability itself.
