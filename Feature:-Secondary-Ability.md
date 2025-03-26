@@ -4,11 +4,11 @@ More often than not you end up in a situation where you want to add an ability t
 
 You add a new ability by pressing the add button and then select what type of Secondary Ability you wish to add.
 
-![{3D2008DD-E586-4735-9DEF-701A71E6BB2B}](https://github.com/user-attachments/assets/bac68e3a-8db7-466d-8665-7193a5d7b601)
+<img src="https://github.com/user-attachments/assets/bac68e3a-8db7-466d-8665-7193a5d7b601" width="400px">
 
  Then you just edit its name and it will appear among the other abilities as normal.
 
-![{C1379852-1750-4DA7-B362-1BF04BA65FD2}](https://github.com/user-attachments/assets/dfd4b31e-c240-45a2-8572-1c129bfee0a6)
+<img src="https://github.com/user-attachments/assets/dfd4b31e-c240-45a2-8572-1c129bfee0a6" width="400px">
 
 ## Weapons
 As you edit it you can set if the ability is some kind of weapon ability. If this is the case then it will appear in the list of available abilities on the decided weapon type.
