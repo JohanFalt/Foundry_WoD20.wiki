@@ -32,8 +32,6 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 <img src="https://github.com/user-attachments/assets/ecb49e4f-9a0b-4325-a33f-9986d6146270" width="300px"> 
 
 
-
-
 ### Roll for Initiative
 
 <img src="https://github.com/user-attachments/assets/1fe95c9e-1a8a-4fe5-8087-c4c32d5f0edd" width="25px"> Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
@@ -41,11 +39,9 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 
 ### Roll for Soak
 
-<img src="https://github.com/user-attachments/assets/f080e6aa-23a2-4050-a119-8c00ff017fac" width="25px"> Rolls a soak roll.
+<img src="https://github.com/user-attachments/assets/f080e6aa-23a2-4050-a119-8c00ff017fac" width="25px"> Rolls a soak roll. Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_soak.jpg" width="300px">
-
-Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
 
 
 ### Roll generic dices
