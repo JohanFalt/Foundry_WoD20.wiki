@@ -76,7 +76,8 @@ In v4.2 it was added that you can set a permanent max rating on a discipline. Th
 
 ## Core
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_core.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/c3bac85e-f67b-4d29-b3f1-cea3eae52f00" width="500px">
+
 
 ### Attributes
 Your total attributes with form bonus can be seen next to each.
