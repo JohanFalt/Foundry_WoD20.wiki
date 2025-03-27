@@ -16,7 +16,7 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 
 <img src="https://github.com/user-attachments/assets/8ddb45cb-5e9a-47e8-947a-14fc3863b20d" width="25px"> This icon opens up the [Feature tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#feature).
 
-<img src="https://github.com/user-attachments/assets/76c094e5-57de-42d2-910f-d665ac69f93b" width="25px"> This icon opens up the Effect tab.
+<img src="https://github.com/user-attachments/assets/76c094e5-57de-42d2-910f-d665ac69f93b" width="25px"> This icon opens up the [Effect tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#effect).
 
 <img src="https://github.com/user-attachments/assets/d3361dd5-e42e-48e3-a8ad-661d92fb7b4c" width="25px"> This icon opens up the [Settings tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#settings).
 
