@@ -8,3 +8,5 @@ This means that before it is used you might need to check how different features
 
 If you like this system and have the money for a cup of coffee to spare please concider to buy me a cup.
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanfk)
+
+[Vampire the Masquerade](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade)
