@@ -88,7 +88,7 @@ To add a permanent bonus to an Attribute you can do this under Settings Tab -> A
 
 If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
 
-If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
+If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities. See [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) for details.
 
 <img src="https://github.com/user-attachments/assets/efcff94a-fe69-424d-8c0b-5dcec849461e" width="500px">
 
