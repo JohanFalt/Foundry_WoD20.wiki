@@ -25,7 +25,7 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 
 ## Macro
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/52705dbd-a229-4c1b-a10f-3bb3f2e40678" width="25px">
 
 Rolls a frenzy roll.
 
@@ -33,11 +33,11 @@ Rolls a frenzy roll.
 
 Select your difficulty and then roll. The dialog keeps coming up until enough successes has been aquired.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/1fe95c9e-1a8a-4fe5-8087-c4c32d5f0edd" width="25px">
 
 Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/f080e6aa-23a2-4050-a119-8c00ff017fac" width="25px">
 
 Rolls a soak roll.
 
@@ -45,7 +45,7 @@ Rolls a soak roll.
 
 Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
+<img src="https://github.com/user-attachments/assets/6799ace2-c4b0-4c6b-9bbf-c18ff5e61afe" width="25px">
 
 Rolls a generic roll.
 
