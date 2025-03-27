@@ -1,4 +1,4 @@
-The Vampire sheet it has Bio, Core, Disciplines, Combat, Gear, Notes and Settings.
+The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects and Settings.
 
 # Sheet Icons
 
