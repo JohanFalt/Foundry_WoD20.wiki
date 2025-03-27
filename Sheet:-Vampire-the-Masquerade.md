@@ -10,13 +10,9 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gear, Notes and Setting
 
 <img src="https://github.com/user-attachments/assets/b89a1c11-d17f-4047-bcea-b1afa82383be" width="25px"> This icon opens up the Discipline tab.
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/vampire/pistol-gun.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/307fab22-afe6-4ae7-936a-2f4288a7067b" width="25px"> This icon opens up the Combat tab.
 
-This icon opens up the Combat tab.
-
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/vampire/gym-bag.svg" width="50px">
-
-This icon opens up the Gear tab.
+<img src="https://github.com/user-attachments/assets/40805138-055b-4b2b-9b34-74709b701b34" width="25px"> This icon opens up the Gear tab.
 
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/vampire/notebook.svg" width="50px">
 
