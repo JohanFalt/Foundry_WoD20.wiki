@@ -76,7 +76,7 @@ In v4.2 it was added that you can set a permanent max rating on a discipline. Th
 
 ## Core
 
-<img src="https://github.com/user-attachments/assets/c3bac85e-f67b-4d29-b3f1-cea3eae52f00" width="500px">
+<img src="https://github.com/user-attachments/assets/7d4dca0e-74eb-4f52-b2f7-3b204c29786b" width="500px">
 
 
 ### Attributes
