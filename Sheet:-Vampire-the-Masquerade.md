@@ -86,6 +86,8 @@ To add a permanent bonus to an Attribute you can do this under Settings Tab -> A
 
 ### Abilities
 
+If an ability is marked with an exclamation point that means you can have an speciality to that one, if it is green then there are a speciality saved, yellow means no speciality has been added.
+
 If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
 
 If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities. See [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) for details.
