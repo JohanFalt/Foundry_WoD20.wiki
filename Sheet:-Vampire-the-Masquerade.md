@@ -29,7 +29,7 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 
 <img src="https://github.com/user-attachments/assets/52705dbd-a229-4c1b-a10f-3bb3f2e40678" width="25px"> Rolls a frenzy roll.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_dialog_frenzy.jpg" width="300px"> 
+<img src="https://github.com/user-attachments/assets/ecb49e4f-9a0b-4325-a33f-9986d6146270" width="300px"> 
 
 Select your difficulty and then roll. The dialog keeps coming up until enough successes has been aquired.
 
