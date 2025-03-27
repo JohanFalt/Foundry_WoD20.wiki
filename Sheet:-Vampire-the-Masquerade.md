@@ -71,7 +71,7 @@ If you need to add temporary generation you set the sheet to edit mode and then 
 
 In v4.2 it was added that you can set a permanent max rating on a discipline. This works outside of the boundries of generation. What you do to set this up is by on the discipline item set the property "Bonus to max rating" to the number of dots you get. This makes it possible for you to have 6 dots even if your generation says you only can have up to 5.
 
-![{77389BAB-10A5-461F-A14A-1581A86B2489}](https://github.com/user-attachments/assets/be718973-ef1b-4897-b693-3379ce427130)
+<img src="https://github.com/user-attachments/assets/be718973-ef1b-4897-b693-3379ce427130" width="500px">
 
 
 ## Core
