@@ -82,7 +82,7 @@ In v4.2 it was added that you can set a permanent max rating on a discipline. Th
 ### Attributes
 Your total attributes with form bonus can be seen next to each.
 
-To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
+To add a permanent bonus to an Attribute you can do this under Settings Tab -> Attributes.
 
 ### Abilities
 
