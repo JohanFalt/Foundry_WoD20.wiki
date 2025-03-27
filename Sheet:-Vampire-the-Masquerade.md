@@ -27,11 +27,11 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 
 ### Roll for Frenzy
 
-<img src="https://github.com/user-attachments/assets/52705dbd-a229-4c1b-a10f-3bb3f2e40678" width="25px"> Rolls a frenzy roll.
+<img src="https://github.com/user-attachments/assets/52705dbd-a229-4c1b-a10f-3bb3f2e40678" width="25px"> Rolls a frenzy roll. Select your difficulty and then roll. The dialog keeps coming up until enough successes has been aquired.
 
 <img src="https://github.com/user-attachments/assets/ecb49e4f-9a0b-4325-a33f-9986d6146270" width="300px"> 
 
-Select your difficulty and then roll. The dialog keeps coming up until enough successes has been aquired.
+
 
 
 ### Roll for Initiative
