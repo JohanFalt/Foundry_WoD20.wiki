@@ -58,12 +58,16 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 
 <img src="https://github.com/user-attachments/assets/ab33c72b-7782-4024-8694-e6103a1db9dc" width="500px">
 
+### Icon
+
+If you want to change the image your sheet is using, unlock the sheet then klick on the image.
+
 
 ### Generation
 
-You set generation in Bio tab. The selected generation then adapts the sheet based on the generation's stats. 
+You set generation by unlocking the sheet and that unlocks the selection function. The selected generation then adapts the sheet based on the generation's stats. 
 
-If you need to add temporary generation you set the sheet to edit mode and then click on the the "-" icon. If you then wish to clear it again you click on the eraser icon.
+If you need to add temporary generation you set the sheet to edit mode and then click on the the "-" icon. That lowers the set generation one step at the time. If you then wish to clear it again you click on the eraser icon.
 
 In v4.2 it was added that you can set a permanent max rating on a discipline. This works outside of the boundries of generation. What you do to set this up is by on the discipline item set the property "Bonus to max rating" to the number of dots you get. This makes it possible for you to have 6 dots even if your generation says you only can have up to 5.
 
