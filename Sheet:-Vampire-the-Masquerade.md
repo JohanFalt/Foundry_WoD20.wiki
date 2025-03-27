@@ -6,19 +6,19 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 
 <img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Bio tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#bio).
 
-<img src="https://github.com/user-attachments/assets/feb12174-ac84-4091-9720-280acfd1befb" width="25px"> This icon opens up the Core tab.
+<img src="https://github.com/user-attachments/assets/feb12174-ac84-4091-9720-280acfd1befb" width="25px"> This icon opens up the [Core tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#core).
 
-<img src="https://github.com/user-attachments/assets/b89a1c11-d17f-4047-bcea-b1afa82383be" width="25px"> This icon opens up the Discipline tab.
+<img src="https://github.com/user-attachments/assets/b89a1c11-d17f-4047-bcea-b1afa82383be" width="25px"> This icon opens up the [Discipline tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#disciplines).
 
-<img src="https://github.com/user-attachments/assets/307fab22-afe6-4ae7-936a-2f4288a7067b" width="25px"> This icon opens up the Combat tab.
+<img src="https://github.com/user-attachments/assets/307fab22-afe6-4ae7-936a-2f4288a7067b" width="25px"> This icon opens up the [Combat tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#combat).
 
-<img src="https://github.com/user-attachments/assets/40805138-055b-4b2b-9b34-74709b701b34" width="25px"> This icon opens up the Gear tab.
+<img src="https://github.com/user-attachments/assets/40805138-055b-4b2b-9b34-74709b701b34" width="25px"> This icon opens up the [Gear tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#gear).
 
 <img src="https://github.com/user-attachments/assets/8ddb45cb-5e9a-47e8-947a-14fc3863b20d" width="25px"> This icon opens up the Feature tab.
 
 <img src="https://github.com/user-attachments/assets/76c094e5-57de-42d2-910f-d665ac69f93b" width="25px"> This icon opens up the Effect tab.
 
-<img src="https://github.com/user-attachments/assets/d3361dd5-e42e-48e3-a8ad-661d92fb7b4c" width="25px"> This icon opens up the Settings tab.
+<img src="https://github.com/user-attachments/assets/d3361dd5-e42e-48e3-a8ad-661d92fb7b4c" width="25px"> This icon opens up the [Settings tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#settings).
 
 <img src="https://github.com/user-attachments/assets/c768bcc4-25b0-4ad7-b975-83ee151885ac" width="25px"> This icon opens up this Wiki page.
 
@@ -129,7 +129,7 @@ If you right-click a health box then it will automatically be cleared.
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_gear.jpg" width="500px">
 
 
-## Notes
+## Feature
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_notes.jpg" width="500px">
 
