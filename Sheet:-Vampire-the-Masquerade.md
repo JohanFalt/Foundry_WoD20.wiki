@@ -4,15 +4,15 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gear, Notes and Setting
 
 ## Menu
 
-<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="50px">
+<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px">
 
 This icon opens up the Bio tab.
 
-<img src="https://github.com/user-attachments/assets/feb12174-ac84-4091-9720-280acfd1befb" width="50px">
+<img src="https://github.com/user-attachments/assets/feb12174-ac84-4091-9720-280acfd1befb" width="25px">
 
 This icon opens up the Core tab.
 
-<img src="https://github.com/user-attachments/assets/b89a1c11-d17f-4047-bcea-b1afa82383be" width="50px">
+<img src="https://github.com/user-attachments/assets/b89a1c11-d17f-4047-bcea-b1afa82383be" width="25px">
 
 This icon opens up the Discipline tab.
 
