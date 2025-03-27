@@ -4,7 +4,7 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 
 ## Menu
 
-<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the Bio tab.
+<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Bio tab](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade#bio).
 
 <img src="https://github.com/user-attachments/assets/feb12174-ac84-4091-9720-280acfd1befb" width="25px"> This icon opens up the Core tab.
 
