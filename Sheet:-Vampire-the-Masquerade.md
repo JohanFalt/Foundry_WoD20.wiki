@@ -56,7 +56,8 @@ The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects a
 
 ## Bio
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_bio.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/ab33c72b-7782-4024-8694-e6103a1db9dc" width="500px">
+
 
 ### Generation
 
