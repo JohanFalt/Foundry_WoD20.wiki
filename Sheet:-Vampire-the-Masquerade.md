@@ -123,7 +123,7 @@ Adding weapons or armors can be done by creating them in the World as create Mel
 
 Armor Ratings are automatically added if the armor is marked as equipped. More than one armor can be equipped at the same time.
 
-<img src="https://github.com/user-attachments/assets/36f59e20-de08-4024-ad60-a458fc1fdd26" width="500px">
+<img src="https://github.com/user-attachments/assets/519284f6-1b40-4e36-ab43-0d909b8cc2e9" width="500px">
 
 
 ## Gear
