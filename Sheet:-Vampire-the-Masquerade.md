@@ -179,11 +179,10 @@ Adds an automatic dice (or removes) to the base dice pool of frenzy rolls.
 
 ### Abilities
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_abilites.jpg" width="500px">
-
 If you need to add an ability that are not displayed on the sheet you just press eye icon.
 
-If a vampire has a low generation enough to alter this then it is handled automatically by the system as you change the generation in Bio and can't be altered.
+<img src="https://github.com/user-attachments/assets/fb9c4c0f-1ca7-4922-8e45-377d2b298a98" width="500px">
+
 
 #### Secondary Abilities
 
