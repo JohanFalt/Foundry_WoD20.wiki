@@ -50,7 +50,7 @@ If you already have Disciplines createde in the World the system detect these an
 
 As you drag the Discipline Power to the sheet it tries to find the Discipline you have set it up with if that is found it is immediatly connected to that one. If it does not find it then it is added to the unconnected powers on the sheet. See sheet for detail. To add an unconnected Discipline Power you click on its name.
 
-<img src="https://github.com/user-attachments/assets/d4ee8156-3c02-4b89-9171-57fd6f80bf88" width="600px">
+<img src="https://github.com/user-attachments/assets/bd399625-82fc-4807-8d99-a729086a19f6" width="500px">
 
 Then a popup appears and you can select which of the added Powers you want to connect the Discipline Power too.
 
