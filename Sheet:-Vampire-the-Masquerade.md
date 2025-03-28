@@ -133,11 +133,9 @@ Armor Ratings are automatically added if the armor is marked as equipped. More t
 
 ## Feature
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_notes.jpg" width="500px">
+By clicking on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon you add the type of feature you wish to add to the sheet. 
 
-By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards. 
-
-If the character has any Boons you add these here.
+<img src="https://github.com/user-attachments/assets/7cf31998-701d-4375-9d31-b593a1e3c77b" width="500px">
 
 
 ## Effect
