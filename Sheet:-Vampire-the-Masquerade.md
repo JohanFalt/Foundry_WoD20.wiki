@@ -200,12 +200,15 @@ Altering the penalty box alters the wound penalty for that level.
 
 ### Sheet settings
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_sheet.jpg" width="500px">
-
-**Graphics**
-
-This setting is for if you wish the sheet to show the typical creature font or not.
+<img src="https://github.com/user-attachments/assets/b3b4d591-d11c-42a1-ba41-38a81bad78e2" width="500px">
 
 **Era**
 
 By default the sheet belongs to Modern Era. But if you wish to shift a sheet to an alternative Era just click the appropriate button. This will shift the abilities around so correct abilities are visible.
+
+**Graphics**
+
+- Use special sheet fonr - This setting is for if you wish the sheet to show the typical creature font or not.
+- Dice settings - This setting is for if you want to have the dices show that the roll comes from a vampire or if you want to change the color of your rolls into something else.
+
+
