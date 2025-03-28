@@ -110,11 +110,11 @@ If you right-click a health box then it will automatically be cleared.
 
 ## Disciplines
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_disciplines.jpg" width="500px">
-
 To add a Discipline, Discipline Path or a Ritual you can either click on the + icon or you can create them as items in Foundry. Create a Power item, set its type and then you are done. You then drag the power itself to the sheet that are to have it.
 
 How this is done can be read [HERE](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Powers).
+
+<img src="https://github.com/user-attachments/assets/bd399625-82fc-4807-8d99-a729086a19f6" width="500px">
 
 
 ## Combat
