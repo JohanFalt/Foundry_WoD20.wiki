@@ -163,11 +163,13 @@ You are able to change the base values of an attribute by either giving it a per
 
 **Character path**
 
-By default the sheet uses Humanity but if something else to be used or something entierly customized you do that here.
+If you use other than Humanity you change that under Character path and add the type of Bearing you use.
+
 
 **Selected Virtues**
 
 If other than Conscience or Self-Control is used just change that here.
+
 
 **Give bonus to frenzy rolls**
 
