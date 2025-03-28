@@ -119,11 +119,11 @@ How this is done can be read [HERE](https://github.com/JohanFalt/Foundry_WoD20/w
 
 ## Combat
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_combat.jpg" width="500px">
-
-Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet, or click on the add icon.
+Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet, or click on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon.
 
 Armor Ratings are automatically added if the armor is marked as equipped. More than one armor can be equipped at the same time.
+
+<img src="https://github.com/user-attachments/assets/36f59e20-de08-4024-ad60-a458fc1fdd26" width="500px">
 
 
 ## Gear
