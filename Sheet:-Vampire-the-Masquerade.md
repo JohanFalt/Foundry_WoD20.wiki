@@ -190,12 +190,13 @@ To read more about [Secondary Abilities](https://github.com/JohanFalt/Foundry_Wo
 
 ### Combat
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_combat.jpg" width="500px">
-
 If you need to alter which type of damage you are allowed to soak. The total soak value is also listed per type of damage in the first box. The second one holds the number of bonus dices you might have in a particular type of damage.
 
 If you for some reason have more health boxes than normal you can alter this in the value box under Health.\
 Altering the penalty box alters the wound penalty for that level.
+
+<img src="https://github.com/user-attachments/assets/f2b1e182-7cd2-46b2-a3c3-2776db48a87a" width="500px">
+
 
 ### Sheet settings
 
