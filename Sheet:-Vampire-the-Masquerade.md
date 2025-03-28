@@ -153,6 +153,7 @@ On the Effect tab you see all bonuses that the sheet has listed on itself. Here 
 
 
 **Altering values**
+
 You are able to change the base values of an attribute by either giving it a permanent bonus or increase its maximum base value.
 
 * **Value** is the value of the attribute in itself.
