@@ -128,7 +128,7 @@ Armor Ratings are automatically added if the armor is marked as equipped. More t
 
 ## Gear
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_gear.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/6e4d5db3-d363-47f3-a0d0-e94afa04d7c4" width="500px">
 
 
 ## Feature
