@@ -12,6 +12,14 @@ To add a bonus to a sheet you can do this in two different ways:
 
 <img src="https://github.com/user-attachments/assets/6b73a1fe-ca04-4105-8b72-4f2eee3ba3f2" width="600px">
 
+To activate a bonus you either activate the item it is connected too and check its checkbox.
+
+<img src="https://github.com/user-attachments/assets/9b870beb-a53e-4190-9b5e-e8928e23ca33" width="600px">
+
+Or you go to the sheets Effect tab and activate the bonus directly there.
+
+<img src="https://github.com/user-attachments/assets/14ab7525-44b1-49cf-9a15-d99246702e93" width="600px">
+
 
 ## Attribute bonuses
 
