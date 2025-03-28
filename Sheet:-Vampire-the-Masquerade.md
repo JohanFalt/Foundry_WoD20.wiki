@@ -142,7 +142,7 @@ By clicking on the <img src="https://github.com/user-attachments/assets/9f4da775
 
 On the Effect tab you see all bonuses that the sheet has listed on itself. Here you can activate or deactivate these.
 
-<img src="https://github.com/user-attachments/assets/932abfcc-9c9f-4b02-93bb-5e15facfc7d4" width="500px">
+<img src="https://github.com/user-attachments/assets/9442d027-8617-4395-bf44-4cf8ba5a510f" width="500px">
 
 
 ## Settings
@@ -160,7 +160,6 @@ You are able to change the base values of an attribute by either giving it a per
 
 * **Total** is the calculated value of the attribute.
 
-* **Max** has no function on the vampire sheet.
 
 **Character path**
 
