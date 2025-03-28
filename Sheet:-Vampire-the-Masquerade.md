@@ -149,7 +149,8 @@ On the Effect tab you see all bonuses that the sheet has listed on itself. Here 
 
 ### Attributes
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/vampire_setting_attributes.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/67ccd510-a8d2-4c0b-b5e7-cc681f76771c" width="500px">
+
 
 **Altering values**
 You are able to change the base values of an attribute by either giving it a permanent bonus or increase its maximum base value.
