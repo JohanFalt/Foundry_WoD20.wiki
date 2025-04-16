@@ -21,8 +21,14 @@ Sometimes you wish to add a Secondary Ability as a weapon ability. You do this a
 
 <img src="https://github.com/user-attachments/assets/d0a502ac-5249-4c86-bdc4-a75088dfdb2d" width="400px">
 
+Then as you create a weapon that are to use the Secondary Ability, or any other you set Secondary Ability in the selection of Abilities.
+
 <img src="https://github.com/user-attachments/assets/bbc570ef-fff9-4961-8f9b-b7d5a0d52b7f" width="400px">
 
+Then as you use the weapon for the first time on the sheet you will need to select which weapon Secondary Ability you want to use for this weapon.
+
 <img src="https://github.com/user-attachments/assets/c2c7ed8a-c8d2-4f15-a822-17c098dba97e" width="400px">
+
+The selected ability for the weapon will always appear each time you use it but this time always selected. If more then one weapon Secondary Ability is present on the sheet all these will be presented and you can switch at any time.
 
 <img src="https://github.com/user-attachments/assets/bbfdcf6d-b873-43f5-b5a2-c0c78b7cf408" width="400px">
