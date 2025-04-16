@@ -18,3 +18,12 @@ The added Secondary Ability Acting is then listed among the other Abilities auto
 ## Weapons
 
 Sometimes you wish to add a Secondary Ability as a weapon ability. You do this as you edit it and then you check if it is to be a melee and/or ranged weapon ability.
+
+<img src="https://github.com/user-attachments/assets/d0a502ac-5249-4c86-bdc4-a75088dfdb2d" width="600px">
+
+![{831BC72B-144D-4B75-BBF8-22D9F50BD5F3}](https://github.com/user-attachments/assets/bbc570ef-fff9-4961-8f9b-b7d5a0d52b7f)
+
+![{E070775F-5B2D-4E9E-A8E8-B6E8B015B964}](https://github.com/user-attachments/assets/c2c7ed8a-c8d2-4f15-a822-17c098dba97e)
+
+![{F7FEF1E5-3FFD-4C3A-BB13-EC2A4EC20EBC}](https://github.com/user-attachments/assets/bbfdcf6d-b873-43f5-b5a2-c0c78b7cf408)
+
