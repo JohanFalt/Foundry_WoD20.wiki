@@ -51,5 +51,4 @@ Then as you use the power for the first time on the sheet you will need to selec
 
 The selected ability for the weapon will always appear each time you use it but this time always selected. If more then one weapon Secondary Ability is present on the sheet all these will be presented and you can switch at any time.
 
-<img src="https://github.com/user-attachments/assets/bbfdcf6d-b873-43f5-b5a2-c0c78b7cf408" width="400px">
-
+<img src="https://github.com/user-attachments/assets/4dac6ea6-2ece-4f2a-935e-ceeaf9089354" width="400px">
