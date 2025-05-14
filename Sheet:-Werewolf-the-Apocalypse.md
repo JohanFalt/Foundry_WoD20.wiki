@@ -141,6 +141,9 @@ To add Fetishes or Talens you create them in the World as create Fetish Item the
 By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
 
 
+## Effect
+
+
 ## Settings
 
 ### Attributes
