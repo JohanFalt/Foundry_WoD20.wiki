@@ -1,4 +1,4 @@
-The Vampire sheet it has Bio, Core, Disciplines, Combat, Gears, Notes, Effects and Settings.
+The Vampire sheet has Bio, Core, Disciplines, Combat, Gears, Features, Effects and Settings.
 
 As you create the sheet you decide if the sheet it to be a normal one or if you are to use the Kindred of the East rules. This setting can be changed after creation under Settings -> Sheet settings.
 
