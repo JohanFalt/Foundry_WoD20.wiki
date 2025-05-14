@@ -27,41 +27,29 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 ## Macro
 
-<img src="https://github.com/user-attachments/assets/b0ad8e95-0830-4cd3-b9be-db05410d4e95" width="50px">
-
-Rolls a frenzy roll.
+<img src="https://github.com/user-attachments/assets/b0ad8e95-0830-4cd3-b9be-db05410d4e95" width="25px"> Rolls a frenzy roll.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_frenzy.jpg" width="300px"> 
 
 Select the current moon phase and then just roll.
 
-<img src="https://github.com/user-attachments/assets/d3613f24-84e4-41d6-a631-6543db226d59" width="50px">
-
-Rolls to shift form.
+<img src="https://github.com/user-attachments/assets/d3613f24-84e4-41d6-a631-6543db226d59" width="25px"> Rolls to shift form.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_shapechange.jpg" width="300px"> 
 
 Select what form you are to change into, the present form will be already selected. If not enough successes are rolled continue the next turn.
 
-<img src="https://github.com/user-attachments/assets/c12e1ff5-12f8-4181-ae4a-161d1ecb2215" width="50px">
+<img src="https://github.com/user-attachments/assets/c12e1ff5-12f8-4181-ae4a-161d1ecb2215" width="25px"> Rolls a remains active roll.
 
-Rolls a remains active roll.
+<img src="https://github.com/user-attachments/assets/eb8ec143-3504-4b10-99bf-55b51a9f423d" width="25px"> Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
 
-<img src="https://github.com/user-attachments/assets/eb8ec143-3504-4b10-99bf-55b51a9f423d" width="50px">
-
-Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
-
-Rolls a soak roll.
+<img src="https://github.com/user-attachments/assets/ac39bd15-eb04-4456-b10d-4c73d1e66109" width="25px"> Rolls a soak roll.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_soak.jpg" width="300px">
 
 Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
-
-Rolls a generic roll.
+<img src="https://github.com/user-attachments/assets/ad558617-75d6-4737-96f7-ac74c962c185" width="25px"> Rolls a generic roll.
 
 - If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
 - If Frenzy us checked then any Wound Penalties are ignored in all rolls.
