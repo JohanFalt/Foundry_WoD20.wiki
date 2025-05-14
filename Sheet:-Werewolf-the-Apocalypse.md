@@ -130,7 +130,7 @@ Movement are calculated at the current attributes.
 
 
 ## Gear
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gear.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/5d076a76-387d-4e17-a0e4-153afb0b361c" width="500px">
 
 To add Fetishes or Talens you create them in the World as create Fetish Item then set the correct type on it and then drag the item to the sheet, or click on the add icon.
 
