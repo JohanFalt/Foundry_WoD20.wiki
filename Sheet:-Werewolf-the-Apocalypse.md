@@ -141,11 +141,12 @@ Example how to order your Gifts in the world:
 
 
 ## Combat
+
+Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet, or click on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon.
+
+Armor Ratings are automatically added if the armor is marked as equipped. More than one armor can be equipped at the same time.
+
 <img src="https://github.com/user-attachments/assets/3a63c88a-85b4-4d96-85d4-a8455825b756" width="500px">
-
-Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
-
-Armor Ratings are not automatically added to Soak rolls and must be added manually.
 
 Active Gifts work as a reminder to what Gifts that has been set to be Active making it easier to see what bonuses the Characted has. Some bonuses like in the example above Razor Claws it is recommended to edit a claw Attack Item to automatically add the bonuses Razor Claws has.
 
@@ -161,12 +162,19 @@ To add Fetishes or Talens you create them in the World as create Fetish Item the
 
 
 ## Feature
+
+By clicking on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon you add the type of feature you wish to add to the sheet. 
+
 <img src="https://github.com/user-attachments/assets/7e478988-e041-460a-a476-118018df862c" width="500px">
 
 By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
 
 
 ## Effect
+
+On the Effect tab you see all bonuses that the sheet has listed on itself. Here you can activate or deactivate these.
+
+<img src="https://github.com/user-attachments/assets/3d4444c0-b9a3-4102-b3e9-7bd25581476a" width="500px">
 
 
 ## Settings
