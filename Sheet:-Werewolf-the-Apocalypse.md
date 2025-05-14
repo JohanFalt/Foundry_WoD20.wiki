@@ -20,7 +20,7 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 <img src="https://github.com/user-attachments/assets/569ebd13-e24c-441d-94c7-a9bab939d3ed" width="25px"> This icon opens up the [Effect tab]
 
-<img src="https://github.com/user-attachments/assets/569ebd13-e24c-441d-94c7-a9bab939d3ed" width="25px"> This icon opens up the [Settings tab]
+<img src="https://github.com/user-attachments/assets/41434707-0042-4f3a-8b6f-d22e321bc182" width="25px"> This icon opens up the [Settings tab]
 
 <img src="https://github.com/user-attachments/assets/96401b09-6c5b-4b92-b4c4-6c998d540de9" width="25px"> This icon opens up this Wiki page
 
