@@ -29,11 +29,11 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 <img src="https://github.com/user-attachments/assets/b0ad8e95-0830-4cd3-b9be-db05410d4e95" width="25px"> Rolls a frenzy roll. Select the current moon phase and then just roll.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_frenzy.jpg" width="300px">
+<img src="https://github.com/user-attachments/assets/ce6f8edd-f956-4a55-8399-245b0ca584b8" width="300px">
 
 <img src="https://github.com/user-attachments/assets/d3613f24-84e4-41d6-a631-6543db226d59" width="25px"> Rolls to shift form. Select what form you are to change into, the present form will be already selected. If not enough successes are rolled continue the next turn.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_shapechange.jpg" width="300px"> 
+<img src="https://github.com/user-attachments/assets/250c9678-ed00-4476-91ad-55211f3ed33a" width="300px"> 
 
 <img src="https://github.com/user-attachments/assets/c12e1ff5-12f8-4181-ae4a-161d1ecb2215" width="25px"> Rolls a remains active roll.
 
@@ -41,7 +41,7 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 <img src="https://github.com/user-attachments/assets/ac39bd15-eb04-4456-b10d-4c73d1e66109" width="25px"> Rolls a soak roll. Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_soak.jpg" width="300px">
+<img src="https://github.com/user-attachments/assets/55d4ee2b-041a-42bd-ac7f-c9d51830c934" width="300px">
 
 <img src="https://github.com/user-attachments/assets/ad558617-75d6-4737-96f7-ac74c962c185" width="25px"> Rolls a generic roll.
 
