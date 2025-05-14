@@ -96,7 +96,7 @@ Only Rank has a mechanical effect on the sheet. These are:
 
 
 ## Shapechange
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_shapeshange.jpg" width="500px">
+<img src="ttps://github.com/user-attachments/assets/8717c463-3bc8-47b4-a4c1-2016b613fe07" width="500px">
 
 You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
 
@@ -106,6 +106,8 @@ Perception bonus to rolls are automatically calculated in the roll as the defaul
 
 
 ## Gifts and Rites
+![image](https://github.com/user-attachments/assets/ad943310-4fdc-4d36-a3ce-5eb0442f72b7)
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
 
 What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you can create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically. You can also create one by clicking the add button.
