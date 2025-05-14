@@ -144,7 +144,7 @@ By clicking on the <img src="https://github.com/user-attachments/assets/9f4da775
 
 On the Effect tab you see all bonuses that the sheet has listed on itself. Here you can activate or deactivate these.
 
-<img src="https://github.com/user-attachments/assets/9442d027-8617-4395-bf44-4cf8ba5a510f" width="500px">
+<img src="https://github.com/user-attachments/assets/2b76b191-6e0c-411b-be4c-682bc8dc23a6" width="500px">
 
 
 ## Settings
