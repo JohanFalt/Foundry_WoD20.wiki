@@ -116,7 +116,7 @@ Example how to order your Gifts in the world:
 
 
 ## Combat
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_combat.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/3a63c88a-85b4-4d96-85d4-a8455825b756" width="500px">
 
 Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
 
