@@ -215,8 +215,12 @@ The setting of Max rating is used in those cases you have the need to be able to
 #### Secondary Abilities
 To read more about [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) click the link.
 
+### Power
+
+<img src="https://github.com/user-attachments/assets/9aca5c9d-904e-430d-b588-125dd8ccda7b" width="500px">
+
+
 ### Combat
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_combat.jpg" width="500px">
 
 If you need to alter which type of damage you are allowed to soak. The total soak value is also listed per type of damage in the first box. The second one holds the number of bonus dices you might have in a particular type of damage.
 
@@ -225,17 +229,17 @@ If the sheet has a permanent bonus or penalty to Initiative it can be added here
 If you for some reason have more health boxes than normal you can alter this in the value box under Health.\
 Altering the penalty box alters the wound penalty for that level.
 
+<img src="https://github.com/user-attachments/assets/76a755a1-7356-47c2-bcad-4c3e228b611f" width="500px">
+
 
 ### Sheet settings
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_sheet.jpg" width="500px">
 
-**Graphics**
-
-This is to be used if you don't want this sheet to have the special font for this sheet. It is possible to turn it off for the whole World under World Settings.
+<img src="https://github.com/user-attachments/assets/7945cb7d-c2cf-41e0-a374-e2a2e65fb6af" width="500px">
 
 **Era**
 
 By default the sheet belongs to Modern Era. But if you wish to shift a sheet to an alternative Era just click the appropriate button. This will shift the abilities around so correct abilities are visible.
 
+**Graphics**
 
-
+This is to be used if you don't want this sheet to have the special font for this sheet. It is possible to turn it off for the whole World under World Settings.
