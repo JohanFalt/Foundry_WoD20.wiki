@@ -27,6 +27,7 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 ## Macro
 
+![image](https://github.com/user-attachments/assets/b0ad8e95-0830-4cd3-b9be-db05410d4e95)
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
 
 Rolls a frenzy roll.
@@ -35,7 +36,7 @@ Rolls a frenzy roll.
 
 Select the current moon phase and then just roll.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/shapechange.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/d3613f24-84e4-41d6-a631-6543db226d59" width="50px">
 
 Rolls to shift form.
 
