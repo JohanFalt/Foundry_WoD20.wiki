@@ -1,4 +1,4 @@
-The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear, Notes and Settings.
+The Werewolf sheet has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear, Features, Effects and Settings.
 
 # Sheet Icons
 
