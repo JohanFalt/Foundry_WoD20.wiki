@@ -43,11 +43,11 @@ Rolls to shift form.
 
 Select what form you are to change into, the present form will be already selected. If not enough successes are rolled continue the next turn.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/remainactive.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/c12e1ff5-12f8-4181-ae4a-161d1ecb2215" width="50px">
 
 Rolls a remains active roll.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/eb8ec143-3504-4b10-99bf-55b51a9f423d" width="50px">
 
 Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
 
