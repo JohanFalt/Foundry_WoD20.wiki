@@ -112,7 +112,7 @@ If you right-click a health box then it will automatically be cleared.
 ### Rank and Renown
 
 Only Rank has a mechanical effect on the sheet. These are:
-- Which Gifts that can be added to the sheet.
+- Which Gifts that can be added to the sheet, if you are too low rank a gift will not be visible on the sheet after you have added it.
 - Bonus to Frency Rolls are automatically added based on Rank.
 
 
@@ -128,6 +128,8 @@ Perception bonus to rolls are automatically calculated in the roll as the defaul
 
 ## Gifts and Rites
 To add a Gift or Rite you can either click on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon or you can create them as items in Foundry. Create a Power Item, set its type and then you are done. You then drag the power itself to the sheet that are to have it.
+
+How this is done can be read [HERE](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Powers).
 
 <img src="https://github.com/user-attachments/assets/ad943310-4fdc-4d36-a3ce-5eb0442f72b7" width="500px">
 
