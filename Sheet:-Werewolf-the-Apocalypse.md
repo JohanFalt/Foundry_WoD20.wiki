@@ -4,38 +4,43 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 ## Menu
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/open-book.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/45ae0d0c-54e9-47ac-bc54-125ca35d3bf9" width="25px"> This icon opens up the [Bio tab]
 
-This icon opens up the Bio tab.
+<img src="https://github.com/user-attachments/assets/d30380b9-5348-4dd7-9ce0-0a058a192de0" width="25px"> This icon opens up the [Core tab]
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/skills.svg" width="50px">
-
-This icon opens up the Core tab.
-
+![image](https://github.com/user-attachments/assets/8fc052c5-ac54-46cd-99c0-0ccfcd308c3a)
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/wolf-howl.svg" width="50px">
 
 This icon opens up the Shapechange tab.
 
+![image](https://github.com/user-attachments/assets/408b9dc8-7056-403f-aa6a-838c6a98d295)
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/moon.svg" width="50px">
 
 This icon opens up the Gift tab.
 
+![image](https://github.com/user-attachments/assets/90337918-5e1e-4a2b-b517-13de06c6083c)
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/pistol-gun.svg" width="50px">
 
 This icon opens up the Combat tab.
 
+![image](https://github.com/user-attachments/assets/6b5add6b-168c-4602-8e33-e45709bfca20)
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/gym-bag.svg" width="50px">
 
 This icon opens up the Gear tab.
 
+![image](https://github.com/user-attachments/assets/120de142-cc3d-4ae3-9dca-ca2eb3b2cc9e)
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/notebook.svg" width="50px">
 
 This icon opens up the Notes tab.
 
+![image](https://github.com/user-attachments/assets/569ebd13-e24c-441d-94c7-a9bab939d3ed)
+
+![image](https://github.com/user-attachments/assets/e8540af8-24da-4bf3-8d22-af52de64e8ef)
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/cog.svg" width="50px">
 
 This icon opens up the Settings tab.
 
+![image](https://github.com/user-attachments/assets/96401b09-6c5b-4b92-b4c4-6c998d540de9)
 <img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/icons/werewolf/perspective-dice-six-faces-random.svg" width="50px">
 
 This icon opens up this Wiki page.
