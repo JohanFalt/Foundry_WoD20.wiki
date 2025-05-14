@@ -27,8 +27,7 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 ## Macro
 
-![image](https://github.com/user-attachments/assets/b0ad8e95-0830-4cd3-b9be-db05410d4e95)
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/frenzy.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/b0ad8e95-0830-4cd3-b9be-db05410d4e95" width="50px">
 
 Rolls a frenzy roll.
 
