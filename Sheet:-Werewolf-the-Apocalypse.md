@@ -106,9 +106,7 @@ Perception bonus to rolls are automatically calculated in the roll as the defaul
 
 
 ## Gifts and Rites
-![image](https://github.com/user-attachments/assets/ad943310-4fdc-4d36-a3ce-5eb0442f72b7)
-
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_gifts.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/ad943310-4fdc-4d36-a3ce-5eb0442f72b7" width="500px">
 
 What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you can create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically. You can also create one by clicking the add button.
 
