@@ -80,25 +80,27 @@ The Bio tab holds the base information about the character as a person, its hist
 The Core tab holds attributes, abilities and those advantages that are active on the sheet. 
 
 ### Attributes
-Your total attributes with form bonus can be seen next to each.
+Your total attributes with form bonus can be seen next to each. Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage. If your table don't use this rule there are a World Setting that removes it.
 
 To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
 
 To edit an attribute's specialty just edit that attribute, only visible if it has 4 or more in its stat.
 
 ### Abilities
-If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_setting_abilites_edit.jpg" width="400px">
+If an ability is marked with an exclamation point that means you can have an speciality to that one, if it is green then there are a speciality saved, yellow means no speciality has been added.
 
 If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
 
-To edit an ability's specialty just edit it by clicking it edit icon. In the same fashion you can alter an ability's name by edit it.
+If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities. See [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) for details.
 
-Do remember that a Werewolf automatically has a social penalty to all Social rolls if their Rage are greater than their Willpower. This penalty is calculated automatically and is visible beside each Attribute and the penalty itself is visible under Rage. If your table don't use this rule there are a World Setting that removes it.
+<img src="https://github.com/user-attachments/assets/b46e0f51-03d6-41df-b222-40f1cfeea066" width="400px">
+
 
 ### Advantages
+
 To clear Gnosis, Rage or Willpower, both permanent or temporary you reduce it to 1, then click on '1' again and it will clear.
+
 
 ### Health
 
@@ -106,7 +108,9 @@ Health is handled by you left-click on the health boxes and then they add bashin
 
 If you right-click a health box then it will automatically be cleared.
 
+
 ### Rank and Renown
+
 Only Rank has a mechanical effect on the sheet. These are:
 - Which Gifts that can be added to the sheet.
 - Bonus to Frency Rolls are automatically added based on Rank.
