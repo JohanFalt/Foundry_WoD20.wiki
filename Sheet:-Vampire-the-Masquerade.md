@@ -80,6 +80,8 @@ In v4.2 it was added that you can set a permanent max rating on a discipline. Th
 
 <img src="https://github.com/user-attachments/assets/2988d9f4-e85c-4e59-bb3b-2401f0064216" width="500px">
 
+The Core tab holds attributes, abilities and those advantages that are active on the sheet.
+
 
 ### Attributes
 
