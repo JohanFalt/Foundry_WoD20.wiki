@@ -127,9 +127,11 @@ Perception bonus to rolls are automatically calculated in the roll as the defaul
 
 
 ## Gifts and Rites
+To add a Gift or Rite you can either click on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon or you can create them as items in Foundry. Create a Power Item, set its type and then you are done. You then drag the power itself to the sheet that are to have it.
+
 <img src="https://github.com/user-attachments/assets/ad943310-4fdc-4d36-a3ce-5eb0442f72b7" width="500px">
 
-What Rank of Gifts are decided on the selected rank of the character. To add a Gift or Rite you can create a Power item, set its type to what you want to create and then drag it to the sheet. The gift or rite will be placed in the correct spot automatically. You can also create one by clicking the add button.
+What Rank of Gifts are decided on the selected rank of the character.
 
 Example how to order your Gifts in the world:
 
