@@ -16,7 +16,7 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 
 <img src="https://github.com/user-attachments/assets/6b5add6b-168c-4602-8e33-e45709bfca20" width="25px"> This icon opens up the [Gear tab]
 
-<img src="https://github.com/user-attachments/assets/120de142-cc3d-4ae3-9dca-ca2eb3b2cc9e" width="25px"> This icon opens up the [Notes tab]
+<img src="https://github.com/user-attachments/assets/120de142-cc3d-4ae3-9dca-ca2eb3b2cc9e" width="25px"> This icon opens up the [Feature tab]
 
 <img src="https://github.com/user-attachments/assets/569ebd13-e24c-441d-94c7-a9bab939d3ed" width="25px"> This icon opens up the [Effect tab]
 
@@ -135,7 +135,7 @@ Movement are calculated at the current attributes.
 To add Fetishes or Talens you create them in the World as create Fetish Item then set the correct type on it and then drag the item to the sheet, or click on the add icon.
 
 
-## Notes
+## Feature
 <img src="https://github.com/user-attachments/assets/7e478988-e041-460a-a476-118018df862c" width="500px">
 
 By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
