@@ -117,7 +117,7 @@ Only Rank has a mechanical effect on the sheet. These are:
 
 
 ## Shapechange
-<img src="ttps://github.com/user-attachments/assets/8717c463-3bc8-47b4-a4c1-2016b613fe07" width="500px">
+<img src="https://github.com/user-attachments/assets/8717c463-3bc8-47b4-a4c1-2016b613fe07" width="500px">
 
 You shift to a new form by clicking on the correct form in the Shapechange section. What form you currectly has is visible up to the right on your sheet.
 
