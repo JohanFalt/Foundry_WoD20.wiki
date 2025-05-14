@@ -43,11 +43,9 @@ Select what form you are to change into, the present form will be already select
 
 <img src="https://github.com/user-attachments/assets/eb8ec143-3504-4b10-99bf-55b51a9f423d" width="25px"> Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
 
-<img src="https://github.com/user-attachments/assets/ac39bd15-eb04-4456-b10d-4c73d1e66109" width="25px"> Rolls a soak roll.
+<img src="https://github.com/user-attachments/assets/ac39bd15-eb04-4456-b10d-4c73d1e66109" width="25px"> Rolls a soak roll. Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_dialog_soak.jpg" width="300px">
-
-Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
 
 <img src="https://github.com/user-attachments/assets/ad558617-75d6-4737-96f7-ac74c962c185" width="25px"> Rolls a generic roll.
 
