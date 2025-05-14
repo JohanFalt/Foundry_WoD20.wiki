@@ -52,13 +52,13 @@ The Werewolf sheet it has Bio, Core, Shapechange, Gifts and Rites, Combat, Gear,
 # Sheet tabs
 
 ## Bio
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_bio.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/521bc39e-9731-473c-a134-063e717df11b" width="500px">
 
 The Bio tab holds the base information about the character as a person, its history, background and such. It is possible to customize what tribe a werewolf belongs to by selecting custom in the selections of tribes.
 
 
 ## Core
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/werewolf_core.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/d8a2b7c4-972b-48b5-bd69-bb4cebb8692c" width="500px">
 
 The Core tab holds attributes, abilities and those advantages that are active on the sheet. 
 
