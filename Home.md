@@ -12,3 +12,21 @@ If you like this system and have the money for a cup of coffee to spare please c
 [Vampire the Masquerade](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade)
 
 [Werewolf the Apocalypse](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Werewolf-the-Apocalypse)
+
+Mage the Ascension
+
+Changeling the Dreaming
+
+Wraith the Oblivion
+
+Hunter the Reckoning
+
+Mummy the Resurrection
+
+Exalted vs WoD
+
+Demon the Fallen
+
+Changeing Breeds
+
+Creature
