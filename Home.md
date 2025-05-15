@@ -10,3 +10,5 @@ If you like this system and have the money for a cup of coffee to spare please c
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanfk)
 
 [Vampire the Masquerade](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade)
+
+[Werewolf the Apocalypse](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Werewolf-the-Apocalypse)
