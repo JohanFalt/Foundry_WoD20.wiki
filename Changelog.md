@@ -6,7 +6,7 @@
 
 - Support Foundry v13. [#1151](https://github.com/JohanFalt/Foundry_WoD20/issues/1151), [#1144](https://github.com/JohanFalt/Foundry_WoD20/issues/1144), [#1140](https://github.com/JohanFalt/Foundry_WoD20/issues/1140), [#1133](https://github.com/JohanFalt/Foundry_WoD20/issues/1133), [#1128](https://github.com/JohanFalt/Foundry_WoD20/issues/1128), [#1121](https://github.com/JohanFalt/Foundry_WoD20/issues/1121), [#1111](https://github.com/JohanFalt/Foundry_WoD20/issues/1111), [#1073](https://github.com/JohanFalt/Foundry_WoD20/issues/1073), [#1072](https://github.com/JohanFalt/Foundry_WoD20/issues/1072), [#1071](https://github.com/JohanFalt/Foundry_WoD20/issues/1071), [#1070](https://github.com/JohanFalt/Foundry_WoD20/issues/1070), [#1061](https://github.com/JohanFalt/Foundry_WoD20/issues/1061)
 - Added an ammonition counter for Ranged Weapons. [#1108](https://github.com/JohanFalt/Foundry_WoD20/issues/1108)
-- Added support for Drag and Drop <img src="https://github.com/user-attachments/assets/efb4eca0-94c8-4233-a35d-750486a0148e" height="15px"> between Actor sheets. [#602](https://github.com/JohanFalt/Foundry_WoD20/issues/602)
+- Added support for Drag and Drop - <img src="https://github.com/user-attachments/assets/efb4eca0-94c8-4233-a35d-750486a0148e" height="15px"> - between Actor sheets. [#602](https://github.com/JohanFalt/Foundry_WoD20/issues/602)
 
 
 ### General Changes
