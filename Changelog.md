@@ -1,5 +1,49 @@
 # Changelog
 
+## Fix of v5.0 (in testing to be released)
+
+### General Additions
+
+- Support Foundry v13.
+- Added an ammonition counter for Ranged Weapons. [#1108]
+- Added support for Drag and Drop between Actor sheets. [#602]
+
+
+### General Changes
+
+- You can now change an Item's image for images on the Foundry system folder. [#1134]
+- Dice images now uses svg-images. [#1137]
+- General roll are now moved to the Globe icon by the chat replacing the D10. [#1073]
+- Tooltip has been reworked. [#1145]
+- Reworked how powers are listed on Actors. [#1150]
+
+
+### MtA Changes
+
+- You can now see the Specialties you have set when casting spells. [#1138]
+- Made minor changes to the graphics of Spellcasting dialog. [#1151]
+
+
+### General Bug Fixes
+
+- If you have an unlinked Token its sheet didn't got updated as it should. [#1135] 
+- The delete button was not displayed correctly in the Effect tab. [#1140]
+
+
+### WtA Bug Fixes
+
+[WtA] If using Composure + Reolve for Willpower that broke Spirit variants. [#840]
+
+
+### VtM Bug Fixes
+
+[VtM] If you have set a Custom Path this is now displayed correctly in chat. [#1079]
+
+
+### DtF Bug Fixes
+
+[DtF] Earthbound variants now display Appocalyptic Forms correctly. [#1143], [#1142]
+
 ## Fix in 4.2.0
 
 ### General Additions
