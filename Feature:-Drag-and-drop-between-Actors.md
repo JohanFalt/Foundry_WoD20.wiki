@@ -2,6 +2,9 @@ You can Drag and Drop added Items between Actors. This is done by you click and 
 
 All items are copied to the new sheet except Items that are **objects**: melee weapons, ranged weapons, armors and gear. Natural weapons are **not** concidered objects. There are instead transfererad from one Actor to the next. 
 
+You need to have Create permission on the new Actor to be able to copy or move an Item between two actors. The Owner/Owners of the Actor that receive the Item will be notified on their end in Foundry.
+
+
 ## Copy connected Powers
 
 Sometimes you want to copy a Power from one Actor to the next and this Power is connected to a Main Power, e.g Disciplines. 
