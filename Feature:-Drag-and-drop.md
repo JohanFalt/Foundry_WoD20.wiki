@@ -1,1 +1,1 @@
-TBD
+You can Drag and Drop added Items between Actors. This is done by you click and drag on the drag icon ![image](https://github.com/user-attachments/assets/efb4eca0-94c8-4233-a35d-750486a0148e) that is to the far left of each Item row on the sheet.
