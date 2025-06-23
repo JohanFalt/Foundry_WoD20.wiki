@@ -32,17 +32,17 @@
 
 ### WtA Bug Fixes
 
-[WtA] If using Composure + Reolve for Willpower that broke Spirit variants. [#840](https://github.com/JohanFalt/Foundry_WoD20/issues/840)
+- If using Composure + Reolve for Willpower that broke Spirit variants. [#840](https://github.com/JohanFalt/Foundry_WoD20/issues/840)
 
 
 ### VtM Bug Fixes
 
-[VtM] If you have set a Custom Path this is now displayed correctly in chat. [#1079](https://github.com/JohanFalt/Foundry_WoD20/issues/1079)
+- If you have set a Custom Path this is now displayed correctly in chat. [#1079](https://github.com/JohanFalt/Foundry_WoD20/issues/1079)
 
 
 ### DtF Bug Fixes
 
-[DtF] Earthbound variants now display Appocalyptic Forms correctly. [#1143], [#1142](https://github.com/JohanFalt/Foundry_WoD20/issues/1143)
+- Earthbound variants now display Appocalyptic Forms correctly. [#1143], [#1142](https://github.com/JohanFalt/Foundry_WoD20/issues/1143)
 
 
 ## Fix in 4.2.0
