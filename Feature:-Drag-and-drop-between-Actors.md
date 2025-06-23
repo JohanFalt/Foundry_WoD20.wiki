@@ -1,19 +1,29 @@
-You can Drag and Drop added Items between Actors. This is done by you click and drag on the drag icon <img src="https://github.com/user-attachments/assets/efb4eca0-94c8-4233-a35d-750486a0148e" height="25px"> that is to the far left of each Item row on the sheet.
+<img src="https://github.com/user-attachments/assets/efb4eca0-94c8-4233-a35d-750486a0148e" height="25px">
 
-All items are copied to the new sheet except Items that are **objects**: melee weapons, ranged weapons, armors and gear. Natural weapons are **not** concidered objects. There are instead transfererad from one Actor to the next. 
+# 🧲 Feature: Drag and Drop Between Actors
 
-You need to have Create permission on the new Actor to be able to copy or move an Item between two actors. The Owner/Owners of the Actor that receive the Item will be notified on their end in Foundry.
+You can drag and drop added items between Actors. To do this, click and drag the **drag icon** (located at the far left of each item row) to another Actor’s sheet.
 
+All items are **copied** to the destination Actor, **except** for items considered **objects** (such as melee weapons, ranged weapons, armor, and gear). These are instead **transferred** (moved) from the original Actor.
 
-## Copy connected Powers
+> 📝 **Note:** Natural weapons are *not* considered objects — they are copied, not moved.
 
-Sometimes you want to copy a Power from one Actor to the next and this Power is connected to a Main Power, e.g Disciplines. 
+To perform a **copy** of an object item instead of moving it:
+- **Hold down the `Ctrl` key** while dragging the item.
+- Keep holding it until the item is dropped on the target Actor.
+- A copy icon will appear when hovering over the destination to confirm that it will be duplicated rather than moved.
 
-### Example:
+> 🧪 **Tip:** If an object is removed from an Actor via a drop (without `Ctrl`), it will not remain in the original Actor’s inventory.
 
-For this to work the best and smoothest, make sure the Main Power is on the new Actor first then you grad the Power over. By making sure the Main Power is already in place on the new Actor the Power itself will connect itself to it automatically as long _as they have the same name_.
- 
+You must have **Create permission** on the destination Actor to copy or move an item between Actors. If successful, a message will be sent to the **owner(s)** of the receiving Actor inside Foundry.
 
-## How to copy an object
+---
 
-Say you have an Item that is concidered an object that you want to copy. In this case you hold down the Ctrl-key on the keyboard before you click and drag the Item and then keep holding it down as you drag the Item over to the other Actor. You will then notice that the cursor have the copy symbol as you drag it over to the new Actor.
+## 🔗 Copying Connected Powers
+
+If you’re copying a **Power** that is connected to a “parent” item (like a Discipline), Foundry will attempt to link it properly in the new Actor.
+
+For this to work:
+1. First, **add the parent item** (e.g., the Discipline) to the target Actor.
+2. Then, drag and drop the connected Power.
+3. If the system finds a matching name for the parent, the sub-Power will automatically be linked.
