@@ -14,8 +14,7 @@
 - You can now change an Item's image for images on the Foundry system folder. [#1134](https://github.com/JohanFalt/Foundry_WoD20/issues/1134)
 - Dice images now uses svg-images. [#1137](https://github.com/JohanFalt/Foundry_WoD20/issues/1137)
 - General roll are now moved to the Globe-icon by the chat <img src="https://github.com/user-attachments/assets/cb32e078-53cd-49bc-837c-c66ef4acc748" height="15px"> replacing the d10-icon. [#1073](https://github.com/JohanFalt/Foundry_WoD20/issues/1073)
-- Tooltip has been reworked. <img src="https://github.com/user-attachments/assets/6987eb32-26ca-448c-8432-9d82ec148261" height="15px"> and 
-<img src="https://github.com/user-attachments/assets/fdc93efd-584b-4412-8ab8-a42eb7ee6b7f" height="15px"> [#1145](https://github.com/JohanFalt/Foundry_WoD20/issues/1145)
+- Tooltip has been reworked. <img src="https://github.com/user-attachments/assets/6987eb32-26ca-448c-8432-9d82ec148261" height="15px"> opens the description and bonus listing of an Item showing the text under the Item itself. <img src="https://github.com/user-attachments/assets/fdc93efd-584b-4412-8ab8-a42eb7ee6b7f" height="15px"> closes the description again. [#1145](https://github.com/JohanFalt/Foundry_WoD20/issues/1145)
 - Reworked how powers are listed on Actors. [#1150](https://github.com/JohanFalt/Foundry_WoD20/issues/1150)
 
 
