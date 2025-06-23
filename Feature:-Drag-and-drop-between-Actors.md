@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/efb4eca0-94c8-4233-a35d-750486a0148e" height="25px">
+<img src="https://github.com/user-attachments/assets/efb4eca0-94c8-4233-a35d-750486a0148e" height="25px"> - Drag and Drog icon
 
 # Feature: Drag and Drop Between Actors
 
