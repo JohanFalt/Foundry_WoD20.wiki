@@ -11,6 +11,7 @@
 
 ### General Changes
 
+- Spanish language updated.
 - You can now change an Item's image for images on the Foundry system folder. [#1134](https://github.com/JohanFalt/Foundry_WoD20/issues/1134)
 - Dice images now uses svg-images. [#1137](https://github.com/JohanFalt/Foundry_WoD20/issues/1137)
 - General roll are now moved to the Globe-icon by the chat <img src="https://github.com/user-attachments/assets/cb32e078-53cd-49bc-837c-c66ef4acc748" height="15px"> replacing the d10-icon. [#1073](https://github.com/JohanFalt/Foundry_WoD20/issues/1073)
