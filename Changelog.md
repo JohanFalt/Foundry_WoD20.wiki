@@ -1,6 +1,6 @@
 # Changelog
 
-## Fix of v5.0 (in testing to be released)
+## Fix of v5.0
 
 ### General Additions
 
