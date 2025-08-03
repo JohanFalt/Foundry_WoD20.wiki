@@ -45,6 +45,8 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Features, Effects and Sett
 <img src="https://github.com/user-attachments/assets/6c483eae-91a4-4ea8-ae68-47defc5cc0c9" width="25px"> Rolls a generic roll.
 
 
+# Sheet Icons
+
 ## Bio
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_bio.jpg" width="500px">
 
