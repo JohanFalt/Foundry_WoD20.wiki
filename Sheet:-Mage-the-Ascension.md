@@ -132,17 +132,23 @@ If you right-click a health box then it will automatically be cleared.
 
 
 ## Gear
+
 <img src="https://github.com/user-attachments/assets/21a54592-aee6-4a72-8fc9-79d9496b97c0" width="500px">
 
 To add the magic items you create them in the World as Items then set the correct type on it and then drag the item to the sheet, or click on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon.
 
 ## Features
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_notes.jpg" width="500px">
 
-By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
+<img src="https://github.com/user-attachments/assets/cf73b6d1-2d8a-45da-8641-a443c4e9e3f4" width="500px">
+
+By clicking on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
 
 
 ## Effects
+
+On the Effect tab you see all bonuses that the sheet has listed on itself. Here you can activate or deactivate these.
+
+<img src="https://github.com/user-attachments/assets/77ec8836-4ca0-4271-ac3b-e10e6196c85d" width="500px">
 
 
 ## Settings
