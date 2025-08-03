@@ -98,6 +98,8 @@ If you right-click a health box then it will automatically be cleared.
 
 
 ## Magic 
+To add a Rote or Resonance you click on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon. You can also create Rote items in Foundry and drag it to the sheet.
+
 <img src="https://github.com/user-attachments/assets/4d273eef-5242-4e1c-8c87-87f7a6c05dd6" width="500px">
 
 
