@@ -107,9 +107,9 @@ To add a Rote or Resonance you click on the <img src="https://github.com/user-at
 
 You can cast spells in three different ways.
 
-- Use Arete by clicking on Arete itself.
+- Use Arete by clicking on Arete itself. When you do this nothing is set, you just set the difficulty and roll.
 
-- Use the Cast Spell icon.
+- Use the Cast Spell icon. When you do this you get the option to set what you want to use depending on what spheres you have. Fill in the level of Spheres you use and then what modifiers you will use as well and then roll
 
 <img src="https://github.com/user-attachments/assets/027c7af4-9ba3-4c46-9e69-3ec3511b7ce0" width="500px">
 
