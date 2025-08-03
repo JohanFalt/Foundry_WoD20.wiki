@@ -134,6 +134,7 @@ If you right-click a health box then it will automatically be cleared.
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_gear.jpg" width="500px">
 
+
 To add the magic items you create them in the World as Items then set the correct type on it and then drag the item to the sheet, or click on the add icon.
 
 ## Features
