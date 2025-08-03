@@ -211,7 +211,7 @@ Altering the penalty box alters the wound penalty for that level.
 
 ### Sheet settings
 
-<img src="https://github.com/user-attachments/assets/955e78f1-3d0a-4dc3-9ac9-9f10daafa755" width="500px">
+<img src="https://github.com/user-attachments/assets/d13c97f5-a31d-4134-9330-c890f3942f86" width="500px">
 
 
 **Graphics**
