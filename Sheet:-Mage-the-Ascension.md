@@ -1,4 +1,4 @@
-The Mage sheet it has Bio, Core, Magic, Combat, Gear, Notes and Settings.
+The Mage sheet it has Bio, Core, Magic, Combat, Gear, Features, Effects and Settings.
 
 # Sheet Icons
 
