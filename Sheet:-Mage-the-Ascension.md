@@ -4,37 +4,23 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Features, Effects and Sett
 
 ## Menu
 
-<img src="https://github.com/user-attachments/assets/cc7847f9-8f8e-4faa-8a5a-0fa3cfc0b393" width="25px">
+<img src="https://github.com/user-attachments/assets/cc7847f9-8f8e-4faa-8a5a-0fa3cfc0b393" width="25px"> This icon opens up the [Bio tab]
 
-This icon opens up the Bio tab.
+<img src="https://github.com/user-attachments/assets/5ab2d22f-18d4-4695-a135-1c3c570bac0a" width="25px"> This icon opens up the [Core tab]
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/skills.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/d3dd2e4f-0041-420d-a584-138bd14a1c7d" width="25px"> This icon opens up the [Magic tab]
 
-This icon opens up the Core tab.
+<img src="https://github.com/user-attachments/assets/f3b5b755-4269-4080-8c45-dbbde65f99e5" width="50px"> This icon opens up the [Combat tab]
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/castspell.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/9bc07824-a545-47a5-ae0b-af86fb6413b2" width="50px"> This icon opens up the [Gear tab]
 
-This icon opens up the Magic tab.
+<img src="https://github.com/user-attachments/assets/018e241d-4249-45ff-9569-993b0dedf2c0" width="50px"> This icon opens up the [Feature tab]
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/pistol-gun.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/8922c815-d1fc-4e10-b54a-889e3dd0900d" width="25px"> This icon opens up the [Effect tab]
 
-This icon opens up the Combat tab.
+<img src="https://github.com/user-attachments/assets/c2c3d15a-4da1-47aa-b82b-c04455dd0ffe" width="50px"> This icon opens up the [Settings tab]
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/gym-bag.svg" width="50px">
-
-This icon opens up the Gear tab.
-
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/notebook.svg" width="50px">
-
-This icon opens up the Notes tab.
-
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/cog.svg" width="50px">
-
-This icon opens up the Settings tab.
-
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/perspective-dice-six-faces-random.svg" width="50px">
-
-This icon opens up this Wiki page.
+<img src="https://github.com/user-attachments/assets/6dd79987-0d31-484f-a634-e59d35903bec" width="50px"> This icon opens up this Wiki page.
 
 
 ## Macro
