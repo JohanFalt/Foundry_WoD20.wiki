@@ -155,9 +155,12 @@ On the Effect tab you see all bonuses that the sheet has listed on itself. Here 
 
 
 ### Attributes
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_attributes.jpg" width="500px">
 
-**Altering values**
+<img src="https://github.com/user-attachments/assets/67dfe7d0-937c-476b-83e1-95eaaf6c51c7" width="500px">
+
+
+**Altering values** 
+
 You are able to change the base values of an attribute by either giving it a permanent bonus or increase its maximum base value.
 
 * **Value** is the value of the attribute in itself.
@@ -174,6 +177,7 @@ As title says, you can add so the sheet has a path (Humanity), a blood pool or V
 
 
 ### Abilities
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_abilites.jpg" width="500px">
 
 If you need to add an ability that are not displayed on the sheet you just press eye icon.
