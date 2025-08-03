@@ -119,11 +119,12 @@ You can cast spells in three different ways.
 
 
 ## Combat
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_combat.jpg" width="500px">
 
-Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet.
+Adding weapons or armors can be done by creating them in the World as create Melee Weapon Item, Ranged Weapon Item or Armor Weapon item and then drag them to the sheet, or click on the <img src="https://github.com/user-attachments/assets/9f4da775-3973-41f5-96b9-8975fd454473" width="25px"> icon.
 
-Armor Ratings are not automatically added to Soak rolls and must be added manually.
+Armor Ratings are automatically added if the armor is marked as equipped. More than one armor can be equipped at the same time.
+
+<img src="https://github.com/user-attachments/assets/de402836-deab-4b39-8a6c-246aa5cf7fdf" width="500px">
 
 Health is handled by you left-click on the health boxes and then they add bashing damage to them. Clicking on a box with a damage on it already will increase it one step up. If the damage already was Aggravated then it will be cleared.
 
