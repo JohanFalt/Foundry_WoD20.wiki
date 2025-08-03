@@ -98,10 +98,11 @@ If you right-click a health box then it will automatically be cleared.
 
 
 ## Magic 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_magic.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/4d273eef-5242-4e1c-8c87-87f7a6c05dd6" width="500px">
 
 
 ### Casting Spells
+
 You can cast spells in three different ways.
 
 - Use Arete by clicking on Arete itself.
