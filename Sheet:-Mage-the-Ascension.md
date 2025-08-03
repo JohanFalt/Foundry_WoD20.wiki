@@ -48,14 +48,16 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Features, Effects and Sett
 # Sheet Icons
 
 ## Bio
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_bio.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/b8757668-68b1-4e41-a808-3008683894cd" width="500px">
 
 The Bio tab holds the base information about the character as a person, its history, background and such. It is possible to customize what sect and affiliation a mage belongs to by selecting custom in the selections.
+
 
 ## Core
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_core.jpg" width="500px">
 
 The Core tab holds attributes, abilities and those advantages that are active on the sheet. 
+
 
 ### Attributes
 Your total attributes with form bonus can be seen next to each.
@@ -63,6 +65,7 @@ Your total attributes with form bonus can be seen next to each.
 To add a permanent bonus to an Attribute, or there are need to increase the maximum value you can do this under Settings Tab -> Attributes.
 
 To edit an attribute's specialty just edit that attribute, only visible if it has 4 or more in its stat.
+
 
 ### Abilities
 If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
@@ -73,13 +76,16 @@ If you set the sheet to edit then you will be able to change what names an exist
 
 To edit an ability's specialty just edit it by clicking it edit icon. In the same fashion you can alter an ability's name by edit it.
 
+
 ### Advantages
 To clear Arete or Willpower reduce it to 1, then click on '1' again and it will clear.
+
 
 ### Quinetessence and Paradox
 - To add Quintessence to the wheel you left click on the boxes. Quintessence is marked as a Prime symbol in the wheel.
 - To add temporary Paradox to the wheel you right click on the boxes. Temporary Paradox is marked as a black X in the wheel.
 - To add permanent paradox to the wheel you go to the Settings Tab -> Power and add the amount the character has. Permanent Paradox is marked as a red X in the wheel and can only be removed in Settings.
+
 
 ### Health
 
@@ -87,8 +93,10 @@ Health is handled by you left-click on the health boxes and then they add bashin
 
 If you right-click a health box then it will automatically be cleared.
 
+
 ## Magic 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_magic.jpg" width="500px">
+
 
 ### Casting Spells
 You can cast spells in three different ways.
@@ -101,6 +109,7 @@ You can cast spells in three different ways.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_rote.jpg" width="500px">
 
+
 ## Combat
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_combat.jpg" width="500px">
 
@@ -112,17 +121,23 @@ Health is handled by you left-click on the health boxes and then they add bashin
 
 If you right-click a health box then it will automatically be cleared.
 
+
 ## Gear
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_gear.jpg" width="500px">
 
 To add the magic items you create them in the World as Items then set the correct type on it and then drag the item to the sheet, or click on the add icon.
 
-## Notes
+## Features
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_notes.jpg" width="500px">
 
 By clicking on the Add-button you automatically add that type of Feature Item to the sheet and you can edit it as you like afterwards.
 
+
+## Effects
+
+
 ## Settings
+
 
 ### Attributes
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_attributes.jpg" width="500px">
@@ -149,6 +164,7 @@ As title says, you can add so the sheet has a path (Humanity), a blood pool or V
 If you need to add an ability that are not displayed on the sheet you just press eye icon.
 
 The setting of Max rating is used in those cases you have the need to be able to set an ability to above 5, or for that matter limit the ratings of all abilities below 5.
+
 
 #### Secondary Abilities
 To read more about [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) click the link.
