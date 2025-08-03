@@ -25,21 +25,26 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Features, Effects and Sett
 
 ## Macro
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/castspell.svg" width="50px">
+### Cast Spell
 
-Opens up the cast spell form.
+<img src="https://github.com/user-attachments/assets/9a375b53-e8cf-4214-b788-e33edd9e518e" width="25px"> Opens up the cast spell form.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/initiative.svg" width="50px">
+### Roll for Initiative
 
-Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
+<img src="https://github.com/user-attachments/assets/3c86cb86-060d-428e-bff9-63cab643016b" width="25px"> Rolls the sheets initiative and if a things are setup in the Scene the result will be added to the Combat Tracker. Requires that an Encounter has been created and an Token connected to the Sheet is located in the Scene itself.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/buttons/soak.svg" width="50px">
+### Roll for Soak
 
-Rolls a soak roll.
+<img src="https://github.com/user-attachments/assets/4e46b2d4-8cef-44f0-9539-2294d074d917" width="25px"> Rolls a soak roll. Select what type of damage that are to be soaked and then set the difficulty the soak roll is.
+
+<img src="https://github.com/user-attachments/assets/0d88d6b4-8a6e-4f4c-ba6e-4222ec13c105" width="300px" />
+
+
+### Roll generic dices
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
+<img src="https://github.com/user-attachments/assets/6dd79987-0d31-484f-a634-e59d35903bec" width="25px"> Rolls a generic roll.
 
-Rolls a generic roll.
 
 - If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
 
