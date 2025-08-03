@@ -108,10 +108,12 @@ To add a Rote or Resonance you click on the <img src="https://github.com/user-at
 You can cast spells in three different ways.
 
 - Use Arete by clicking on Arete itself.
-- Use the Cast Spell icon (see below Combat).
-- Create a Rote item and then drag it to the sheet. You cast the Rote itself by clicking its name.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_dialog_casting.jpg" width="500px">
+- Use the Cast Spell icon.
+
+<img src="https://github.com/user-attachments/assets/027c7af4-9ba3-4c46-9e69-3ec3511b7ce0" width="500px">
+
+- Create a Rote item and then drag it to the sheet. You cast the Rote itself by clicking its name.
 
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/item_rote.jpg" width="500px">
 
