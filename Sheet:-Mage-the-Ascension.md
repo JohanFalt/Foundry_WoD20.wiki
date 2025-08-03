@@ -178,7 +178,7 @@ As title says, you can add so the sheet has a path (Humanity), a blood pool or V
 
 ### Abilities
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_abilites.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/2f8d44cf-2979-44a6-9631-59e036c99da1" width="500px">
 
 If you need to add an ability that are not displayed on the sheet you just press eye icon.
 
@@ -186,10 +186,12 @@ The setting of Max rating is used in those cases you have the need to be able to
 
 
 #### Secondary Abilities
+
 To read more about [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) click the link.
 
 
 ### Power
+
 <img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_power.jpg" width="500px">
 
 In those cases the Mage has gotten permanent Paradox you edit this here. This is then added to the paradox rating on the sheet automatically.
