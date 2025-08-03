@@ -10,17 +10,17 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Features, Effects and Sett
 
 <img src="https://github.com/user-attachments/assets/d3dd2e4f-0041-420d-a584-138bd14a1c7d" width="25px"> This icon opens up the [Magic tab]
 
-<img src="https://github.com/user-attachments/assets/f3b5b755-4269-4080-8c45-dbbde65f99e5" width="50px"> This icon opens up the [Combat tab]
+<img src="https://github.com/user-attachments/assets/f3b5b755-4269-4080-8c45-dbbde65f99e5" width="25px"> This icon opens up the [Combat tab]
 
-<img src="https://github.com/user-attachments/assets/9bc07824-a545-47a5-ae0b-af86fb6413b2" width="50px"> This icon opens up the [Gear tab]
+<img src="https://github.com/user-attachments/assets/9bc07824-a545-47a5-ae0b-af86fb6413b2" width="25px"> This icon opens up the [Gear tab]
 
-<img src="https://github.com/user-attachments/assets/018e241d-4249-45ff-9569-993b0dedf2c0" width="50px"> This icon opens up the [Feature tab]
+<img src="https://github.com/user-attachments/assets/018e241d-4249-45ff-9569-993b0dedf2c0" width="25px"> This icon opens up the [Feature tab]
 
 <img src="https://github.com/user-attachments/assets/8922c815-d1fc-4e10-b54a-889e3dd0900d" width="25px"> This icon opens up the [Effect tab]
 
-<img src="https://github.com/user-attachments/assets/c2c3d15a-4da1-47aa-b82b-c04455dd0ffe" width="50px"> This icon opens up the [Settings tab]
+<img src="https://github.com/user-attachments/assets/c2c3d15a-4da1-47aa-b82b-c04455dd0ffe" width="25px"> This icon opens up the [Settings tab]
 
-<img src="https://github.com/user-attachments/assets/6dd79987-0d31-484f-a634-e59d35903bec" width="50px"> This icon opens up this Wiki page.
+<img src="https://github.com/user-attachments/assets/6dd79987-0d31-484f-a634-e59d35903bec" width="25px"> This icon opens up this Wiki page.
 
 
 ## Macro
