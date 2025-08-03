@@ -54,7 +54,7 @@ The Bio tab holds the base information about the character as a person, its hist
 
 
 ## Core
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_core.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/059ef46c-7279-4193-aa91-99866d8558c7" width="500px">
 
 The Core tab holds attributes, abilities and those advantages that are active on the sheet. 
 
