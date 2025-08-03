@@ -192,13 +192,14 @@ To read more about [Secondary Abilities](https://github.com/JohanFalt/Foundry_Wo
 
 ### Power
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_power.jpg" width="500px">
+<img src="https://github.com/user-attachments/assets/882ca39d-6da1-494d-ad7d-1686b41cb9de" width="500px">
 
 In those cases the Mage has gotten permanent Paradox you edit this here. This is then added to the paradox rating on the sheet automatically.
 
 
 ### Combat
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_combat.jpg" width="500px">
+
+<img src="https://github.com/user-attachments/assets/a7c2e15d-9047-4b6f-8b11-8551a16f17fb" width="500px">
 
 If you need to alter which type of damage you are allowed to soak. The total soak value is also listed per type of damage in the first box. The second one holds the number of bonus dices you might have in a particular type of damage.
 
@@ -209,7 +210,9 @@ Altering the penalty box alters the wound penalty for that level.
 
 
 ### Sheet settings
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_sheet.jpg" width="500px">
+
+<img src="https://github.com/user-attachments/assets/955e78f1-3d0a-4dc3-9ac9-9f10daafa755" width="500px">
+
 
 **Graphics**
 
