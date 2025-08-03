@@ -13,7 +13,7 @@ If you like this system and have the money for a cup of coffee to spare please c
 
 [Werewolf the Apocalypse](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Werewolf-the-Apocalypse)
 
-Mage the Ascension
+[Mage the Ascension](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Mage-the-Ascension)
 
 Changeling the Dreaming
 
