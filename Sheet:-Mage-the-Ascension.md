@@ -4,7 +4,7 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Features, Effects and Sett
 
 ## Menu
 
-<img src="https://raw.githubusercontent.com/JohanFalt/Foundry_WoD20/main/assets/img/buttons/open-book.svg" width="50px">
+<img src="https://github.com/user-attachments/assets/cc7847f9-8f8e-4faa-8a5a-0fa3cfc0b393" width="25px">
 
 This icon opens up the Bio tab.
 
