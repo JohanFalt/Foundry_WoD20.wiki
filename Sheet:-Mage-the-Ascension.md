@@ -42,11 +42,7 @@ The Mage sheet it has Bio, Core, Magic, Combat, Gear, Features, Effects and Sett
 
 ### Roll generic dices
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/assets/img/dice/d10.png" width="50px">
-<img src="https://github.com/user-attachments/assets/6dd79987-0d31-484f-a634-e59d35903bec" width="25px"> Rolls a generic roll.
-
-
-- If Ignore Pain is checked then any Wound Penalties are ignored in all rolls.
+<img src="https://github.com/user-attachments/assets/6c483eae-91a4-4ea8-ae68-47defc5cc0c9" width="25px"> Rolls a generic roll.
 
 
 ## Bio
