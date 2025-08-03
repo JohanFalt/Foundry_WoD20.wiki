@@ -68,20 +68,23 @@ To edit an attribute's specialty just edit that attribute, only visible if it ha
 
 
 ### Abilities
-If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities.
 
-<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_abilites_edit.jpg" width="400px">
+If an ability is marked with an exclamation point that means you can have an speciality to that one, if it is green then there are a speciality saved, yellow means no speciality has been added.
 
 If you set the sheet to edit then you will be able to change what names an existing ability is called. This is primarily thought to be used with abilities like Craft and so on. The change is in name only.
 
-To edit an ability's specialty just edit it by clicking it edit icon. In the same fashion you can alter an ability's name by edit it.
+If you want to add Abilities that aren't listed or if you need to increase the max rating of an ability then you can do this under Settings Tab -> Abilities. See [Secondary Abilities](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Secondary-Ability) for details.
+
+<img src="https://github.com/JohanFalt/Foundry_WoD20/blob/main/doc/mage_setting_abilites_edit.jpg" width="400px">
 
 
 ### Advantages
+
 To clear Arete or Willpower reduce it to 1, then click on '1' again and it will clear.
 
 
 ### Quinetessence and Paradox
+
 - To add Quintessence to the wheel you left click on the boxes. Quintessence is marked as a Prime symbol in the wheel.
 - To add temporary Paradox to the wheel you right click on the boxes. Temporary Paradox is marked as a black X in the wheel.
 - To add permanent paradox to the wheel you go to the Settings Tab -> Power and add the amount the character has. Permanent Paradox is marked as a red X in the wheel and can only be removed in Settings.
