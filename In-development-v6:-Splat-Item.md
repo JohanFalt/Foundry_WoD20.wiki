@@ -22,8 +22,6 @@ A **Splat Item** is a special type of item in the World of Darkness system that 
 3. [Changing Splats](#changing-splats)
 4. [Splat Item Contents](#splat-item-contents)
 5. [Tips and Best Practices](#tips-and-best-practices)
-6. [Troubleshooting](#troubleshooting)
-7. [Summary](#summary)
 
 ---
 
@@ -133,6 +131,7 @@ A Splat Item is a comprehensive configuration package that contains everything n
 - Willpower, Virtues, Renown, Quintessence, etc.
 - Each advantage configured with proper settings and groups
 - Automatically enables relevant systems (e.g., Willpower tracking)
+- Order of these
 
 ### ✅ Features
 
@@ -191,99 +190,9 @@ A Splat Item is a comprehensive configuration package that contains everything n
 - If you need to change splats, use the drag and drop method
 - Changing splats will reset many settings (see [Changing Splats](#changing-splats))
 
-### ⚠️ 5. **Backup Before Changing**
+### ⚠️ 5. **Duplicate Before Changing**
 
 **Before changing splats:**
-- Export or backup your character if you've made significant customizations
+- Duplicate your character
 - Many settings will be reset when changing splats
-- Consider this especially if you've:
-  - Customized abilities extensively
-  - Added many custom advantages
-  - Configured complex bio fields
-  - Set up special character settings
-
----
-
-## Troubleshooting
-
-### ❌ Splat Item Not Working
-
-**Problem:** Dragging a Splat Item doesn't do anything.
-
-**Possible causes and solutions:**
-
-| Issue | Solution |
-|-------|----------|
-| Wrong actor type | Make sure you're dragging onto a **PC Actor** (not a Creature or other actor type) |
-| No edit permission | Check that you have permission to edit the actor |
-| Wrong item type | Verify the item is actually a Splat Item (type should be "Splat") |
-| Item not loaded | Try refreshing or reopening the compendium |
-
-### ❌ Missing Abilities or Advantages
-
-**Problem:** After adding a splat, some abilities or advantages are missing.
-
-**Possible causes and solutions:**
-
-| Issue | Solution |
-|-------|----------|
-| Not in splat item | Check if the abilities/advantages exist in the Splat Item itself (open the Splat Item to view contents) |
-| Incomplete splat | Verify the Splat Item is complete and properly configured |
-| Not part of base splat | Some abilities might need to be added manually if they're not part of the base splat |
-| Wrong splat variant | Check if you're using the correct variant of the splat (some variants have different abilities) |
-
-### ❌ Bio Fields Not Appearing
-
-**Problem:** Splat-specific bio fields don't show up on the Bio tab.
-
-**Possible causes and solutions:**
-
-| Issue | Solution |
-|-------|----------|
-| Splat not added | Make sure you've added the Splat Item correctly (check for notification) |
-| Tab not visible | Check that the Bio tab is visible and you have permission to view it |
-| View permissions | Some fields might be hidden based on your view permissions |
-| Wrong splat type | Verify you added the correct splat type for your character |
-
-### ❌ Warning Dialog Appears Unexpectedly
-
-**Problem:** Warning dialog appears even though you haven't added a splat before.
-
-**Possible causes:**
-- The actor might have had a splat previously that was removed
-- There might be leftover splat data in the actor
-- Try refreshing the actor sheet or checking the actor's items list
-
----
-
-## Summary
-
-Splat Items are the **foundation of PC Actor configuration**. They automatically set up your character with all the necessary abilities, advantages, features, and settings for your chosen character type.
-
-**Quick Start:**
-1. Create or open a **PC Actor**
-2. Find a **Splat Item** in compendiums or your world
-3. **Drag and drop** the Splat Item onto the PC Actor sheet
-4. Your character is now configured for that splat type!
-
-**Key Points to Remember:**
-
-| Point | Description |
-|-------|-------------|
-| ✅ **One splat per actor** | PC Actors support one splat at a time |
-| ⚠️ **Changing resets settings** | Changing splats resets many settings - backup first! |
-| ✅ **Add splat first** | Always add the splat before customizing your character |
-| ✅ **Check compendiums** | Most splats are available in system compendiums |
-| ⚠️ **Powers added separately** | Powers are not automatically added - add them separately |
-
-**What Splat Items Do:**
-- ✅ Configure abilities, advantages, and features
-- ✅ Set up bio fields for your splat type
-- ✅ Configure character settings (health, soak, attributes)
-- ✅ Enable splat-specific systems (Willpower, etc.)
-
-**What Splat Items Don't Do:**
-- ❌ Add powers automatically (add Power items separately)
-- ❌ Preserve customizations when changing splats
-- ❌ Support multiple splats on one character
 
