@@ -1,4 +1,4 @@
-# PC Actor API
+# PC Actor API (v6+)
 
 The PC Actor API provides programmatic access to PC actor functions that are normally accessed through the graphical interface in Foundry VTT.
 
