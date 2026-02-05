@@ -39,7 +39,7 @@ strength, dexterity, stamina, charisma, manipulation, composure, intelligence, w
 const actorid = '8KE3QZDmC6P5vMKC';
 const actor = await game.actors.get(actorid);
 if (!actor) {
-  console.log('Ej hitta person');
+  console.warn('Cannot find actor');
   return;
 }
 
