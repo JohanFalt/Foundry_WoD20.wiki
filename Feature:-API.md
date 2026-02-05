@@ -30,9 +30,9 @@ strength, dexterity, stamina, charisma, manipulation, composure, intelligence, w
 
 **Parameters:**
 - `attributeKey` (string, required) - The attribute key. Depending on what settings you are using attributeKey can have the following values:   
-World of Darkness v20 attritbute settings  
+**World of Darkness v20 attritbute settings**  
 strength, dexterity, stamina, charisma, manipulation, appearance, perception, intelligence, wits  
-World of Darkness v5 attribute settings  
+**World of Darkness v5 attribute settings**  
 strength, dexterity, stamina, charisma, manipulation, composure, intelligence, wits, resolve  
 - `options` (object, optional)
   - `difficulty` (number, default: 6) - Difficulty level (must be positive integer, overrides item difficulty if set)
