@@ -19,7 +19,7 @@ if (actor.api) {
 ### Core Roll Methods
 
 #### `rollAttribute(attributeKey, options)`
-Rolls an attribute and returns the number of successes. Depending on what settings you are using attributeKey can have the following values:
+Rolls an attribute and returns the number of successes. 
 
 ##### World of Darkness v20 attritbute settings
 strength, dexterity, stamina, charisma, manipulation, appearance, perception, intelligence, wits
@@ -29,7 +29,11 @@ strength, dexterity, stamina, charisma, manipulation, composure, intelligence, w
 
 
 **Parameters:**
-- `attributeKey` (string, required) - The attribute key ("strength", "dexterity", "stamina", "charisma", "manipulation", "apperance")
+- `attributeKey` (string, required) - The attribute key. Depending on what settings you are using attributeKey can have the following values:   
+World of Darkness v20 attritbute settings  
+strength, dexterity, stamina, charisma, manipulation, appearance, perception, intelligence, wits  
+World of Darkness v5 attribute settings  
+strength, dexterity, stamina, charisma, manipulation, composure, intelligence, wits, resolve  
 - `options` (object, optional)
   - `difficulty` (number, default: 6) - Difficulty level (must be positive integer, overrides item difficulty if set)
   - `useWillpower` (boolean, default: false) - Whether to use willpower
