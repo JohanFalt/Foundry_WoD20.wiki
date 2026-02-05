@@ -19,14 +19,7 @@ if (actor.api) {
 ### Core Roll Methods
 
 #### `rollAttribute(attributeKey, options)`
-Rolls an attribute and returns the number of successes. 
-
-##### World of Darkness v20 attritbute settings
-strength, dexterity, stamina, charisma, manipulation, appearance, perception, intelligence, wits
-
-##### World of Darkness v5 attribute settings
-strength, dexterity, stamina, charisma, manipulation, composure, intelligence, wits, resolve
-
+Rolls an attribute and returns the number of successes.
 
 **Parameters:**
 - `attributeKey` (string, required) - The attribute key. Depending on what settings you are using attributeKey can have the following values:   
