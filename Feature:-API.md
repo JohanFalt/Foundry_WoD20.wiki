@@ -90,7 +90,6 @@ const success = await actor.api.rollAbility("ability-id");
 const success = await actor.api.rollAbility("ability-id", "attribute-id", { difficulty: 6 });
 ```
 
----
 
 #### `rollAdvantage(advantageId, options)`
 Rolls an advantage and returns the number of successes.
@@ -110,7 +109,6 @@ const actor = await game.actors.get(actorid);
 const success = await actor.api.rollAdvantage('willpower');
 ```
 
----
 
 ### Actor Item Usage Methods
 
@@ -128,10 +126,8 @@ Uses a feature (background, merit, flaw, etc.) that are availible to be rolled, 
 const actor = await game.actors.get(actorid);
 const itemid = await actor.api.getItemId('Super trait');
 actor.api.useFeature(itemid);
-
 ```
 
----
 
 #### `useCombatItem(itemId, options)`
 Uses a combat weapon (melee or ranged), opening a dialog for rolling.
@@ -143,7 +139,6 @@ Uses a combat weapon (melee or ranged), opening a dialog for rolling.
 
 **Returns:** `true/false
 
-```
 
 **Example:**
 ```javascript
@@ -159,7 +154,6 @@ await actor.api.useCombatItem("weapon-id", { action: "damage" });
 
 ```
 
----
 
 #### `usePower(powerId)`
 Uses a power or rote, opening a dialog for rolling.
@@ -191,7 +185,6 @@ const itemid = await actor.api.getItemId('Persuasion');
 await actor.api.usePower(itemid);
 ```
 
----
 
 ### Utility Methods
 
@@ -218,7 +211,6 @@ await actor.api.usePower(await actor.api.getItemId("Dominate"));
 
 **Note:** If `getItemId` returns `false`, the subsequent API call will fail with an error. For safer usage, check the result first.
 
----
 
 #### `modifyHealth(damageType, amount, options)`
 Modifies an actor's health (damage levels).
@@ -252,7 +244,6 @@ await actor.api.modifyHealth("lethal", -1);
 await actor.api.modifyHealth("lethal", 1, { heal: true });
 ```
 
----
 
 ## Error Handling
 
@@ -340,10 +331,6 @@ if (status === false) {
 - **Weapons Only**: `useCombatItem` only supports weapons, not armor
 
 ---
-
-## See Also
-
-TBD
 
 
 # Health
