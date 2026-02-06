@@ -107,7 +107,6 @@ Rolls an advantage and returns the number of successes.
 **Example:**
 ```javascript
 const actor = await game.actors.get(actorid);
-
 const success = await actor.api.rollAdvantage('willpower');
 ```
 
