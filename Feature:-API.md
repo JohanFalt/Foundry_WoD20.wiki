@@ -140,25 +140,16 @@ Uses a combat weapon (melee or ranged), opening a dialog for rolling.
 - `itemId` (string, required) - The weapon item ID
 - `options` (object, optional)
   - `action` (string, default: "attack") - Action type: "attack" or "damage"
-  - `difficulty` (number) - Difficulty level (must be positive integer if set, overrides item difficulty before dialog opens)
 
-**Returns:** `Promise<Object>` - Status object indicating dialog was opened
-
-**Return Object:**
-```javascript
-{
-    success: boolean,
-    dialogOpened: boolean,
-    itemId: string,
-    itemName: string,
-    itemType: string,
-    action: string,
-    internalAction: string
-}
+**Returns:** `true/false
 ```
 
 **Example:**
 ```javascript
+const actor = await game.actors.get(actorid);
+const itemid = await actor.api.getItemId('Sword');
+actor.api.useCombatItem(itemid);
+
 // Attack with weapon
 await actor.api.useCombatItem("weapon-id", { action: "attack" });
 
