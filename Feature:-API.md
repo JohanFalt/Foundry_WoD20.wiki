@@ -82,7 +82,7 @@ const success = await actor.api.rollAbility('athletics', 'dexterity', { difficul
 const success = await actor.api.rollAbility("ability-id");
 
 // Ability with attribute
-const success = await actor.api.rollAbility("ability-id", "dexterity", { difficulty: 6 });
+const success = await actor.api.rollAbility("ability-id", "attribute-id", { difficulty: 6 });
 ```
 
 ---
