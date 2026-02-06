@@ -30,7 +30,7 @@ strength, dexterity, stamina, charisma, manipulation, composure, intelligence, w
 
 Several of the API often requires you to send in what ability you are requesting to use. To learn this id you can open to edit any ability on a PC Actor sheet and check for its id value. It is this value you can use.
 
-It is also possible to use the ability item's item._id or item._uuid but these are unique for each sheet.
+It is also possible to use the ability item's item._id but these are unique for each sheet.
 
 
 ## Available Methods
