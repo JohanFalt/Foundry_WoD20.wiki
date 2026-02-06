@@ -142,6 +142,7 @@ Uses a combat weapon (melee or ranged), opening a dialog for rolling.
   - `action` (string, default: "attack") - Action type: "attack" or "damage"
 
 **Returns:** `true/false
+
 ```
 
 **Example:**
@@ -155,6 +156,7 @@ await actor.api.useCombatItem("weapon-id", { action: "attack" });
 
 // Damage roll
 await actor.api.useCombatItem("weapon-id", { action: "damage" });
+
 ```
 
 ---
