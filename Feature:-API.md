@@ -101,10 +101,9 @@ Rolls an advantage and returns the number of successes.
 
 **Example:**
 ```javascript
-const success = await actor.api.rollAdvantage("willpower-id", { difficulty: 6 });
-if (success === false) {
-    console.log("Advantage cannot be rolled");
-}
+const actor = await game.actors.get(actorid);
+
+const success = await actor.api.rollAdvantage('willpower');
 ```
 
 ---
