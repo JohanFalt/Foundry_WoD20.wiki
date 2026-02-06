@@ -61,7 +61,7 @@ const success = await actor.api.rollAttribute('perception', {
 ---
 
 #### `rollAbility(abilityId, attributeKey, options)`
-Rolls an ability, optionally combined with an attribute.
+Rolls an ability and returns the number of successes.
 
 **Parameters:**
 - `abilityId` (string, required) - The ability item ID
