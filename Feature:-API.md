@@ -168,7 +168,7 @@ Uses a power or rote, opening a dialog for rolling.
 **Returns:** `Promise<Object>` - Status object indicating dialog was opened
 
 **Note:** 
-- Accepts both `item.type == "Power"` and `item.type == "Rote"` items. For Rote items, `system.type` should be `"wod.types.rote"`.
+- Accepts both `item.type == "Power"` and `item.type == "Rote"` items.
 - **Rote items open a different dialog** (`DialogAreteCasting`) compared to regular powers (`DialogPower`), as Rotes require special handling for Arete casting mechanics.
 
 **Return Object:**
@@ -184,7 +184,9 @@ Uses a power or rote, opening a dialog for rolling.
 
 **Example:**
 ```javascript
-await actor.api.usePower("power-id", { difficulty: 7 });
+const actor = await game.actors.get(actorid);
+const itemid = await actor.api.getItemId('Persuasion');
+await actor.api.usePower(itemid);
 ```
 
 ---
