@@ -33,6 +33,11 @@ Several of the API often requires you to send in what ability you are requesting
 It is also possible to use the ability item's item._id but these are unique for each sheet.
 
 
+## Advantage
+
+To learn the id of the advantage you wish to roll you can open to edit any advantage on a PC Actor sheet in the Setting tab under Stats.
+
+
 ## Available Methods
 
 ### Core Roll Methods
