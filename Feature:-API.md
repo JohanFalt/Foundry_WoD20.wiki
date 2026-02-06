@@ -114,33 +114,21 @@ const success = await actor.api.rollAdvantage('willpower');
 
 ### Actor Item Usage Methods
 
-#### `useFeature(featureId, options)`
-Uses a feature (background, merit, flaw, etc.), opening a dialog for rolling.
+#### `useFeature(featureId)`
+Uses a feature (background, merit, flaw, etc.) that are availible to be rolled, opening a dialog for rolling. 
 
 **Parameters:**
 - `featureId` (string, required) - The feature item ID
-- `options` (object, optional)
-  - `difficulty` (number) - Difficulty level (must be positive integer if set, overrides item difficulty before dialog opens)
 
-**Returns:** `Promise<Object|false>` - Status object if dialog opened, or `false` if `feature.system.isrollable === false`
+**Returns:** `Promise<true|false>` - `false` if `feature.system.isrollable === false`
 
-**Return Object:**
-```javascript
-{
-    success: boolean,
-    dialogOpened: boolean,
-    featureId: string,
-    featureName: string,
-    featureType: string
-}
 ```
 
 **Example:**
 ```javascript
-const status = await actor.api.useFeature("feature-id");
-if (status === false) {
-    console.log("Feature cannot be rolled");
-}
+const actor = await game.actors.get(actorid);
+const itemid = await actor.api.getItemId('Super trait');
+actor.api.useFeature(itemid);
 ```
 
 ---
