@@ -51,13 +51,7 @@ Rolls an attribute and returns the number of successes.
 
 **Example:**
 ```javascript
-const actorid = '8KE3QZDmC6P5vMKC';
 const actor = await game.actors.get(actorid);
-if (!actor) {
-  console.warn('Cannot find actor');
-  return;
-}
-
 const success = await actor.api.rollAttribute('perception', { 
     difficulty: 7, 
     useWillpower: true 
