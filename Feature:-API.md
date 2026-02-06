@@ -21,6 +21,7 @@ Several of the API often requires you to send in what attribute you are requesti
 
 **World of Darkness v20 attritbute settings**  
 strength, dexterity, stamina, charisma, manipulation, appearance, perception, intelligence, wits  
+
 **World of Darkness v5 attribute settings**  
 strength, dexterity, stamina, charisma, manipulation, composure, intelligence, wits, resolve  
 
