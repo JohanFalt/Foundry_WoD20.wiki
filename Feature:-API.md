@@ -157,8 +157,6 @@ await actor.api.useCombatItem("weapon-id", { action: "attack" });
 await actor.api.useCombatItem("weapon-id", { action: "damage" });
 ```
 
-**Note:** Only weapons are supported (Melee Weapon and Ranged Weapon). Armor is not supported.
-
 ---
 
 #### `usePower(powerId, options)`
