@@ -159,14 +159,11 @@ await actor.api.useCombatItem("weapon-id", { action: "damage" });
 
 ---
 
-#### `usePower(powerId, options)`
+#### `usePower(powerId)`
 Uses a power or rote, opening a dialog for rolling.
 
 **Parameters:**
 - `powerId` (string, required) - The power or rote item ID
-- `options` (object, optional)
-  - `difficulty` (number) - Difficulty level (must be positive integer if set, overrides item difficulty before dialog opens)
-  - `useWillpower` (boolean) - Use willpower (not used directly, dialog handles this)
 
 **Returns:** `Promise<Object>` - Status object indicating dialog was opened
 
