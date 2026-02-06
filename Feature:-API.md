@@ -76,13 +76,13 @@ Rolls an ability, optionally combined with an attribute.
 **Example:**
 ```javascript
 const actor = await game.actors.get(actorid);
-actor.api.rollAbility('athletics', 'dexterity', { difficulty: 6 });
+const success = await actor.api.rollAbility('athletics', 'dexterity', { difficulty: 6 });
 
 // Ability without attribute
-await actor.api.rollAbility("ability-id");
+const success = await actor.api.rollAbility("ability-id");
 
 // Ability with attribute
-await actor.api.rollAbility("ability-id", "dexterity", { difficulty: 6 });
+const success = await actor.api.rollAbility("ability-id", "dexterity", { difficulty: 6 });
 ```
 
 ---
