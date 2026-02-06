@@ -122,13 +122,13 @@ Uses a feature (background, merit, flaw, etc.) that are availible to be rolled, 
 
 **Returns:** `Promise<true|false>` - `false` if `feature.system.isrollable === false`
 
-```
 
 **Example:**
 ```javascript
 const actor = await game.actors.get(actorid);
 const itemid = await actor.api.getItemId('Super trait');
 actor.api.useFeature(itemid);
+
 ```
 
 ---
