@@ -77,6 +77,12 @@ Once you've added a Splat Item, you can:
 
 PC Actor has **8 main tabs** that organize all character information:
 
+## Sheet Icons
+
+This icon opens up the [Bio tab](bio-tab)
+
+## Macro Icons
+
 ## ✅ Bio Tab
 
 **Purpose:** Character background and roleplaying information
