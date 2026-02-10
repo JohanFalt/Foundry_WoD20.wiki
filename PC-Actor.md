@@ -1,6 +1,6 @@
 # Overview
 
-The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined and more simple. It also opens up each sheet to be dynamic with the possibilty to costomize it so it fits most tables that wish to use it. It is meant to replace all main sheets that exists of this writing with a unified, flexible system that works for all character types.
+The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined and more simple. It also opens up each sheet to be dynamic with the possibilty to costomize it so it fits most tables that wish to use it. It is meant to replace all main sheets that exists of this writing with a unified, flexible system that works for all character types all while the old items used by the old Actor types still work with the new one.
 
 ---
 
@@ -19,22 +19,16 @@ The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined
 
 # How does this work?
 
-PC Actor is a **modern character sheet system** that uses Foundry VTT's latest sheet architecture (ActorSheetV2). Instead of having separate sheet types for each character type (Mortal, Vampire, Werewolf, etc.), PC Actor provides a single, unified sheet that adapts to your character's type.
+Each PC Actor as it is created within Foundry it starts out blank. No abilities, no advantages - nothing. So then next step you add what is called a Splat item, either from the system Compendium or you create your own version. You want to use some other ability than the normal? Add it! You want your werewolves to have humanity? Add it! The compendium not only house the typical splat items but also the normal abilities and advantages used by these Splat items, and if they don't exist - just create them. 
 
-## How It Works
+As time goes by more and more types of Splat items will be released until all existing types of sheets has their own Splat item and by that time it will be time to retire the old sheets. Up till then, the old sheets stays and a while before their removal a tool will exist to convert old sheets into the new ones but until then you can use both types without problem. 
 
 **Character Type Configuration:**
 - PC Actor starts as a generic character sheet
 - You add a **Splat Item** to define your character type
 - The sheet automatically adapts to show the right fields, abilities, and features
 - All character types use the same interface, just with different content
-
-**Benefits:**
-- Consistent interface across all character types
-- Easier to learn (one sheet system instead of many)
-- Better performance with modern architecture
-- More flexible for custom character types
-- Future-proof for upcoming Foundry versions
+- All types of actors uses the same old items
 
 ---
 
