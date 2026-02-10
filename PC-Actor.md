@@ -34,7 +34,7 @@ As time goes by more and more types of Splat items will be released until all ex
 
 # Getting Started
 
-So you want to create a character? Easy! At the moment PC Actor supports sheets for Vampire the Masquerade, Werewolf the Apocalypse and Mage the Ascension.
+So you want to create a character? Easy! At the moment PC Actor supports sheets for Vampire the Masquerade, Werewolf the Apocalypse, Mage the Ascension and Mortals.
 
 ## Step 1: Create a PC Actor
 
@@ -47,7 +47,7 @@ So you want to create a character? Easy! At the moment PC Actor supports sheets 
 **This is the most important step!**
 
 1. Open your PC Actor sheet
-2. Find a **Splat Item** in compendiums 
+2. Find a **Splat Item** you wish to use (either from the compendium or in your world)
 3. **Drag and drop** the Splat Item onto your character sheet
 4. The sheet will automatically configure for that character type
 
@@ -55,21 +55,21 @@ So you want to create a character? Easy! At the moment PC Actor supports sheets 
 - Your character will be a generic "Mortal" by default
 - Many features won't be available
 - Character type-specific fields won't appear
+- You need to add abilities and advantages manually
 
 **With a Splat Item:**
 - Character type is configured (Vampire, Werewolf, Mage, etc.)
 - All appropriate abilities and advantages are added
 - Character type-specific bio fields appear
-- Powers system is configured correctly
+- Powers adn Features is configured correctly
 
 ## Step 3: Customize Your Character
 
 Once you've added a Splat Item, you can:
 - Fill in bio information
 - Set attribute and ability values
-- Add powers (Disciplines, Gifts, Spheres, etc.)
+- Add powers (Disciplines, Gifts, Rotes, etc.)
 - Add equipment and weapons
-- Configure character settings
 
 ---
 
