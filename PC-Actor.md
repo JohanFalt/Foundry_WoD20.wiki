@@ -79,14 +79,18 @@ PC Actor has **8 main tabs** that organize all character information:
 
 ## Sheet Icons
 
-This icon opens up the [Bio tab](#bio-tab)  
-This icon opens up the [Stats tab](#stats-tab)  
-This icon opens up the [Power tab](#power-tab)  
-This icon opens up the [Combat tab](#combat-tab)  
-This icon opens up the [Gear tab](#gears-tab)  
-This icon opens up the [Features tab](#features-tab)  
-This icon opens up the [Effects tab](#effects-tab)  
-This icon opens up the [Settings tab](#settings-tab)  
+<img src="https://github.com/user-attachments/assets/89aff704-a36e-4f53-aac6-81a2d96bdb1e" width="25px"> Unlocks the sheet so it can be edited
+<img src="https://github.com/user-attachments/assets/b6e4869d-f8ce-48b3-b5f2-27a5d0571c1e" width="25px"> This icon opens up the [Bio tab](#bio-tab)  
+<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Stats tab](#stats-tab)  
+<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Power tab](#power-tab)  
+<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Combat tab](#combat-tab)  
+<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Gear tab](#gears-tab)  
+<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Features tab](#features-tab)  
+<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Effects tab](#effects-tab)  
+<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Settings tab](#settings-tab)  
+<img src="https://github.com/user-attachments/assets/c768bcc4-25b0-4ad7-b975-83ee151885ac" width="25px"> This icon opens up this Wiki page
+
+
 
 ## Macro Icons
 
