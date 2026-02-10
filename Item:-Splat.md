@@ -76,6 +76,14 @@ Once you've added a Splat Item, you're ready to:
 
 A Splat Item contains everything needed to configure your character type. Here's what you get:
 
+### ✅ Bio Fields
+
+**Character type-specific bio fields:**
+- Fields that appear on the Bio tab
+- Different for each character type
+- Vampires have different fields than werewolves, etc.
+- Includes text inputs, dropdowns, and rich text editors
+
 ### ✅ Abilities
 
 **Pre-configured abilities organized by type:**
@@ -112,14 +120,6 @@ These are all configured with the right settings and grouped properly.
 - The Splat Item tells the system which powers are valid for your character type
 - You add powers separately by dragging Power items onto your character
 - The system knows which powers work with your splat type
-
-### ✅ Bio Fields
-
-**Character type-specific bio fields:**
-- Fields that appear on the Bio tab
-- Different for each character type
-- Vampires have different fields than werewolves, etc.
-- Includes text inputs, dropdowns, and rich text editors
 
 ### ✅ Settings
 
