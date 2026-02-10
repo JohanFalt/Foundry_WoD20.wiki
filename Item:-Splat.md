@@ -70,64 +70,42 @@ Once you've added a Splat Item, you're ready to:
 - Add powers (Disciplines, Gifts, Rotes, etc.)
 - Add equipment and weapons
 
+### Finish tip
+
+If you feel that it seems a bit much to always drag an Splat item each time you want to create a NPC then create one then use that actor as the Base Vampire from which you duplicates all other vampires from.
+
 ---
 
 ## What's Inside a Splat Item
 
 A Splat Item contains everything needed to configure your character type. Here's what you get:
 
-### ✅ Bio Fields
+### Game settings
+- What type of creature/game it represent.
+- If it is a variant of that creature, e.g ghoul of the mortal type.
+- What era selected.
+
+### Abilities
+
+- What **Talents**, **Skills** and **Knowledges** abilities used. These are from the WoD - Character creation / Talents, Skills and Knowledge compendiums.
+
+### Features
+
+- What advantages used. These are from the Character creation / Advantages compendium.
+- Any shapes the type uses.
+- Any automatic powers.
+- Health levels and rules.
+- Soak settings
+
+## What's NOT inside a Splat Item
+
+### Bio Fields
 
 **Character type-specific bio fields:**
 - Fields that appear on the Bio tab
 - Different for each character type
 - Vampires have different fields than werewolves, etc.
 - Includes text inputs, dropdowns, and rich text editors
-
-### ✅ Abilities
-
-**Pre-configured abilities organized by type:**
-- **Talents** - Natural abilities like Alertness, Athletics, Brawl
-- **Skills** - Learned abilities like Drive, Etiquette, Melee
-- **Knowledges** - Academic abilities like Academics, Computer, Investigation
-
-Each ability comes ready to use with proper settings and maximum ratings.
-
-### ✅ Advantages
-
-**Character advantages automatically added:**
-- **Willpower** - Your character's mental fortitude
-- **Virtues** - Character-specific virtues (like Conscience, Self-Control, Courage)
-- **Renown** - For werewolves
-- **Quintessence** - For mages
-- And other advantages depending on your character type
-
-These are all configured with the right settings and grouped properly.
-
-### ✅ Features
-
-**Splat-specific features:**
-- Special traits unique to your character type
-- For werewolves: shapes you can take
-- For vampires: generation and clan features
-- For mages: resonance types
-- And more depending on your splat
-
-### ⚠️ Powers
-
-**Important:** Powers are **not automatically added** when you add a Splat Item.
-
-- The Splat Item tells the system which powers are valid for your character type
-- You add powers separately by dragging Power items onto your character
-- The system knows which powers work with your splat type
-
-### ✅ Settings
-
-**Automatic configuration:**
-- Maximum values for attributes and abilities
-- Health level setup
-- Soak settings for different damage types
-- Character type-specific settings
 
 ---
 
