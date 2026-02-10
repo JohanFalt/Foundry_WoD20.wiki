@@ -17,34 +17,14 @@ When you drag a Splat Item onto your PC Actor, it instantly configures your char
 
 ## Page content
 
-1. [How does this work?](#how-does-this-work)
-2. [Getting Started](#getting-started)
-3. [What's Inside a Splat Item](#whats-inside-a-splat-item)
-4. [Changing Character Types](#changing-character-types)
-5. [Tips and Best Practices](#tips-and-best-practices)
-6. [Troubleshooting](#troubleshooting)
+1. [Getting Started](#getting-started)
+2. [What's Inside a Splat Item](#whats-inside-a-splat-item)
+3. [Changing Character Types](#changing-character-types)
+4. [Tips and Best Practices](#tips-and-best-practices)
+5. [Troubleshooting](#troubleshooting)
 
 ---
 
-## How does this work?
-
-Your PC Actor starts completely blank - no abilities, no advantages, nothing. It's just an empty character sheet waiting to be configured.
-
-**Here's the magic:**
-
-1. **Create a PC Actor** - You get a blank sheet
-2. **Add a Splat Item** - Drag it from the compendium onto your character
-3. **Everything configures automatically** - Abilities, advantages, features, and settings all appear instantly
-
-The Splat Item is like a blueprint that tells your character "you're a vampire" or "you're a werewolf" and then sets up everything that character type needs. It's all done automatically - you don't need to manually add abilities or configure settings.
-
-**Why this is better:**
-- ✅ One unified system for all character types
-- ✅ Easy to customize - add your own abilities if you want
-- ✅ Works with all existing items from the old sheets
-- ✅ Future-proof for Foundry v16 and beyond
-
----
 
 ## Getting Started
 
