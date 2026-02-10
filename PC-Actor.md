@@ -34,12 +34,13 @@ As time goes by more and more types of Splat items will be released until all ex
 
 # Getting Started
 
+So you want to create a character? Easy! At the moment PC Actor supports sheets for Vampire the Masquerade, Werewolf the Apocalypse and Mage the Ascension.
+
 ## Step 1: Create a PC Actor
 
 1. In Foundry VTT, click the **Actors** tab in the sidebar
-2. Click **Create Actor** (or use the + button)
-3. The new actor will be created as a **PC** type by default
-4. Give your character a name
+2. Click **Create Actor** and select the PC actor type
+3. Give your character a name
 
 ## Step 2: Add a Splat Item
 
