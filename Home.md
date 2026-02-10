@@ -6,8 +6,6 @@ Given the nature of the it is vast with many different sheets to use and even if
 
 This means that before it is used you might need to check how different features in the system is thought to work as these are the same regardless what sheet you use. The only exception is the Spirit Sheet which is somewhat different from the others.
 
-If you like this system and have the money for a cup of coffee to spare please concider to buy me a cup.
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanfk)
 
 [PC Actor](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor)
 
