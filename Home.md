@@ -6,11 +6,11 @@ Given the nature of the it is vast with many different sheets to use and even if
 
 This means that before it is used you might need to check how different features in the system is thought to work as these are the same regardless what sheet you use.
 
-# Sheets
+# Actor types
 
 [PC Actor](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor)
 
-# Old Sheets
+# Old actor types
 
 [Vampire the Masquerade](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade)
 
