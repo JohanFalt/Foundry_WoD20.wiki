@@ -4,7 +4,7 @@ This system is a fan-built system not supported by Paradox in any way more than 
 
 Given the nature of the it is vast with many different sheets to use and even if World of Darkness' games have a lot in common each game has its changes and nicks and picks. With this in mind I have tried to keep the system as a whole to use the same mechanics all around as far as I can and given the restrains Foundry VTT has.
 
-This means that before it is used you might need to check how different features in the system is thought to work as these are the same regardless what sheet you use. The only exception is the Spirit Sheet which is somewhat different from the others.
+This means that before it is used you might need to check how different features in the system is thought to work as these are the same regardless what sheet you use.
 
 
 [PC Actor](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor)
