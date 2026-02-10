@@ -2,13 +2,6 @@
 
 The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined and more simple. It also opens up each sheet to be dynamic with the possibilty to costomize it so it fits most tables that wish to use it. It is meant to replace all main sheets that exists of this writing with a unified, flexible system that works for all character types.
 
-**Key Features:**
-- ✅ **Universal System** - One sheet type for all character types
-- ✅ **Splat-Based Configuration** - Character type determined by Splat Items
-- ✅ **Modern Interface** - Improved performance and user experience
-- ✅ **Future-Proof** - Built on Foundry's latest sheet architecture
-- ✅ **Flexible** - Supports all World of Darkness character types
-
 ---
 
 # Page content
