@@ -79,7 +79,7 @@ PC Actor has **8 main tabs** that organize all character information:
 
 ## Sheet Icons
 
-This icon opens up the [Bio tab](bio-tab)
+This icon opens up the [Bio tab](#bio-tab)
 
 ## Macro Icons
 
