@@ -177,51 +177,36 @@ Weapons are devided into three different types - natural weapons, melee weapons 
 **Contains:**
 - **Backgrounds** (Resources, Contacts, Allies, etc.)
 - **Merits** and **Flaws**
-- **Splat-specific features** (like werewolf shapes)
-- **Custom features** you create
-
-**How to use:**
-- Drag feature items onto your character
-- Features can have values (dots) and descriptions
-- Some features are added automatically by Splat Items
-- Create custom features for unique character elements
+- **Custom features and trait** you create
 
 [Back](#sheet-icons)
+
 
 ## Effects tab
 
 **Purpose:** Active effects and conditions
 
 **Contains:**
-- Active status effects
+- List of status effects
 - Temporary bonuses/penalties
-- Conditions affecting the character
-- Spell effects (if applicable)
 
 **How to use:**
-- Effects are typically added automatically by the system
-- Some effects come from powers or items
-- Effects can modify attributes, abilities, or other stats
+- Effects are typically added automatically by items that have these configurated to itself, the effect is activates as the item is activated (e.g powers)
+- Lists bonus items added to the sheet
 
 [Back](#sheet-icons)
+
 
 ## Settings tab
 
 **Purpose:** Character-specific settings and configuration
 
 **Contains:**
-- **Era settings** (Modern, Dark Ages, Victorian, etc.)
-- **Variant settings** (character type variants)
 - **Display options** (what's visible on the sheet)
 - **Game-specific settings** (rules variations)
-- **Permission settings** (who can view/edit)
-
-**How to use:**
-- Adjust settings to match your game
-- Some settings are set automatically by Splat Items
-- Customize visibility and permissions as needed
 
 [Back](#sheet-icons)
+
 
 ---
 
