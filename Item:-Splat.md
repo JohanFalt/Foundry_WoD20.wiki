@@ -18,7 +18,8 @@ When you drag a Splat Item onto your PC Actor, it instantly configures your char
 ## Page content
 
 1. [Getting Started](#getting-started)
-2. [What's Inside a Splat Item](#whats-inside-a-splat-item)
+2. [What's inside a Splat Item](#whats-inside-a-splat-item)
+2. [What's NOT inside a Splat Item](#whats-not-inside-a-splat-item)
 3. [Changing Character Types](#changing-character-types)
 4. [Tips and Best Practices](#tips-and-best-practices)
 5. [Troubleshooting](#troubleshooting)
