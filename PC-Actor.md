@@ -80,6 +80,13 @@ PC Actor has **8 main tabs** that organize all character information:
 ## Sheet Icons
 
 This icon opens up the [Bio tab](#bio-tab)
+This icon opens up the [Stats tab](#stats-tab)
+This icon opens up the [Power tab](#power-tab)
+This icon opens up the [Combat tab](#combat-tab)
+This icon opens up the [Gear tab](#gears-tab)
+This icon opens up the [Features tab](#features-tab)
+This icon opens up the [Effects tab](#effects-tab)
+This icon opens up the [Settings tab](#settings-tab)
 
 ## Macro Icons
 
@@ -105,7 +112,7 @@ This icon opens up the [Bio tab](#bio-tab)
 
 [Back](#sheet-icons)
 
-## ✅ Stats Tab
+## Stats tab
 
 **Purpose:** Core character statistics
 
@@ -132,7 +139,7 @@ This icon opens up the [Bio tab](#bio-tab)
 
 [Back](#sheet-icons)
 
-## ✅ Powers Tab
+## Power tab
 
 **Purpose:** Character powers and supernatural abilities
 
@@ -156,7 +163,7 @@ This icon opens up the [Bio tab](#bio-tab)
 
 [Back](#sheet-icons)
 
-## ✅ Combat Tab
+## Combat tab
 
 **Purpose:** Combat-related information
 
@@ -176,7 +183,7 @@ This icon opens up the [Bio tab](#bio-tab)
 
 [Back](#sheet-icons)
 
-## ✅ Gear Tab
+## Gear tab
 
 **Purpose:** Equipment and items
 
@@ -193,7 +200,7 @@ This icon opens up the [Bio tab](#bio-tab)
 
 [Back](#sheet-icons)
 
-## ✅ Features Tab
+## Features tab
 
 **Purpose:** Backgrounds, Merits, Flaws, and other features
 
@@ -211,7 +218,7 @@ This icon opens up the [Bio tab](#bio-tab)
 
 [Back](#sheet-icons)
 
-## ✅ Effects Tab
+## Effects tab
 
 **Purpose:** Active effects and conditions
 
@@ -228,7 +235,7 @@ This icon opens up the [Bio tab](#bio-tab)
 
 [Back](#sheet-icons)
 
-## ✅ Settings Tab
+## Settings tab
 
 **Purpose:** Character-specific settings and configuration
 
