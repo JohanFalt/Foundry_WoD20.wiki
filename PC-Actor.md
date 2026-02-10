@@ -98,46 +98,29 @@ This icon opens up the [Settings tab](#settings-tab)
 - Profile image
 - Basic info (Name, Nature, Demeanor, Concept, Derangement)
 - Appearance, Background, Roleplay Tips (rich text editors)
-- **Splat-specific fields** (varies by character type):
-  - **Vampire**: Clan, Generation, Sect
-  - **Werewolf**: Breed, Auspice, Tribe, Pack, Totem
-  - **Mage**: Tradition, Essence, Focus, Affiliation, Sect
-  - And more depending on your splat type
-
-**How to use:**
-- Click the **Bio** tab icon in the navigation
-- Fill in text fields directly
-- Use rich text editors for longer descriptions
-- Splat-specific fields appear automatically based on your Splat Item
+- Splat-specific fields depending on selected Splat item
 
 [Back](#sheet-icons)
+
 
 ## Stats tab
 
 **Purpose:** Core character statistics
 
 **Contains:**
-- **Attributes** (Physical, Social, Mental)
-  - Strength, Dexterity, Stamina
-  - Charisma, Manipulation, Appearance
-  - Intelligence, Wits, Resolve
-- **Abilities** (Talents, Skills, Knowledges)
-  - Organized by category
-  - Dot counters for values
-  - Specialties support
-- **Advantages**
-  - Willpower, Virtues, Renown, Quintessence, etc.
-  - Varies by character type
-- **Health Levels**
-  - Bashing, Lethal, Aggravated damage tracking
+- Attributes
+- Abilities
+- Advantages
+- Health Levels
 
 **How to use:**
 - Click dots to set attribute/ability values
 - Right-click dots to clear values
 - Click ability names to roll dice
-- Advantages appear automatically based on your Splat Item
+- Abilities and Advantages depending on selected Splat item
 
 [Back](#sheet-icons)
+
 
 ## Power tab
 
