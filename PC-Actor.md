@@ -12,7 +12,6 @@ The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined
 4. [Working with Splat Items](#working-with-splat-items)
 5. [Tips and Best Practices](#tips-and-best-practices)
 6. [Troubleshooting](#troubleshooting)
-7. [Summary](#summary)
 
 ---
 
@@ -351,8 +350,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 | Issue | Solution |
 |-------|----------|
 | No Splat Item added | Add a Splat Item to configure your character type |
-| Sheet not rendered | Try closing and reopening the sheet |
-| Permissions issue | Check that you have permission to view the actor |
+| Sheet not rendered | Log in and out from Foundry |
 
 ## ❌ Abilities or Advantages Missing
 
@@ -366,19 +364,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 | Wrong Splat Item | Verify you're using the correct Splat Item |
 | Incomplete Splat Item | Check if the Splat Item has all expected content |
 | Not part of base splat | Some abilities might need to be added manually |
-
-## ❌ Powers Not Appearing Correctly
-
-**Problem:** Powers don't show up or are organized incorrectly.
-
-**Possible causes and solutions:**
-
-| Issue | Solution |
-|-------|----------|
-| Powers not added | Drag Power items onto your character |
-| Wrong power type | Verify powers match your character type |
-| Parent power missing | Some powers require parent powers (e.g., Discipline powers need Disciplines) |
-| Sheet needs refresh | Try closing and reopening the sheet |
+| Fields hidden | Fields might be hidden based on sheet settings |
 
 ## ❌ Bio Fields Not Showing
 
@@ -391,7 +377,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 | Splat Item not added | Add a Splat Item to enable splat-specific fields |
 | Wrong tab | Make sure you're on the Bio tab |
 | View permissions | Check that you have permission to view bio information |
-| Fields hidden | Some fields might be hidden based on view settings |
+| Fields hidden | Fields might be hidden based on sheet settings |
 
 ## ❌ Can't Edit Character
 
@@ -418,45 +404,3 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 | Browser performance | Try a different browser or clear cache |
 | Foundry version | Ensure you're using a compatible Foundry version |
 | System version | Update to the latest system version |
-
----
-
-# Summary
-
-PC Actor is the **modern character sheet system** for World of Darkness in Foundry VTT. It provides a unified interface for all character types, configured through Splat Items.
-
-**Key Points:**
-
-| Point | Description |
-|-------|-------------|
-| ✅ **Universal System** | One sheet type for all character types |
-| ✅ **Splat-Based** | Character type configured via Splat Items |
-| ✅ **Modern Architecture** | Built on Foundry's latest sheet system |
-| ✅ **Future-Proof** | Will continue to be supported in future Foundry versions |
-| ⚠️ **Migration Status** | Some character types have partial feature support |
-
-**Getting Started:**
-1. Create a **PC Actor**
-2. Add a **Splat Item** to define character type
-3. Customize your character
-4. Add powers, equipment, and features as needed
-
-**Tabs Overview:**
-- **Bio**: Character background and roleplaying info
-- **Stats**: Attributes, abilities, advantages, health
-- **Powers**: Supernatural abilities (dynamically organized)
-- **Combat**: Weapons, armor, combat stats
-- **Gear**: Equipment and items
-- **Features**: Backgrounds, merits, flaws
-- **Effects**: Active conditions
-- **Settings**: Character configuration
-
-**Remember:**
-- ✅ Always add Splat Item first
-- ✅ Use compendium Splat Items when possible
-- ✅ Powers are automatically organized
-- ⚠️ Backup before changing Splat Items
-- ⚠️ Check feature support for your character type
-
-PC Actor provides a **flexible, modern, and future-proof** way to create and manage World of Darkness characters in Foundry VTT!
-
