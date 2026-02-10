@@ -30,3 +30,7 @@ Demon the Fallen
 Changeing Breeds
 
 Creature
+
+If you like this system and have the money for a cup of coffee to spare please concider to buy me a cup.
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanfk)
+
