@@ -1,6 +1,6 @@
 # Overview
 
-**PC Actor** is the modern character sheet system for the World of Darkness Foundry VTT system. It's designed to replace the older legacy character sheets (Mortal, Vampire, Werewolf, Mage, etc.) with a unified, flexible system that works for all character types.
+The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined and more simple. It also opens up each sheet to be dynamic with the possibilty to costomize it so it fits most tables that wish to use it. It is meant to replace all main sheets that exists of this writing with a unified, flexible system that works for all character types.
 
 **Key Features:**
 - ✅ **Universal System** - One sheet type for all character types
@@ -11,9 +11,9 @@
 
 ---
 
-# Innehållsförteckning
+# Page content
 
-1. [What is PC Actor?](#what-is-pc-actor)
+1. [How does this work?](#how-does-it-work)
 2. [PC Actor vs Legacy Sheets](#pc-actor-vs-legacy-sheets)
 3. [Getting Started](#getting-started)
 4. [Character Sheet Tabs](#character-sheet-tabs)
@@ -24,7 +24,7 @@
 
 ---
 
-# What is PC Actor?
+# How does this work?
 
 PC Actor is a **modern character sheet system** that uses Foundry VTT's latest sheet architecture (ActorSheetV2). Instead of having separate sheet types for each character type (Mortal, Vampire, Werewolf, etc.), PC Actor provides a single, unified sheet that adapts to your character's type.
 
