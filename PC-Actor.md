@@ -103,6 +103,8 @@ This icon opens up the [Bio tab](#bio-tab)
 - Use rich text editors for longer descriptions
 - Splat-specific fields appear automatically based on your Splat Item
 
+[Back](#sheet-icons)
+
 ## ✅ Stats Tab
 
 **Purpose:** Core character statistics
@@ -128,6 +130,8 @@ This icon opens up the [Bio tab](#bio-tab)
 - Click ability names to roll dice
 - Advantages appear automatically based on your Splat Item
 
+[Back](#sheet-icons)
+
 ## ✅ Powers Tab
 
 **Purpose:** Character powers and supernatural abilities
@@ -150,6 +154,8 @@ This icon opens up the [Bio tab](#bio-tab)
 - Click power names to roll or view details
 - Powers are organized hierarchically (parent powers with child powers)
 
+[Back](#sheet-icons)
+
 ## ✅ Combat Tab
 
 **Purpose:** Combat-related information
@@ -168,6 +174,8 @@ This icon opens up the [Bio tab](#bio-tab)
 - Click weapon names to roll attacks
 - Armor provides automatic protection bonuses
 
+[Back](#sheet-icons)
+
 ## ✅ Gear Tab
 
 **Purpose:** Equipment and items
@@ -182,6 +190,8 @@ This icon opens up the [Bio tab](#bio-tab)
 - Drag items from compendiums or create new ones
 - Organize items in containers
 - Items can have special properties and bonuses
+
+[Back](#sheet-icons)
 
 ## ✅ Features Tab
 
@@ -199,6 +209,8 @@ This icon opens up the [Bio tab](#bio-tab)
 - Some features are added automatically by Splat Items
 - Create custom features for unique character elements
 
+[Back](#sheet-icons)
+
 ## ✅ Effects Tab
 
 **Purpose:** Active effects and conditions
@@ -213,6 +225,8 @@ This icon opens up the [Bio tab](#bio-tab)
 - Effects are typically added automatically by the system
 - Some effects come from powers or items
 - Effects can modify attributes, abilities, or other stats
+
+[Back](#sheet-icons)
 
 ## ✅ Settings Tab
 
@@ -229,6 +243,8 @@ This icon opens up the [Bio tab](#bio-tab)
 - Adjust settings to match your game
 - Some settings are set automatically by Splat Items
 - Customize visibility and permissions as needed
+
+[Back](#sheet-icons)
 
 ---
 
