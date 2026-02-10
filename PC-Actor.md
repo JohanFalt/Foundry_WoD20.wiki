@@ -79,10 +79,10 @@ PC Actor has **8 main tabs** that organize all character information:
 
 ## Sheet Icons
 
-<img src="https://github.com/user-attachments/assets/89aff704-a36e-4f53-aac6-81a2d96bdb1e" width="25px"> Unlocks the sheet so it can be edited
+<img src="https://github.com/user-attachments/assets/89aff704-a36e-4f53-aac6-81a2d96bdb1e" width="25px"> Unlocks the sheet so it can be edited  
 <img src="https://github.com/user-attachments/assets/b6e4869d-f8ce-48b3-b5f2-27a5d0571c1e" width="25px"> This icon opens up the [Bio tab](#bio-tab)  
-<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Stats tab](#stats-tab)  
-<img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Power tab](#power-tab)  
+<img src="https://github.com/user-attachments/assets/a13924e1-563e-4501-a4d8-d5a4fd2f67b6" width="25px"> This icon opens up the [Stats tab](#stats-tab)  
+<img src="https://github.com/user-attachments/assets/9e43268d-8725-4a6d-81dc-b6b003052a99" width="25px"> This icon opens up the [Power tab](#power-tab) - each splat has its own icon, e.g: <img src="https://github.com/user-attachments/assets/52130b37-6962-441e-8687-33e5f60c9b8a" width="25px">  <img src="https://github.com/user-attachments/assets/6d42b068-26c8-4860-85d7-1020e2fda453" width="25px">  <img src="https://github.com/user-attachments/assets/b82c1ab5-090d-42f9-b7e3-5baced75b5d3" width="25px">  
 <img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Combat tab](#combat-tab)  
 <img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Gear tab](#gears-tab)  
 <img src="https://github.com/user-attachments/assets/74e53978-98ff-4591-974a-70a920a43c26" width="25px"> This icon opens up the [Features tab](#features-tab)  
