@@ -7,13 +7,11 @@ A **Splat Item** is what transforms your blank PC Actor into a specific characte
 When you drag a Splat Item onto your PC Actor, it instantly configures your character sheet with all the right abilities, advantages, and features for that character type. No manual setup required!
 
 **Available Character Types:**
-- ✅ **Mortal** - Human characters (also includes ghouls, kinfolk, and sorcerers)
-- ✅ **Vampire** - The undead children of Caine (also includes Kindred of the East)
-- ✅ **Werewolf** - The Garou and their shapeshifting kin
-- ✅ **Mage** - Awakened sorcerers and mystics
-- 🔜 **Changeling** - Coming soon
-- 🔜 **Hunter** - Coming soon
-- And more World of Darkness character types in development
+- **Mortal** - Human characters (also includes ghouls, kinfolk, and sorcerers)
+- **Vampire** - (also includes Kindred of the East)
+- **Werewolf**
+- **Mage**
+- More World of Darkness character types in development
 
 ---
 
