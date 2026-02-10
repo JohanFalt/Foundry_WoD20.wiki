@@ -13,7 +13,7 @@ The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined
 
 # Page content
 
-1. [How does this work?](#how-does-it-work?)
+1. [How does this work?](#how-does-this-work)
 2. [PC Actor vs Legacy Sheets](#pc-actor-vs-legacy-sheets)
 3. [Getting Started](#getting-started)
 4. [Character Sheet Tabs](#character-sheet-tabs)
