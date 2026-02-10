@@ -83,7 +83,7 @@ This icon opens up the [Bio tab](#bio-tab)
 
 ## Macro Icons
 
-## ✅ Bio Tab
+## Bio tab
 
 **Purpose:** Character background and roleplaying information
 
