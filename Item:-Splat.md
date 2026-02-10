@@ -35,41 +35,32 @@ So you want to create a character? Here's how to add a Splat Item to your PC Act
 Splat Items are stored in the **Compendium Packs**. You can find them organized by game type.
 
 **Where to look:**
-1. Click the **📚 Compendium Packs** icon in the Foundry sidebar
-2. Browse through the available compendiums
-3. Look for compendiums named after character types (like "Vampire" or "Werewolf")
-4. Inside each compendium, you'll find Splat Items ready to use
+1. Click the **Compendium** icon in the Foundry sidebar
+2. Open the WoD - Character creation
+3. Open the Splat folder, inside they are listed by game and there exist one version per era within each game
 
-**Tip:** System compendiums are usually the most complete and up-to-date versions.
 
 ### Step 2: Add the Splat Item to Your Character
 
 **This is the most important step!**
 
-1. Open your **PC Actor** sheet (make sure it's a PC Actor, not a Creature)
-2. Find the Splat Item you want to use (from a compendium or your world items)
+1. Open your **PC Actor** sheet (only PC Actor will work)
+2. Find the Splat Item you want to use (from the compendium or your world items)
 3. **Drag and drop** the Splat Item onto your character sheet
 4. Wait for the notification - the system will configure everything automatically
 5. Your character sheet is now set up for that character type!
-
-**What happens:**
-- ✅ All abilities are added (Talents, Skills, Knowledges)
-- ✅ Advantages are configured (Willpower, Virtues, etc.)
-- ✅ Character type-specific features appear
-- ✅ Bio fields update to match your character type
-- ✅ Settings are configured automatically
 
 **Without a Splat Item:**
 - Your character will be a generic "Mortal" by default
 - Many features won't be available
 - Character type-specific fields won't appear
-- You'll need to add abilities and advantages manually
+- You need to add abilities and advantages manually
 
 **With a Splat Item:**
-- Character type is fully configured
-- All appropriate abilities and advantages are ready
+- Character type is configured (Vampire, Werewolf, Mage, etc.)
+- All appropriate abilities and advantages are added
 - Character type-specific bio fields appear
-- Powers and features are configured correctly
+- Powers adn Features is configured correctly
 
 ### Step 3: Start Playing!
 
