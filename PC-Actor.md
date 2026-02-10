@@ -79,14 +79,14 @@ PC Actor has **8 main tabs** that organize all character information:
 
 ## Sheet Icons
 
-This icon opens up the [Bio tab](#bio-tab)
-This icon opens up the [Stats tab](#stats-tab)
-This icon opens up the [Power tab](#power-tab)
-This icon opens up the [Combat tab](#combat-tab)
-This icon opens up the [Gear tab](#gears-tab)
-This icon opens up the [Features tab](#features-tab)
-This icon opens up the [Effects tab](#effects-tab)
-This icon opens up the [Settings tab](#settings-tab)
+This icon opens up the [Bio tab](#bio-tab)  
+This icon opens up the [Stats tab](#stats-tab)  
+This icon opens up the [Power tab](#power-tab)  
+This icon opens up the [Combat tab](#combat-tab)  
+This icon opens up the [Gear tab](#gears-tab)  
+This icon opens up the [Features tab](#features-tab)  
+This icon opens up the [Effects tab](#effects-tab)  
+This icon opens up the [Settings tab](#settings-tab)  
 
 ## Macro Icons
 
