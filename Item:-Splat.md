@@ -92,9 +92,9 @@ A Splat Item contains everything needed to configure your character type. Here's
 
 ### Features
 
-- What advantages used. These are from the Character creation / Advantages compendium.
-- Any shapes the type uses.
-- Any automatic powers.
+- What advantages used, and what order these are presented. These are from the Character creation / Advantages compendium.
+- Any shapes the type uses, and what order these are presented.
+- Any automatic powers, and what order these are presented.
 - Health levels and rules.
 - Soak settings
 
@@ -102,11 +102,7 @@ A Splat Item contains everything needed to configure your character type. Here's
 
 ### Bio Fields
 
-**Character type-specific bio fields:**
-- Fields that appear on the Bio tab
-- Different for each character type
-- Vampires have different fields than werewolves, etc.
-- Includes text inputs, dropdowns, and rich text editors
+**Character type-specific bio fields** are not something that can be customized at this moment. These are hardcoded into the system based on what type of Splat item that are added.
 
 ---
 
