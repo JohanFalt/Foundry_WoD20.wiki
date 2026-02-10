@@ -1,6 +1,4 @@
-# PC Actor - Modern Character Sheet
-
-## Overview
+# Overview
 
 **PC Actor** is the modern character sheet system for the World of Darkness Foundry VTT system. It's designed to replace the older legacy character sheets (Mortal, Vampire, Werewolf, Mage, etc.) with a unified, flexible system that works for all character types.
 
@@ -13,7 +11,7 @@
 
 ---
 
-## Innehållsförteckning
+# Innehållsförteckning
 
 1. [What is PC Actor?](#what-is-pc-actor)
 2. [PC Actor vs Legacy Sheets](#pc-actor-vs-legacy-sheets)
@@ -26,11 +24,11 @@
 
 ---
 
-## What is PC Actor?
+# What is PC Actor?
 
 PC Actor is a **modern character sheet system** that uses Foundry VTT's latest sheet architecture (ActorSheetV2). Instead of having separate sheet types for each character type (Mortal, Vampire, Werewolf, etc.), PC Actor provides a single, unified sheet that adapts to your character's type.
 
-### How It Works
+## How It Works
 
 **Character Type Configuration:**
 - PC Actor starts as a generic character sheet
@@ -47,9 +45,9 @@ PC Actor is a **modern character sheet system** that uses Foundry VTT's latest s
 
 ---
 
-## PC Actor vs Legacy Sheets
+# PC Actor vs Legacy Sheets
 
-### Comparison
+## Comparison
 
 | Feature | PC Actor | Legacy Sheets |
 |--------|----------|---------------|
@@ -61,7 +59,7 @@ PC Actor is a **modern character sheet system** that uses Foundry VTT's latest s
 | **Flexibility** | ✅ High (easy to add new types) | ⚠️ Limited (requires code changes) |
 | **Consistency** | ✅ Same interface for all | ⚠️ Different interfaces per type |
 
-### When to Use PC Actor
+## When to Use PC Actor
 
 **✅ Use PC Actor when:**
 - Creating new characters
@@ -74,7 +72,7 @@ PC Actor is a **modern character sheet system** that uses Foundry VTT's latest s
 - You need specific legacy features not yet in PC Actor
 - You're migrating characters gradually
 
-### Migration Path
+## Migration Path
 
 **Current Status (Nov 2025):**
 
@@ -90,16 +88,16 @@ PC Actor is a **modern character sheet system** that uses Foundry VTT's latest s
 
 ---
 
-## Getting Started
+# Getting Started
 
-### Step 1: Create a PC Actor
+## Step 1: Create a PC Actor
 
 1. In Foundry VTT, click the **Actors** tab in the sidebar
 2. Click **Create Actor** (or use the + button)
 3. The new actor will be created as a **PC** type by default
 4. Give your character a name
 
-### Step 2: Add a Splat Item
+## Step 2: Add a Splat Item
 
 **This is the most important step!**
 
@@ -119,7 +117,7 @@ PC Actor is a **modern character sheet system** that uses Foundry VTT's latest s
 - Character type-specific bio fields appear
 - Powers system is configured correctly
 
-### Step 3: Customize Your Character
+## Step 3: Customize Your Character
 
 Once you've added a Splat Item, you can:
 - Fill in bio information
@@ -130,11 +128,11 @@ Once you've added a Splat Item, you can:
 
 ---
 
-## Character Sheet Tabs
+# Character Sheet Tabs
 
 PC Actor has **8 main tabs** that organize all character information:
 
-### ✅ Bio Tab
+## ✅ Bio Tab
 
 **Purpose:** Character background and roleplaying information
 
@@ -154,7 +152,7 @@ PC Actor has **8 main tabs** that organize all character information:
 - Use rich text editors for longer descriptions
 - Splat-specific fields appear automatically based on your Splat Item
 
-### ✅ Stats Tab
+## ✅ Stats Tab
 
 **Purpose:** Core character statistics
 
@@ -179,7 +177,7 @@ PC Actor has **8 main tabs** that organize all character information:
 - Click ability names to roll dice
 - Advantages appear automatically based on your Splat Item
 
-### ✅ Powers Tab
+## ✅ Powers Tab
 
 **Purpose:** Character powers and supernatural abilities
 
@@ -201,7 +199,7 @@ PC Actor has **8 main tabs** that organize all character information:
 - Click power names to roll or view details
 - Powers are organized hierarchically (parent powers with child powers)
 
-### ✅ Combat Tab
+## ✅ Combat Tab
 
 **Purpose:** Combat-related information
 
@@ -219,7 +217,7 @@ PC Actor has **8 main tabs** that organize all character information:
 - Click weapon names to roll attacks
 - Armor provides automatic protection bonuses
 
-### ✅ Gear Tab
+## ✅ Gear Tab
 
 **Purpose:** Equipment and items
 
@@ -234,7 +232,7 @@ PC Actor has **8 main tabs** that organize all character information:
 - Organize items in containers
 - Items can have special properties and bonuses
 
-### ✅ Features Tab
+## ✅ Features Tab
 
 **Purpose:** Backgrounds, Merits, Flaws, and other features
 
@@ -250,7 +248,7 @@ PC Actor has **8 main tabs** that organize all character information:
 - Some features are added automatically by Splat Items
 - Create custom features for unique character elements
 
-### ✅ Effects Tab
+## ✅ Effects Tab
 
 **Purpose:** Active effects and conditions
 
@@ -265,7 +263,7 @@ PC Actor has **8 main tabs** that organize all character information:
 - Some effects come from powers or items
 - Effects can modify attributes, abilities, or other stats
 
-### ✅ Settings Tab
+## ✅ Settings Tab
 
 **Purpose:** Character-specific settings and configuration
 
@@ -283,7 +281,7 @@ PC Actor has **8 main tabs** that organize all character information:
 
 ---
 
-## Working with Splat Items
+# Working with Splat Items
 
 Splat Items are **essential** for PC Actor. They define your character type and configure the sheet.
 
@@ -297,7 +295,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 - ✅ Set character settings (health, attributes, etc.)
 - ✅ Add splat-specific features (like werewolf shapes)
 
-### How to Add a Splat Item
+## How to Add a Splat Item
 
 1. **Find a Splat Item:**
    - Open Compendium Packs (📚 icon)
@@ -314,7 +312,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
    - Check that advantages appear (Willpower, etc.)
    - Check that splat-specific bio fields appear in the Bio tab
 
-### Changing Splat Items
+## Changing Splat Items
 
 **⚠️ Important:** Changing splat items will reset many character settings!
 
@@ -333,9 +331,9 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 
 ---
 
-## Tips and Best Practices
+# Tips and Best Practices
 
-### ✅ 1. **Always Add Splat Item First**
+## ✅ 1. **Always Add Splat Item First**
 
 **Recommended workflow:**
 1. Create new PC Actor
@@ -344,14 +342,14 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 
 **Why:** The Splat Item sets up everything your character needs. Adding it first prevents conflicts and ensures all features work correctly.
 
-### ✅ 2. **Use Compendium Splat Items**
+## ✅ 2. **Use Compendium Splat Items**
 
 **Best practice:**
 - Use Splat Items from system compendiums when possible
 - These are usually the most complete and up-to-date
 - Custom Splat Items work, but require more setup
 
-### ✅ 3. **Understand Tab Organization**
+## ✅ 3. **Understand Tab Organization**
 
 **Tab structure:**
 - **Bio**: Roleplaying information
@@ -365,7 +363,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 
 **Tip:** Familiarize yourself with where different information lives. This makes character management much easier.
 
-### ✅ 4. **Powers Are Dynamic**
+## ✅ 4. **Powers Are Dynamic**
 
 **How it works:**
 - PC Actor automatically detects what powers you have
@@ -375,14 +373,14 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 
 **Benefit:** More flexible than legacy sheets. You can mix power types if your game allows it.
 
-### ✅ 5. **Use Drag and Drop**
+## ✅ 5. **Use Drag and Drop**
 
 **Efficient workflow:**
 - Drag items from compendiums directly onto your sheet
 - Works for: Splat Items, Powers, Weapons, Armor, Features, etc.
 - System automatically handles placement and configuration
 
-### ⚠️ 6. **Backup Before Major Changes**
+## ⚠️ 6. **Backup Before Major Changes**
 
 **When to backup:**
 - Before changing Splat Items
@@ -394,7 +392,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 - Use Foundry's export feature
 - Keep copies of important characters
 
-### ✅ 7. **Check Feature Support**
+## ✅ 7. **Check Feature Support**
 
 **Current status:**
 - Mortal: ✅ Fully supported
@@ -409,9 +407,9 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 
 ---
 
-## Troubleshooting
+# Troubleshooting
 
-### ❌ Character Sheet Looks Empty
+## ❌ Character Sheet Looks Empty
 
 **Problem:** After creating a PC Actor, the sheet appears empty or incomplete.
 
@@ -423,7 +421,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 | Sheet not rendered | Try closing and reopening the sheet |
 | Permissions issue | Check that you have permission to view the actor |
 
-### ❌ Abilities or Advantages Missing
+## ❌ Abilities or Advantages Missing
 
 **Problem:** Expected abilities or advantages don't appear on your character.
 
@@ -436,7 +434,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 | Incomplete Splat Item | Check if the Splat Item has all expected content |
 | Not part of base splat | Some abilities might need to be added manually |
 
-### ❌ Powers Not Appearing Correctly
+## ❌ Powers Not Appearing Correctly
 
 **Problem:** Powers don't show up or are organized incorrectly.
 
@@ -449,7 +447,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 | Parent power missing | Some powers require parent powers (e.g., Discipline powers need Disciplines) |
 | Sheet needs refresh | Try closing and reopening the sheet |
 
-### ❌ Bio Fields Not Showing
+## ❌ Bio Fields Not Showing
 
 **Problem:** Splat-specific bio fields don't appear in the Bio tab.
 
@@ -462,7 +460,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 | View permissions | Check that you have permission to view bio information |
 | Fields hidden | Some fields might be hidden based on view settings |
 
-### ❌ Can't Edit Character
+## ❌ Can't Edit Character
 
 **Problem:** Unable to make changes to the character sheet.
 
@@ -475,7 +473,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 | Limited actor | Limited actors have restricted editing |
 | Wrong user role | Verify you have the appropriate user role |
 
-### ❌ Sheet Performance Issues
+## ❌ Sheet Performance Issues
 
 **Problem:** Sheet is slow to load or respond.
 
@@ -490,7 +488,7 @@ Splat Items are **essential** for PC Actor. They define your character type and 
 
 ---
 
-## Summary
+# Summary
 
 PC Actor is the **modern character sheet system** for World of Darkness in Foundry VTT. It provides a unified interface for all character types, configured through Splat Items.
 
