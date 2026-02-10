@@ -20,19 +20,19 @@ This means that before it is used you might need to check how different features
 
 [Mage the Ascension](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Mage-the-Ascension)
 
-Changeling the Dreaming
+[Changeling the Dreaming](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Changeling-the-Dreaming)
 
 Wraith the Oblivion
 
-Hunter the Reckoning
+[Hunter the Reckoning](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Hunter-the-Reckoning)
 
 Mummy the Resurrection
 
 Exalted vs WoD
 
-Demon the Fallen
+[Demon the Fallen](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Demon-the-Fallen)
 
-Changeing Breeds
+[Changeing Breeds](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Changing-Breed)
 
 Creature
 
