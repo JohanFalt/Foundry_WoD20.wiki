@@ -115,40 +115,33 @@ This icon opens up the [Settings tab](#settings-tab)
 
 **How to use:**
 - Click dots to set attribute/ability values
-- Right-click dots to clear values
-- Click ability names to roll dice
-- Abilities and Advantages depending on selected Splat item
+- Click attribute/ability/advantage names to roll dice
+- Left-click dots to add damage to health
+- Right-click dots to clear values on health
 
 [Back](#sheet-icons)
 
 
 ## Power tab
 
-**Purpose:** Character powers and supernatural abilities
+**Purpose:** Character powers and other supernatural abilities
 
 **Contains:**
-- **Vampire**: Disciplines, Paths, Combination Disciplines, Rituals
-- **Werewolf**: Gifts (organized by rank), Rites, Shapes
-- **Mage**: Spheres, Rotes
-- **Other types**: Type-specific powers
-
-**How it works:**
-- Powers are **dynamically detected** based on what's on your character
-- System automatically groups powers by type
-- Hierarchical powers (Disciplines with powers, Gifts by rank) are organized automatically
-- Only power types you actually have are shown
+- Possible shapes the character can take - e.g Werewolves
+- Supernatural powers
+- Features connected to powers - e.g. Mages resonances
 
 **How to use:**
-- Drag **Power items** from compendiums onto your character
-- Powers automatically appear in the correct sections
-- Click power names to roll or view details
-- Powers are organized hierarchically (parent powers with child powers)
+- Click power names to roll dice
 
 [Back](#sheet-icons)
 
+
 ## Combat tab
 
-**Purpose:** Combat-related information
+**Purpose:** Combat-related information and items
+
+Weapons are devided into three different types - natural weapons, melee weapons and ranged weapons.
 
 **Contains:**
 - **Natural Weapons** (claws, fangs, etc.)
@@ -159,29 +152,23 @@ This icon opens up the [Settings tab](#settings-tab)
 - **Conditions** and status effects
 
 **How to use:**
-- Drag weapon and armor items onto your character
-- Weapons appear in appropriate sections
 - Click weapon names to roll attacks
-- Armor provides automatic protection bonuses
+- Click to equip armor to add its bonuses
 
 [Back](#sheet-icons)
+
 
 ## Gear tab
 
-**Purpose:** Equipment and items
+**Purpose:** Equipment and none combat items
 
 **Contains:**
-- General equipment
-- Containers (backpacks, etc.)
+- General equipment and money
 - Items with special properties
-- Magical items (if applicable)
-
-**How to use:**
-- Drag items from compendiums or create new ones
-- Organize items in containers
-- Items can have special properties and bonuses
+- Click item names to roll dice
 
 [Back](#sheet-icons)
+
 
 ## Features tab
 
