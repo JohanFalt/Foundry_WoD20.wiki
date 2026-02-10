@@ -7,13 +7,12 @@ The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined
 # Page content
 
 1. [How does this work?](#how-does-this-work)
-2. [PC Actor vs Legacy Sheets](#pc-actor-vs-legacy-sheets)
-3. [Getting Started](#getting-started)
-4. [Character Sheet Tabs](#character-sheet-tabs)
-5. [Working with Splat Items](#working-with-splat-items)
-6. [Tips and Best Practices](#tips-and-best-practices)
-7. [Troubleshooting](#troubleshooting)
-8. [Summary](#summary)
+2. [Getting Started](#getting-started)
+3. [Character Sheet Tabs](#character-sheet-tabs)
+4. [Working with Splat Items](#working-with-splat-items)
+5. [Tips and Best Practices](#tips-and-best-practices)
+6. [Troubleshooting](#troubleshooting)
+7. [Summary](#summary)
 
 ---
 
@@ -25,53 +24,11 @@ As time goes by more and more types of Splat items will be released until all ex
 
 **Character Type Configuration:**
 - PC Actor starts as a generic character sheet
-- You add a **Splat Item** to define your character type
+- Drag and drop a **Splat Item** either from the compendium or create your own to define your character type (see [Working with Splat Items](#working-with-splat-items))
 - The sheet automatically adapts to show the right fields, abilities, and features
 - All character types use the same interface, just with different content
 - All types of actors uses the same old items
 
----
-
-# PC Actor vs Legacy Sheets
-
-## Comparison
-
-| Feature | PC Actor | Legacy Sheets |
-|--------|----------|---------------|
-| **Sheet Type** | Single "PC" type | Multiple types (Mortal, Vampire, Werewolf, etc.) |
-| **Configuration** | Via Splat Items | Built into sheet type |
-| **Architecture** | Modern (ActorSheetV2) | Legacy (ActorSheet v1) |
-| **Performance** | ✅ Better (lazy loading) | ⚠️ Standard |
-| **Future Support** | ✅ Fully supported | ⚠️ Deprecated in Foundry v16+ |
-| **Flexibility** | ✅ High (easy to add new types) | ⚠️ Limited (requires code changes) |
-| **Consistency** | ✅ Same interface for all | ⚠️ Different interfaces per type |
-
-## When to Use PC Actor
-
-**✅ Use PC Actor when:**
-- Creating new characters
-- You want the modern interface
-- You need flexibility for custom character types
-- You want future-proof characters
-
-**⚠️ Use Legacy Sheets when:**
-- You have existing characters using legacy sheets
-- You need specific legacy features not yet in PC Actor
-- You're migrating characters gradually
-
-## Migration Path
-
-**Current Status (Nov 2025):**
-
-| Character Type | PC Actor Status | Notes |
-|----------------|-----------------|-------|
-| **Mortal** | ✅ Complete | Full feature parity |
-| **Vampire** | ✅ Mostly Complete | Missing some variant-specific features |
-| **Werewolf** | ⚠️ Partial | Bio, Stats, Powers complete; Combat features pending |
-| **Mage** | ⚠️ Partial | Bio, Combat complete; Stats, Powers pending |
-| **Other Types** | ⚠️ Varies | Check individual feature support |
-
-**Note:** Legacy sheets continue to work and can be used alongside PC Actor. You can migrate characters gradually as features become available.
 
 ---
 
@@ -89,7 +46,7 @@ As time goes by more and more types of Splat items will be released until all ex
 **This is the most important step!**
 
 1. Open your PC Actor sheet
-2. Find a **Splat Item** in compendiums (see [Working with Splat Items](#working-with-splat-items))
+2. Find a **Splat Item** in compendiums 
 3. **Drag and drop** the Splat Item onto your character sheet
 4. The sheet will automatically configure for that character type
 
