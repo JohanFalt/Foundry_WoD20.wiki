@@ -206,19 +206,6 @@ The following information is **always preserved**:
 | **View permissions** | Some fields might be hidden based on your view permissions |
 | **Wrong splat type** | Verify you added the correct splat type for your character |
 
-### ❌ Warning Dialog Appears Unexpectedly
-
-**Problem:** Warning dialog appears even though you haven't added a splat before.
-
-**Possible causes and solutions:**
-
-| Issue | Solution |
-|-------|----------|
-| **Previous splat removed** | The actor might have had a splat previously that was removed manually |
-| **Leftover splat data** | There might be leftover splat data in the actor's system settings |
-| **Actor sheet refresh** | Try closing and reopening the actor sheet |
-| **Check actor items** | Check the actor's items list to see if there's a Splat item present |
-
 ### ❌ Old Advantages/Shapeforms/Spheres Still Present After Changing Splat
 
 **Problem:** After changing splats, old advantages, shapeforms, or spheres are still visible.
