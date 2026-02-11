@@ -6,7 +6,7 @@
 
 * Added [PC Actor](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor)\. [#1293](https://github.com/JohanFalt/Foundry_WoD20/issues/1293)
 * PC Actor uses the Foundry data-model and V2 system\.
-* Added PC Actor splat item \- Mortal\. [#1248](https://github.com/JohanFalt/Foundry_WoD20/issues/1248)
+* Added PC Actor [splat item](https://github.com/JohanFalt/Foundry_WoD20/wiki/Item:-Splat) \- Mortal\. [#1248](https://github.com/JohanFalt/Foundry_WoD20/issues/1248)
 * Added PC Actor splat item \- Vampire \(all former eras\)\. [#1249](https://github.com/JohanFalt/Foundry_WoD20/issues/1249)
 * Added PC Actor splat item \- Werewolf \(all former eras\)\. [#1259](https://github.com/JohanFalt/Foundry_WoD20/issues/1259)
 * Added PC Actor splat item \- Mage \(all former eras\)\. [#1260](https://github.com/JohanFalt/Foundry_WoD20/issues/1260)
