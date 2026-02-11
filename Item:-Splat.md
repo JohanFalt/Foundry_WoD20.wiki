@@ -237,12 +237,14 @@ The following information is **always preserved**:
 
 ### ❌ Advantage Already Exists Error
 
-**Problem:** When trying to add an advantage manually, you get an error: "This Advantage {name} already exist on the sheet and can't be added."
+**Problem:** When trying to add an advantage manually (by dragging it directly onto the actor sheet), you get an error: "This Advantage {name} already exist on the sheet and can't be added."
 
 **Cause:** The advantage with the same `system.id` already exists on the actor.
 
 **Solution:**
 - Check if the advantage already exists in the Stats tab
-- If you're trying to add it from a Splat Item, it should be added automatically
+- If you're trying to add it from a Splat Item, it will be added automatically without error - this message only appears when manually dragging advantages
 - If you need to add it manually, make sure it doesn't already exist
 - You can only have one advantage of each type (based on `system.id`) per actor
+
+**Note:** This error does **not** appear when adding advantages via Splat Item drop. When a Splat Item is added, the system automatically skips advantages that already exist without showing any error message.
