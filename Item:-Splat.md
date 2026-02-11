@@ -126,9 +126,6 @@ When you change character types, the following will be **completely replaced**:
 | What Gets Reset | Details |
 |----------------|---------|
 | **Abilities** | All abilities with value 0 are removed, and all abilities from the new Splat Item are added |
-| **Advantages** | All existing advantages are removed and replaced with the new Splat Item's advantages |
-| **Shapeforms** | All shapeform traits (werewolf forms, etc.) are removed and replaced with the new Splat Item's shapeforms |
-| **Spheres** | All Sphere items are removed and replaced with the new Splat Item's spheres (if any) |
 | **Bio Fields** | All splat-specific bio fields are replaced with the new Splat Item's bio fields |
 | **Settings** | Health levels, soak settings, attribute/ability/power maximum values, era, game type, variant, and other character settings are reset according to the new Splat Item |
 
@@ -140,9 +137,21 @@ When you change character types, the following will be **completely replaced**:
 * Dice settings (cleared)
 * System flags (willpower, virtue, renown, quintessence, spheres) - updated based on new Splat Item
 
-### What is Preserved
+### What Gets Preserved (But Made Removable)
 
-The following information is **generally preserved**:
+The following items are **preserved** but marked as removable, allowing you to keep them if they're still useful or remove them manually if they don't fit the new character type:
+
+| What is Preserved | Details |
+|------------------|---------|
+| **Advantages** | ✅ All existing advantages are kept, but marked as removable (`isremovable = true`). You can manually delete them if they don't fit the new character type |
+| **Shapeforms** | ✅ All existing shapeforms (werewolf forms, etc.) are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
+| **Spheres** | ✅ All existing Sphere items are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
+
+**Note:** New advantages, shapeforms, and spheres from the new Splat Item will be added alongside the old ones. You'll need to manually remove the old ones if they're not appropriate for the new character type.
+
+### What is Always Preserved
+
+The following information is **always preserved**:
 
 | What is Preserved | Details |
 |------------------|---------|
@@ -151,7 +160,7 @@ The following information is **generally preserved**:
 | **Items** | ✅ Weapons, armor, gear, and other equipment items |
 | **Powers** | ✅ Powers that are not Sphere items (though they may not be appropriate for the new character type) |
 
-**⚠️ Important:** Always make a backup or duplicate your character before changing character types if you want to preserve your current configuration. Many customizations will be lost when changing character types. Powers that aren't Sphere items will be preserved, but they may be specific to your old character type and might not work correctly with the new one.
+**⚠️ Important:** Always make a backup or duplicate your character before changing character types if you want to preserve your current configuration. While advantages, shapeforms, and spheres are now preserved, you may need to manually clean them up if they don't fit the new character type. Powers that aren't Sphere items will be preserved, but they may be specific to your old character type and might not work correctly with the new one.
 
 ---
 
