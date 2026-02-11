@@ -21,8 +21,7 @@ When you drag a Splat Item onto your PC Actor, it instantly configures your char
 2. [What's inside a Splat Item](#whats-inside-a-splat-item)
 2. [What's NOT inside a Splat Item](#whats-not-inside-a-splat-item)
 3. [Changing Character Types](#changing-character-types)
-4. [Tips and Best Practices](#tips-and-best-practices)
-5. [Troubleshooting](#troubleshooting)
+4. [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -112,9 +111,6 @@ A Splat Item contains everything needed to configure your character type. Here's
 
 If you try to add a different Splat Item to a character that already has one, you'll see a warning dialog:
 
-> **⚠️ Warning!**  
-> If you change Splat all settings and alterations you have made be reset according to the new Splat added.
-
 **Your options:**
 * **Yes** - Proceed with changing the character type (many settings will be reset)
 * **No** - Cancel and keep your current character type
@@ -143,9 +139,9 @@ The following items are **preserved** but marked as removable, allowing you to k
 
 | What is Preserved | Details |
 |------------------|---------|
-| **Advantages** | ✅ All existing advantages are kept, but marked as removable (`isremovable = true`). You can manually delete them if they don't fit the new character type |
-| **Shapeforms** | ✅ All existing shapeforms (werewolf forms, etc.) are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
-| **Spheres** | ✅ All existing Sphere items are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
+| **Advantages** | All existing advantages are kept, but marked as removable (`isremovable = true`). You can manually delete them if they don't fit the new character type |
+| **Shapeforms** | All existing shapeforms (werewolf forms, etc.) are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
+| **Spheres** | All existing Sphere items are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
 
 **Note:** New advantages, shapeforms, and spheres from the new Splat Item will be added alongside the old ones. You'll need to manually remove the old ones if they're not appropriate for the new character type.
 
@@ -155,55 +151,13 @@ The following information is **always preserved**:
 
 | What is Preserved | Details |
 |------------------|---------|
-| **Character Name** | ✅ Your character's name stays the same |
-| **Basic Bio** | ✅ Appearance, background, notes (though splat-specific bio fields are replaced) |
-| **Items** | ✅ Weapons, armor, gear, and other equipment items |
-| **Powers** | ✅ Powers that are not Sphere items (though they may not be appropriate for the new character type) |
+| **Character Name** | Your character's name stays the same |
+| **Basic Bio** | Appearance, background, notes (though splat-specific bio fields are replaced) |
+| **Items** | Weapons, armor, gear, and other equipment items |
+| **Powers** | Powers that are not Sphere items (though they may not be appropriate for the new character type) |
 
 **⚠️ Important:** Always make a backup or duplicate your character before changing character types if you want to preserve your current configuration. While advantages, shapeforms, and spheres are now preserved, you may need to manually clean them up if they don't fit the new character type. Powers that aren't Sphere items will be preserved, but they may be specific to your old character type and might not work correctly with the new one.
 
----
-
-## Tips and Best Practices
-
-### ✅ Add Splat Item First
-
-**Recommended workflow:**
-- Create a new PC Actor
-- **Add the Splat Item first** before adding other items
-- This ensures everything is properly set up
-- Prevents conflicts with existing items
-
-### ✅ Use System Compendiums
-
-**Where to find the best Splat Items:**
-- System compendiums are usually the most complete
-- They're kept up-to-date with the latest system version
-- Open the Compendium Packs sidebar (📚 icon)
-- Browse available compendiums for your desired character type
-
-### ✅ One Character Type Per Actor
-
-**Important limitation:**
-- PC Actors support **one character type at a time**
-- You cannot have multiple Splat Items on the same character
-- If you need to change character types, drag and drop a new Splat Item
-- Remember: changing character types will reset many settings
-
-### ✅ Custom Splat Items
-
-**Creating your own:**
-- You can create custom Splat Items in your world if needed
-- Useful for homebrew settings or special character types
-- Custom Splat Items work the same way as compendium ones
-- Requires understanding of the system's structure
-
-### ✅ Duplicate Before Changing
-
-**Before changing character types:**
-- Duplicate your character if you want to keep the old version
-- Many settings will be reset when changing character types
-- Better safe than sorry!
 
 ---
 
