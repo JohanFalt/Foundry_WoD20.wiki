@@ -19,12 +19,11 @@ When you drag a Splat Item onto your PC Actor, it instantly configures your char
 
 1. [Getting Started](#getting-started)
 2. [What's inside a Splat Item](#whats-inside-a-splat-item)
-2. [What's NOT inside a Splat Item](#whats-not-inside-a-splat-item)
-3. [Changing Character Types](#changing-character-types)
-4. [Troubleshooting](#troubleshooting)
+3. [What's NOT inside a Splat Item](#whats-not-inside-a-splat-item)
+4. [Changing Character Types](#changing-character-types)
+5. [Troubleshooting](#troubleshooting)
 
 ---
-
 
 ## Getting Started
 
@@ -38,7 +37,6 @@ Splat Items are stored in the **Compendium Packs**. You can find them organized 
 1. Click the **Compendium** icon in the Foundry sidebar
 2. Open the WoD - Character creation
 3. Open the Splat folder, inside they are listed by game and there exist one version per era within each game
-
 
 ### Step 2: Add the Splat Item to Your Character
 
@@ -60,7 +58,7 @@ Splat Items are stored in the **Compendium Packs**. You can find them organized 
 - Character type is configured (Vampire, Werewolf, Mage, etc.)
 - All appropriate abilities and advantages are added
 - Character type-specific bio fields appear
-- Powers adn Features is configured correctly
+- Powers and Features is configured correctly
 
 ### Step 3: Start Playing!
 
@@ -111,6 +109,9 @@ A Splat Item contains everything needed to configure your character type. Here's
 
 If you try to add a different Splat Item to a character that already has one, you'll see a warning dialog:
 
+> **⚠️ Warning!**  
+> If you change Splat all settings and alterations you have made be reset according to the new Splat added
+
 **Your options:**
 * **Yes** - Proceed with changing the character type (many settings will be reset)
 * **No** - Cancel and keep your current character type
@@ -139,11 +140,11 @@ The following items are **preserved** but marked as removable, allowing you to k
 
 | What is Preserved | Details |
 |------------------|---------|
-| **Advantages** | All existing advantages are kept, but marked as removable (`isremovable = true`). You can manually delete them if they don't fit the new character type |
-| **Shapeforms** | All existing shapeforms (werewolf forms, etc.) are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
-| **Spheres** | All existing Sphere items are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
+| **Advantages** | ✅ All existing advantages are kept, but marked as removable (`isremovable = true`). You can manually delete them if they don't fit the new character type |
+| **Shapeforms** | ✅ All existing shapeforms (werewolf forms, etc.) are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
+| **Spheres** | ✅ All existing Sphere items are kept, but marked as removable. You can manually delete them if they don't fit the new character type |
 
-**Note:** New advantages, shapeforms, and spheres from the new Splat Item will be added alongside the old ones. You'll need to manually remove the old ones if they're not appropriate for the new character type.
+**Note:** New advantages, shapeforms, and spheres from the new Splat Item will be added alongside the old ones. You'll need to manually remove the old ones if they're not appropriate for the new character type. You can hide or delete them from the Settings tab.
 
 ### What is Always Preserved
 
@@ -151,13 +152,12 @@ The following information is **always preserved**:
 
 | What is Preserved | Details |
 |------------------|---------|
-| **Character Name** | Your character's name stays the same |
-| **Basic Bio** | Appearance, background, notes (though splat-specific bio fields are replaced) |
-| **Items** | Weapons, armor, gear, and other equipment items |
-| **Powers** | Powers that are not Sphere items (though they may not be appropriate for the new character type) |
+| **Character Name** | ✅ Your character's name stays the same |
+| **Basic Bio** | ✅ Appearance, background, notes (though splat-specific bio fields are replaced) |
+| **Items** | ✅ Weapons, armor, gear, and other equipment items |
+| **Powers** | ✅ Powers that are not Sphere items (though they may not be appropriate for the new character type) |
 
 **⚠️ Important:** Always make a backup or duplicate your character before changing character types if you want to preserve your current configuration. While advantages, shapeforms, and spheres are now preserved, you may need to manually clean them up if they don't fit the new character type. Powers that aren't Sphere items will be preserved, but they may be specific to your old character type and might not work correctly with the new one.
-
 
 ---
 
@@ -205,6 +205,19 @@ The following information is **always preserved**:
 | **Tab not visible** | Check that the Bio tab is visible and you have permission to view it |
 | **View permissions** | Some fields might be hidden based on your view permissions |
 | **Wrong splat type** | Verify you added the correct splat type for your character |
+
+### ❌ Warning Dialog Appears Unexpectedly
+
+**Problem:** Warning dialog appears even though you haven't added a splat before.
+
+**Possible causes and solutions:**
+
+| Issue | Solution |
+|-------|----------|
+| **Previous splat removed** | The actor might have had a splat previously that was removed manually |
+| **Leftover splat data** | There might be leftover splat data in the actor's system settings |
+| **Actor sheet refresh** | Try closing and reopening the actor sheet |
+| **Check actor items** | Check the actor's items list to see if there's a Splat item present |
 
 ### ❌ Old Advantages/Shapeforms/Spheres Still Present After Changing Splat
 
