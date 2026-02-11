@@ -163,55 +163,84 @@ The following information is **always preserved**:
 
 ## Troubleshooting
 
-## ❌ Splat Item Won't Add
+### ❌ Splat Item Won't Add
 
-**Problem:** You try to drag a Splat Item onto your character, but nothing happens.
-
-**Possible causes and solutions:**
-
-| Issue | Solution |
-|------|----------|
-| Not a PC Actor | Make sure you're using a PC Actor, not a Creature or other actor type |
-| Wrong item type | Verify the item is actually a Splat Item (check the item type) |
-| Sheet locked | Make sure the character sheet is unlocked for editing |
-| No edit permission | Check that you have permission to edit the actor |
-
-## ❌ Abilities or Advantages Missing
-
-**Problem:** After adding a Splat Item, expected abilities or advantages don't appear.
+**Problem:** Dragging a Splat Item doesn't do anything or shows an error.
 
 **Possible causes and solutions:**
 
 | Issue | Solution |
-|------|----------|
-| Splat Item incomplete | Check if the Splat Item has all expected content configured |
-| Wrong Splat Item | Verify you're using the correct Splat Item for your character type |
-| Fields hidden | Check the Settings tab - fields might be hidden based on sheet settings |
-| Not part of base splat | Some abilities might need to be added manually if they're not part of the base splat |
+|-------|----------|
+| **Wrong actor type** | Make sure you're dragging onto a **PC Actor** (not a Creature or other actor type). You'll see an error message: "Item type Splat are not supported on this type of Actor {actor type} requires Actor type PC." |
+| **No edit permission** | Check that you have permission to edit the actor (you must be the owner) |
+| **Sheet is locked** | If you're trying to change an existing splat and the sheet is locked, unlock the sheet first. You'll see a warning: "Can not edit as sheet is locked!" |
+| **Wrong item type** | Verify the item is actually a Splat Item (type should be "Splat") |
+| **Item not loaded** | Try refreshing or reopening the compendium |
 
-## ❌ Character Type Not Changing
+### ❌ Missing Abilities or Advantages
 
-**Problem:** You add a new Splat Item but the character type doesn't change.
-
-**Possible causes and solutions:**
-
-| Issue | Solution |
-|------|----------|
-| Didn't confirm warning | If you already have a Splat Item, you need to confirm the warning dialog |
-| Same Splat Item | Make sure you're adding a different Splat Item |
-| Sheet not refreshed | Try closing and reopening the character sheet |
-
-## ❌ Bio Fields Not Showing
-
-**Problem:** Character type-specific bio fields don't appear in the Bio tab.
+**Problem:** After adding a splat, some abilities or advantages are missing.
 
 **Possible causes and solutions:**
 
 | Issue | Solution |
-|------|----------|
-| Splat Item not added | Add a Splat Item to enable character type-specific fields |
-| Wrong tab | Make sure you're on the Bio tab |
-| Fields hidden | Check the Settings tab - bio fields might be hidden |
-| View permissions | Check that you have permission to view bio information |
+|-------|----------|
+| **Not in splat item** | Check if the abilities/advantages exist in the Splat Item itself (open the Splat Item to view contents) |
+| **Incomplete splat** | Verify the Splat Item is complete and properly configured |
+| **Not part of base splat** | Some abilities might need to be added manually if they're not part of the base splat |
+| **Wrong splat variant** | Check if you're using the correct variant of the splat (some variants have different abilities) |
+| **Abilities with value 0** | Empty abilities (value 0) are automatically removed when adding a new splat |
 
-Back
+**Note:** When changing splats, old advantages, shapeforms, and spheres are **preserved** (not deleted) but marked as removable. They will appear alongside new ones from the new splat. You may need to manually remove old ones if they don't fit the new character type.
+
+### ❌ Bio Fields Not Appearing
+
+**Problem:** Splat-specific bio fields don't show up on the Bio tab.
+
+**Possible causes and solutions:**
+
+| Issue | Solution |
+|-------|----------|
+| **Splat not added** | Make sure you've added the Splat Item correctly (check for notification: "Splat '{name}' added to '{actor name}'.") |
+| **Tab not visible** | Check that the Bio tab is visible and you have permission to view it |
+| **View permissions** | Some fields might be hidden based on your view permissions |
+| **Wrong splat type** | Verify you added the correct splat type for your character |
+
+### ❌ Warning Dialog Appears Unexpectedly
+
+**Problem:** Warning dialog appears even though you haven't added a splat before.
+
+**Possible causes and solutions:**
+
+| Issue | Solution |
+|-------|----------|
+| **Previous splat removed** | The actor might have had a splat previously that was removed manually |
+| **Leftover splat data** | There might be leftover splat data in the actor's system settings |
+| **Actor sheet refresh** | Try closing and reopening the actor sheet |
+| **Check actor items** | Check the actor's items list to see if there's a Splat item present |
+
+### ❌ Old Advantages/Shapeforms/Spheres Still Present After Changing Splat
+
+**Problem:** After changing splats, old advantages, shapeforms, or spheres are still visible.
+
+**Expected behavior:** This is **intentional**. When you change splats:
+- Old advantages, shapeforms, and spheres are **preserved** (not deleted)
+- They are marked as removable (`isremovable = true`)
+- New ones from the new splat are added alongside them
+
+**Solution:**
+- **If they fit the new character type:** Keep them - they're already there and working
+- **If they don't fit:** Manually delete the old ones that don't belong to the new character type
+- Check each item's removable status - old items from previous splat should be removable
+
+### ❌ Advantage Already Exists Error
+
+**Problem:** When trying to add an advantage manually, you get an error: "This Advantage {name} already exist on the sheet and can't be added."
+
+**Cause:** The advantage with the same `system.id` already exists on the actor.
+
+**Solution:**
+- Check if the advantage already exists in the Stats tab
+- If you're trying to add it from a Splat Item, it should be added automatically
+- If you need to add it manually, make sure it doesn't already exist
+- You can only have one advantage of each type (based on `system.id`) per actor
