@@ -4,31 +4,31 @@
 
 ### General Additions
 
-* Added [PC Actor](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor)\. #1293
+* Added [PC Actor](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor)\. [#1293](https://github.com/JohanFalt/Foundry_WoD20/issues/1293)
 * PC Actor uses the Foundry data-model and V2 system\.
-* Added PC Actor splat item \- Mortal\. #1248
-* Added PC Actor splat item \- Vampire \(all former eras\)\. #1249
-* Added PC Actor splat item \- Werewolf \(all former eras\)\. #1259
-* Added PC Actor splat item \- Mage \(all former eras\)\. #1260
-* Added PC Actor variant support for \- \(mortal\) kinfolk, ghoul and sorcerer\. #1276
-* Added PC Actor variant support for \- \(vampire\) kindred of the east\. #1276
-* Added Ability item for PC Actor\. #1167
-* Added Advantage item for PC Actor\. #1185
-* Added system compendium for PC Actor character creation\. #1179
-* Added to PC Actor when created the game selecteds list of 'abilities that always have speciality' is automatically configurated on the sheet\. #1247, #1153
-* Added to PC Actor to be able to use all powers\. #1113, #1239
-* Added to PC Actor to be able to use all advantages\. #1107, #1239
-* Added to PC Actor where you can choose a svg-file to be the "shape"-icon\. When you shift to that form the svg-icon gets added to your token\. #1034
-* All PC Actor can have shapes\. #828
-* All PC Actors lists all gifts present not only those that match the rank\. #1217
-* Added [API for PC Actor](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-API)\. #1293
-* Added support for [Drag and Drop](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Drag-and-drop-between-Actors) between PC Actor and legacy actor sheets\. #1267
-* New bonus type: Frenzy difficulty and dice bonus\. #1277
-* New bonus type: Attack roll difficulty and dice bonus\. #1277
-* New bonus type: Attribute fixed value\. #1264
-* Addition to Movement bonus: possible to use fractions\. #1301
-* Addition to Soak bonus: possible to limit what damage type the bonus adds to\. #1281
-* Additional world settings: instead of the normal \+1 success when spending willpower you can now get \+3 dice\. #1089
+* Added PC Actor splat item \- Mortal\. [#1248](https://github.com/JohanFalt/Foundry_WoD20/issues/1248)
+* Added PC Actor splat item \- Vampire \(all former eras\)\. [#1249](https://github.com/JohanFalt/Foundry_WoD20/issues/1249)
+* Added PC Actor splat item \- Werewolf \(all former eras\)\. [#1259](https://github.com/JohanFalt/Foundry_WoD20/issues/1259)
+* Added PC Actor splat item \- Mage \(all former eras\)\. [#1260](https://github.com/JohanFalt/Foundry_WoD20/issues/1260)
+* Added PC Actor variant support for \- \(mortal\) kinfolk, ghoul and sorcerer\. [#1276](https://github.com/JohanFalt/Foundry_WoD20/issues/1276)
+* Added PC Actor variant support for \- \(vampire\) kindred of the east\. [#1276](https://github.com/JohanFalt/Foundry_WoD20/issues/1276)
+* Added Ability item for PC Actor\. [#1167](https://github.com/JohanFalt/Foundry_WoD20/issues/1167)
+* Added Advantage item for PC Actor\. [#1185](https://github.com/JohanFalt/Foundry_WoD20/issues/1185)
+* Added system compendium for PC Actor character creation\. [#1179](https://github.com/JohanFalt/Foundry_WoD20/issues/1179)
+* Added to PC Actor when created the game selecteds list of 'abilities that always have speciality' is automatically configurated on the sheet\. [#1247](https://github.com/JohanFalt/Foundry_WoD20/issues/1247), [#1153](https://github.com/JohanFalt/Foundry_WoD20/issues/1153)
+* Added to PC Actor to be able to use all powers\. [#1113](https://github.com/JohanFalt/Foundry_WoD20/issues/1113), [#1239](https://github.com/JohanFalt/Foundry_WoD20/issues/1239)
+* Added to PC Actor to be able to use all advantages\. [#1107](https://github.com/JohanFalt/Foundry_WoD20/issues/1107), [#1239](https://github.com/JohanFalt/Foundry_WoD20/issues/1239)
+* Added to PC Actor where you can choose a svg-file to be the "shape"-icon\. When you shift to that form the svg-icon gets added to your token\. [#1034](https://github.com/JohanFalt/Foundry_WoD20/issues/1034)
+* All PC Actor can have shapes\. [#828](https://github.com/JohanFalt/Foundry_WoD20/issues/828)
+* All PC Actors lists all gifts present not only those that match the rank\. [#1217](https://github.com/JohanFalt/Foundry_WoD20/issues/1217)
+* Added [API for PC Actor](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-API)\. [#1293](https://github.com/JohanFalt/Foundry_WoD20/issues/1293)
+* Added support for [Drag and Drop](https://github.com/JohanFalt/Foundry_WoD20/wiki/Feature:-Drag-and-drop-between-Actors) between PC Actor and legacy actor sheets\. [#1267](https://github.com/JohanFalt/Foundry_WoD20/issues/1267)
+* New bonus type: Frenzy difficulty and dice bonus\. [#1277](https://github.com/JohanFalt/Foundry_WoD20/issues/1277)
+* New bonus type: Attack roll difficulty and dice bonus\. [#1277](https://github.com/JohanFalt/Foundry_WoD20/issues/1277)
+* New bonus type: Attribute fixed value\. [#1264](https://github.com/JohanFalt/Foundry_WoD20/issues/1264)
+* Addition to Movement bonus: possible to use fractions\. [#1301](https://github.com/JohanFalt/Foundry_WoD20/issues/1301)
+* Addition to Soak bonus: possible to limit what damage type the bonus adds to\. [#1281](https://github.com/JohanFalt/Foundry_WoD20/issues/1281)
+* Additional world settings: instead of the normal \+1 success when spending willpower you can now get \+3 dice\. [#1089](https://github.com/JohanFalt/Foundry_WoD20/issues/1089)
 
 ### WtA Additions
 
@@ -36,36 +36,37 @@
 
 ### General Changes
 
-* PC Actor's abilities can now be set to always have a speciality\. #1227
-* PC Actor's abilities are now not constrained by a certain type, you set what type of ability it is in its setting\. #1105
-* Dark Mode setting now follows the settings of Foundry\. #1157
-* Added so you can increase the penalty of the rule of '1' in the world setting, new setting are 'not use', \-1, \-2 and \-3 successes\. #1069
-* Fixed so created powers like Disciplines are read from compendiums as well when you connect them to the connected powers\. #1040
+* PC Actor's abilities can now be set to always have a speciality\. [#1227](https://github.com/JohanFalt/Foundry_WoD20/issues/1227)
+* PC Actor's abilities are now not constrained by a certain type, you set what type of ability it is in its setting\. [#1105](https://github.com/JohanFalt/Foundry_WoD20/issues/1105)
+* Dark Mode setting now follows the settings of Foundry\. [#1157](https://github.com/JohanFalt/Foundry_WoD20/issues/1157)
+* Added so you can increase the penalty of the rule of '1' in the world setting, new setting are 'not use', \-1, \-2 and \-3 successes\. [#1069](https://github.com/JohanFalt/Foundry_WoD20/issues/1069)
+* Fixed so created powers like Disciplines are read from compendiums as well when you connect them to the connected powers\. [#1040](https://github.com/JohanFalt/Foundry_WoD20/issues/1040)
 
 ### VtM Changes
 
-* Discipline paths has been removed from the system and these have been converted to normal disciplines\. #1261
+* Discipline paths has been removed from the system and these have been converted to normal disciplines\. [#1261](https://github.com/JohanFalt/Foundry_WoD20/issues/1261)
 
 ### WtA Changes
 
-* Auspice is now calculated in rage rolls\. #1106
+* Auspice is now calculated in rage rolls\. [#1106](https://github.com/JohanFalt/Foundry_WoD20/issues/1106)
 
 ### MtA Changes
 
-* PC Actor now supports Arete 5\+\. #1152
+* PC Actor now supports Arete 5\+\. [#1152](https://github.com/JohanFalt/Foundry_WoD20/issues/1152)
 
 ### General Bug Fixes
 
-* Fixed so you can remove a secondary ability in the edit ability dialog and not only in the Setting tab\. #1270
-* Fixed the not use splat font world setting to override the sheet settings\. #1174
-* Fixed graphical problem in chat\. #1273
+* Fixed so you can remove a secondary ability in the edit ability dialog and not only in the Setting tab\. [#1270](https://github.com/JohanFalt/Foundry_WoD20/issues/1270)
+* Fixed the not use splat font world setting to override the sheet settings\. [#1174](https://github.com/JohanFalt/Foundry_WoD20/issues/1174)
+* Fixed graphical problem in chat\. [#1273](https://github.com/JohanFalt/Foundry_WoD20/issues/1273)
 
 ### MtA Bug Fixes
 
-* Fixed arete rolls from getting cleared\. #1283
-* Fixed difficulty calculations when dealing with spirit gauntlet when casting spells\. #1224
-* Fixed graphical problem when you unfolded a rote's description \(on PC Actor only\)\. #1225
-* Fixed problem with showing Rote description\. #1155
+* Fixed arete rolls from getting cleared\. [#1283](https://github.com/JohanFalt/Foundry_WoD20/issues/1283)
+* Fixed difficulty calculations when dealing with spirit gauntlet when casting spells\. [#1224](https://github.com/JohanFalt/Foundry_WoD20/issues/1224)
+* Fixed graphical problem when you unfolded a rote's description \(on PC Actor only\)\. [#1225](https://github.com/JohanFalt/Foundry_WoD20/issues/1225)
+* Fixed problem with showing Rote description\. [#1155](https://github.com/JohanFalt/Foundry_WoD20/issues/1155)
+
 
 
 
