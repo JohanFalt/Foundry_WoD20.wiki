@@ -230,8 +230,10 @@ The following information is **always preserved**:
 
 **Solution:**
 - **If they fit the new character type:** Keep them - they're already there and working
-- **If they don't fit:** Manually delete the old ones that don't belong to the new character type
-- Check each item's removable status - old items from previous splat should be removable
+- **If they don't fit:** You have two options:
+  1. **Hide them:** Go to the **Settings tab** and hide the items you don't want to see
+  2. **Remove them:** Go to the **Settings tab** and delete the old items that don't belong to the new character type
+- Check each item's removable status - old items from previous splat should be removable and can be managed from the Settings tab
 
 ### ❌ Advantage Already Exists Error
 
