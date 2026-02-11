@@ -68,6 +68,9 @@
 * Fixed problem with showing Rote description\. [#1155](https://github.com/JohanFalt/Foundry_WoD20/issues/1155)
 
 
+### CtD Bug Fixes
+
+* Fixed problem of viewing type of Cantrip in the list. [#1300](https://github.com/JohanFalt/Foundry_WoD20/issues/1300)
 
 
 ## Fix of v5.0
