@@ -110,14 +110,14 @@ A Splat Item contains everything needed to configure your character type. Here's
 
 ### ⚠️ Warning: This Will Reset Your Character
 
-If you try to add a different Splat Item to a character that already has one, you'll see a warning:
+If you try to add a different Splat Item to a character that already has one, you'll see a warning dialog:
 
 > **⚠️ Warning!**  
-> If you change Splat, all settings and alterations you have made will be reset according to the new Splat added.
+> If you change Splat all settings and alterations you have made be reset according to the new Splat added.
 
 **Your options:**
-- **Yes** - Proceed with changing the character type (many settings will be reset)
-- **No** - Cancel and keep your current character type
+* **Yes** - Proceed with changing the character type (many settings will be reset)
+* **No** - Cancel and keep your current character type
 
 ### What Gets Reset
 
@@ -125,11 +125,20 @@ When you change character types, the following will be **completely replaced**:
 
 | What Gets Reset | Details |
 |----------------|---------|
-| **Abilities** | All abilities replaced with the new character type's abilities |
-| **Advantages** | All advantages replaced with the new character type's advantages |
-| **Features** | All character type-specific features replaced |
-| **Bio Fields** | Character type-specific bio fields replaced |
-| **Settings** | Health, soak, attributes, and other character settings reset |
+| **Abilities** | All abilities with value 0 are removed, and all abilities from the new Splat Item are added |
+| **Advantages** | All existing advantages are removed and replaced with the new Splat Item's advantages |
+| **Shapeforms** | All shapeform traits (werewolf forms, etc.) are removed and replaced with the new Splat Item's shapeforms |
+| **Spheres** | All Sphere items are removed and replaced with the new Splat Item's spheres (if any) |
+| **Bio Fields** | All splat-specific bio fields are replaced with the new Splat Item's bio fields |
+| **Settings** | Health levels, soak settings, attribute/ability/power maximum values, era, game type, variant, and other character settings are reset according to the new Splat Item |
+
+**Specific settings that get reset:**
+* Maximum values for attributes, abilities, and powers
+* Health level configuration (total health levels recalculated)
+* Soak settings for all damage types (bashing, lethal, aggravated, chimerical)
+* Character type settings (era, splat ID, game type, variant, variant sheet)
+* Dice settings (cleared)
+* System flags (willpower, virtue, renown, quintessence, spheres) - updated based on new Splat Item
 
 ### What is Preserved
 
@@ -138,11 +147,11 @@ The following information is **generally preserved**:
 | What is Preserved | Details |
 |------------------|---------|
 | **Character Name** | ✅ Your character's name stays the same |
-| **Basic Bio** | ✅ Appearance, background, notes (though character type-specific fields change) |
-| **Items** | ✅ Weapons, armor, gear, and other items |
-| **Powers** | ✅ Powers that aren't character type-specific |
+| **Basic Bio** | ✅ Appearance, background, notes (though splat-specific bio fields are replaced) |
+| **Items** | ✅ Weapons, armor, gear, and other equipment items |
+| **Powers** | ✅ Powers that are not Sphere items (though they may not be appropriate for the new character type) |
 
-**⚠️ Important:** Always make a backup or duplicate your character before changing character types if you want to preserve your current configuration. Many customizations will be lost when changing character types.
+**⚠️ Important:** Always make a backup or duplicate your character before changing character types if you want to preserve your current configuration. Many customizations will be lost when changing character types. Powers that aren't Sphere items will be preserved, but they may be specific to your old character type and might not work correctly with the new one.
 
 ---
 
