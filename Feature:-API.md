@@ -273,15 +273,6 @@ WoDAPI | getItemId - No item found with name 'Sword' on actor 'John Doe'
 
 ---
 
-## Difficulty Override
-
-All methods that accept a `difficulty` option will override the item's difficulty value if provided:
-- The difficulty must be a positive integer
-- For methods that open dialogs (`useFeature`, `useCombatItem`, `usePower`), the item's difficulty is updated on the actor before the dialog opens
-- For methods that roll directly (`rollAttribute`, `rollAbility`, `rollAdvantage`), the difficulty is used directly in the roll
-
----
-
 ## Common Patterns
 
 ### Finding Items by Name
