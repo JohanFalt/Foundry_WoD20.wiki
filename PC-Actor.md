@@ -1,6 +1,6 @@
 # Overview
 
-The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined and more simple. It also opens up each sheet to be dynamic with the possibilty to costomize it so it fits most tables that wish to use it. It is meant to replace all main sheets that exists of this writing with a unified, flexible system that works for all character types all while the old items used by the old Actor types still work with the new one.
+The **PC Actor** is an attempt to make the WoD20 system for Foundry more streamlined and simpler. It also makes each sheet dynamic so you can customize it to fit most tables. It is meant to replace all main sheets that exist as of this writing with a unified, flexible system that works for all character types, while the old items used by the old Actor types still work with the new one.
 
 ---
 
@@ -15,23 +15,22 @@ The **PC Actor** is an attempt to make WoD20 system for Foundry more streamlined
 
 # How does this work?
 
-Each PC Actor as it is created within Foundry it starts out blank. No abilities, no advantages - nothing. So then next step you add what is called a Splat item, either from the system Compendium or you create your own version. You want to use some other ability than the normal? Add it! You want your werewolves to have humanity? Add it! The compendium not only house the typical splat items but also the normal abilities and advantages used by these Splat items, and if they don't exist - just create them. 
+Each PC Actor starts out blank when created in Foundry: no abilities, no advantages—nothing. The next step is to add what is called a **Template item**, either from the system Compendium or one you create yourself. Want to use different abilities than the default? Add them. Want werewolves to have humanity? Add it. The compendium holds both the typical **template items** and the normal abilities and advantages used by those **Template items**; if something does not exist, you can create it.
 
-As time goes by more and more types of Splat items will be released until all existing types of sheets has their own Splat item and by that time it will be time to retire the old sheets. Up till then, the old sheets stays and a while before their removal a tool will exist to convert old sheets into the new ones but until then you can use both types without problem. 
+Over time, more and more **Template items** will be released until every existing sheet type has its own **Template item**, and then the old sheets can be retired. Until then, the old sheets remain, and before their removal a tool will exist to convert old sheets into the new ones; until then you can use both types without issue.
 
 **Character Type Configuration:**
 - PC Actor starts as a generic character sheet
-- Drag and drop a **Template Item** either from the compendium or create your own to define your character type (see [Working with Template Items](#working-with-splat-items))
+- Drag and drop a **Template Item** from the compendium or create your own to define your character type (see [Working with Template Items](#working-with-template-items))
 - The sheet automatically adapts to show the right fields, abilities, and features
-- All character types use the same interface, just with different content
-- All types of actors uses the same old items
-
+- All character types use the same interface, with different content
+- All actor types use the same legacy items
 
 ---
 
 # Getting Started
 
-So you want to create a character? Easy! At the moment PC Actor supports sheets for Vampire the Masquerade, Werewolf the Apocalypse, Mage the Ascension and Mortals.
+So you want to create a character? At the moment PC Actor supports sheets for Vampire the Masquerade, Werewolf the Apocalypse, Mage the Ascension, and Mortals.
 
 ## Step 1: Create a PC Actor
 
@@ -39,30 +38,30 @@ So you want to create a character? Easy! At the moment PC Actor supports sheets 
 2. Click **Create Actor** and select the PC actor type
 3. Give your character a name
 
-## Step 2: Add a Splat Item
+## Step 2: Add a Template Item
 
 **This is the most important step!**
 
 1. Open your PC Actor sheet
-2. Find a **Splat Item** you wish to use (either from the compendium or in your world)
-3. **Drag and drop** the Splat Item onto your character sheet
+2. Find a **Template Item** you want to use (from the compendium or in your world)
+3. **Drag and drop** the Template Item onto your character sheet
 4. The sheet will automatically configure for that character type
 
-**Without a Splat Item:**
-- Your character will be a generic "Mortal" by default
-- Many features won't be available
-- Character type-specific fields won't appear
-- You need to add abilities and advantages manually
+**Without a Template Item:**
+- Your character is a generic "Mortal" by default
+- Many features are unavailable
+- Character type–specific fields do not appear
+- You must add abilities and advantages manually
 
-**With a Splat Item:**
-- Character type is configured (Vampire, Werewolf, Mage, etc.)
-- All appropriate abilities and advantages are added
-- Character type-specific bio fields appear
-- Powers adn Features is configured correctly
+**With a Template Item:**
+- Character type is set (Vampire, Werewolf, Mage, etc.)
+- The right abilities and advantages are added
+- Character type–specific bio fields appear
+- Powers and Features are configured correctly
 
 ## Step 3: Customize Your Character
 
-Once you've added a Splat Item, you can:
+Once you have added a Template Item, you can:
 - Fill in bio information
 - Set attribute and ability values
 - Add powers (Disciplines, Gifts, Rotes, etc.)
@@ -79,15 +78,13 @@ PC Actor has **8 main tabs** that organize all character information:
 <img src="https://github.com/user-attachments/assets/89aff704-a36e-4f53-aac6-81a2d96bdb1e" width="25px"> Unlocks the sheet so it can be edited  
 <img src="https://github.com/user-attachments/assets/b6e4869d-f8ce-48b3-b5f2-27a5d0571c1e" width="25px"> This icon opens up the [Bio tab](#bio-tab)  
 <img src="https://github.com/user-attachments/assets/a13924e1-563e-4501-a4d8-d5a4fd2f67b6" width="25px"> This icon opens up the [Stats tab](#stats-tab)  
-<img src="https://github.com/user-attachments/assets/9e43268d-8725-4a6d-81dc-b6b003052a99" width="25px"> This icon opens up the [Power tab](#power-tab) - each splat has its own icon, e.g: <img src="https://github.com/user-attachments/assets/52130b37-6962-441e-8687-33e5f60c9b8a" width="25px">  <img src="https://github.com/user-attachments/assets/6d42b068-26c8-4860-85d7-1020e2fda453" width="25px">  <img src="https://github.com/user-attachments/assets/b82c1ab5-090d-42f9-b7e3-5baced75b5d3" width="25px">  
+<img src="https://github.com/user-attachments/assets/9e43268d-8725-4a6d-81dc-b6b003052a99" width="25px"> This icon opens up the [Power tab](#power-tab) – each template has its own icon, e.g. <img src="https://github.com/user-attachments/assets/52130b37-6962-441e-8687-33e5f60c9b8a" width="25px"> <img src="https://github.com/user-attachments/assets/6d42b068-26c8-4860-85d7-1020e2fda453" width="25px"> <img src="https://github.com/user-attachments/assets/b82c1ab5-090d-42f9-b7e3-5baced75b5d3" width="25px">  
 <img src="https://github.com/user-attachments/assets/20db0cb0-ca68-4175-8df4-c7c7506ee683" width="25px"> This icon opens up the [Combat tab](#combat-tab)  
 <img src="https://github.com/user-attachments/assets/ef6e7a90-96cc-4237-ac05-3f749bce9e36" width="25px"> This icon opens up the [Gear tab](#gears-tab)  
 <img src="https://github.com/user-attachments/assets/d3f89a5b-7718-40b0-903b-55e3ebc5f443" width="25px"> This icon opens up the [Features tab](#features-tab)  
 <img src="https://github.com/user-attachments/assets/8ee97541-274c-4629-b970-df124c21e16e" width="25px"> This icon opens up the [Effects tab](#effects-tab)  
 <img src="https://github.com/user-attachments/assets/8d6165e1-6f4a-40b4-bcf8-6c89d0879134" width="25px"> This icon opens up the [Settings tab](#settings-tab)  
 <img src="https://github.com/user-attachments/assets/9f95d526-5b44-4502-9b1f-a3bf4b4d1c45" width="25px"> This icon opens up this Wiki page
-
-
 
 ## Macro Icons
 
@@ -99,10 +96,9 @@ PC Actor has **8 main tabs** that organize all character information:
 - Profile image
 - Basic info (Name, Nature, Demeanor, Concept, Derangement)
 - Appearance, Background, Roleplay Tips (rich text editors)
-- Splat-specific fields depending on selected Splat item
+- Template-specific fields depending on the selected Template item
 
 [Back](#sheet-icons)
-
 
 ## Stats tab
 
@@ -122,27 +118,25 @@ PC Actor has **8 main tabs** that organize all character information:
 
 [Back](#sheet-icons)
 
-
 ## Power tab
 
 **Purpose:** Character powers and other supernatural abilities
 
 **Contains:**
-- Possible shapes the character can take - e.g Werewolves
+- Possible shapes the character can take (e.g. Werewolves)
 - Supernatural powers
-- Features connected to powers - e.g. Mages resonances
+- Features connected to powers (e.g. Mages' resonances)
 
 **How to use:**
 - Click power names to roll dice
 
 [Back](#sheet-icons)
 
-
 ## Combat tab
 
 **Purpose:** Combat-related information and items
 
-Weapons are devided into three different types - natural weapons, melee weapons and ranged weapons.
+Weapons are divided into three types: natural weapons, melee weapons, and ranged weapons.
 
 **Contains:**
 - **Natural Weapons** (claws, fangs, etc.)
@@ -158,10 +152,9 @@ Weapons are devided into three different types - natural weapons, melee weapons 
 
 [Back](#sheet-icons)
 
-
 ## Gear tab
 
-**Purpose:** Equipment and none combat items
+**Purpose:** Equipment and non-combat items
 
 **Contains:**
 - General equipment and money
@@ -170,7 +163,6 @@ Weapons are devided into three different types - natural weapons, melee weapons 
 
 [Back](#sheet-icons)
 
-
 ## Features tab
 
 **Purpose:** Backgrounds, Merits, Flaws, and other features
@@ -178,10 +170,9 @@ Weapons are devided into three different types - natural weapons, melee weapons 
 **Contains:**
 - **Backgrounds** (Resources, Contacts, Allies, etc.)
 - **Merits** and **Flaws**
-- **Custom features and trait** you create
+- **Custom features and traits** you create
 
 [Back](#sheet-icons)
-
 
 ## Effects tab
 
@@ -192,22 +183,20 @@ Weapons are devided into three different types - natural weapons, melee weapons 
 - Temporary bonuses/penalties
 
 **How to use:**
-- Effects are typically added automatically by items that have these configurated to itself, the effect is activates as the item is activated (e.g powers)
+- Effects are typically added automatically by items that have them configured; the effect activates when the item is activated (e.g. powers)
 - Lists bonus items added to the sheet
 
 [Back](#sheet-icons)
-
 
 ## Settings tab
 
 **Purpose:** Character-specific settings and configuration
 
 **Contains:**
-- **Display options** (what's visible on the sheet)
+- **Display options** (what is visible on the sheet)
 - **Game-specific settings** (rules variations)
 
 [Back](#sheet-icons)
-
 
 ---
 
@@ -221,35 +210,35 @@ Weapons are devided into three different types - natural weapons, melee weapons 
 
 | Issue | Solution |
 |-------|----------|
-| No Splat Item added | Add a Splat Item to configure your character type |
+| No Template Item added | Add a Template Item to configure your character type |
 | Sheet not rendered | Log in and out from Foundry |
 
 ## ❌ Abilities or Advantages Missing
 
-**Problem:** Expected abilities or advantages don't appear on your character.
+**Problem:** Expected abilities or advantages do not appear on your character.
 
 **Possible causes and solutions:**
 
 | Issue | Solution |
 |-------|----------|
-| Splat Item not added | Add the appropriate Splat Item for your character type |
-| Wrong Splat Item | Verify you're using the correct Splat Item |
-| Incomplete Splat Item | Check if the Splat Item has all expected content |
-| Not part of base splat | Some abilities might need to be added manually |
-| Fields hidden | Fields might be hidden based on sheet settings |
+| Template Item not added | Add the appropriate Template Item for your character type |
+| Wrong Template Item | Verify you are using the correct Template Item |
+| Incomplete Template Item | Check that the Template Item has all expected content |
+| Not part of base template | Some abilities may need to be added manually |
+| Fields hidden | Fields may be hidden based on sheet settings |
 
 ## ❌ Bio Fields Not Showing
 
-**Problem:** Splat-specific bio fields don't appear in the Bio tab.
+**Problem:** Template-specific bio fields do not appear in the Bio tab.
 
 **Possible causes and solutions:**
 
 | Issue | Solution |
 |-------|----------|
-| Splat Item not added | Add a Splat Item to enable splat-specific fields |
-| Wrong tab | Make sure you're on the Bio tab |
+| Template Item not added | Add a Template Item to enable template-specific fields |
+| Wrong tab | Make sure you are on the Bio tab |
 | View permissions | Check that you have permission to view bio information |
-| Fields hidden | Fields might be hidden based on sheet settings |
+| Fields hidden | Fields may be hidden based on sheet settings |
 
 ## ❌ Can't Edit Character
 
@@ -260,7 +249,7 @@ Weapons are devided into three different types - natural weapons, melee weapons 
 | Issue | Solution |
 |-------|----------|
 | No edit permission | Check actor permissions in Foundry |
-| Sheet locked | Some sheets can be locked - check lock status |
+| Sheet locked | Some sheets can be locked—check lock status |
 | Limited actor | Limited actors have restricted editing |
 | Wrong user role | Verify you have the appropriate user role |
 
@@ -274,5 +263,5 @@ Weapons are devided into three different types - natural weapons, melee weapons 
 |-------|----------|
 | Too many items | Large numbers of items can slow the sheet |
 | Browser performance | Try a different browser or clear cache |
-| Foundry version | Ensure you're using a compatible Foundry version |
+| Foundry version | Ensure you are using a compatible Foundry version |
 | System version | Update to the latest system version |
