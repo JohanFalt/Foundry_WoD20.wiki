@@ -21,7 +21,7 @@ As time goes by more and more types of Splat items will be released until all ex
 
 **Character Type Configuration:**
 - PC Actor starts as a generic character sheet
-- Drag and drop a **Splat Item** either from the compendium or create your own to define your character type (see [Working with Splat Items](#working-with-splat-items))
+- Drag and drop a **Splat Item** either from the compendium or create your own to define your character type (see [Working with Template Items](#working-with-splat-items))
 - The sheet automatically adapts to show the right fields, abilities, and features
 - All character types use the same interface, just with different content
 - All types of actors uses the same old items
