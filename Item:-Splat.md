@@ -1,4 +1,4 @@
-# Splat Items for PC Actor
+# Template Items for PC Actor
 
 ## Overview
 
