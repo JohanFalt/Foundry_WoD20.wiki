@@ -1,5 +1,21 @@
 # Changelog
 
+## Fix of v7.0
+
+### General Additions
+
+* Support Foundry v14.
+
+### General Bugs
+
+* Fixed problems with Dark Ages ranged weapons
+* Fixed the dodge modifier
+
+### MtA Bugs 
+
+* You can now roll rotes on PC Actors.
+
+
 ## Fix of v6.0
 
 ### General Additions
