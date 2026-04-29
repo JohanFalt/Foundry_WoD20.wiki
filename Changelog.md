@@ -1,5 +1,58 @@
 # Changelog
 
+## Fix of v7.1
+
+### General Additions
+
+* PC Actor - templates can now hold biography fields and textareas\. [#1384](https://github.com/JohanFalt/Foundry_WoD20/issues/1384) 
+
+* Added a world setting that let you ignore net successes from attack rolls when calculating damage\.
+
+
+### CtD Additions
+
+* PC Actor - Added Changeling template in the WoD compendium\.
+
+* PC Actor - Added Dark-kin, Dauntain, Hsien, Inanimae, Menehune, Nunnehi and Thallain template in the WoD compendium\. [#673](https://github.com/JohanFalt/Foundry_WoD20/issues/673) 
+
+* PC Actor - Added Enchanted template in the WoD compendium\.
+
+* PC Actor - Since Realms now is an item you can add/remove any realms you need\.
+
+
+### WtA Additions
+
+* PC Actor - Added Changing breed templates in the WoD compendium\.
+
+* PC Actor - Added Lost Changing breed templates in the WoD compendium\.
+
+* PC Actor - Added Savage age Changing breed templates in the WoD compendium\.
+
+
+### VtM Additions
+
+* PC Actor - Added a world setting that let you decide if virtues are to follow generation trait rating or not\.
+
+
+### General Bugs
+
+* PC Actor - Fixed altering health levels in Settings\. [#1398](https://github.com/JohanFalt/Foundry_WoD20/issues/1398)
+
+* PC Actor - Fixed so you can alter temporary advantages while the sheet is locked\. [#1380](https://github.com/JohanFalt/Foundry_WoD20/issues/1380) 
+
+* PC Actor - Fixed save world settings.
+
+
+### WtA Bugs
+
+* PC Actor - Rank name not visible\. [#1367](https://github.com/JohanFalt/Foundry_WoD20/issues/1367) 
+
+
+### MtA Bugs
+
+* PC Actor - If a rote had a very long description that ruined the graphics\. [#1354](https://github.com/JohanFalt/Foundry_WoD20/issues/1354) 
+
+
 ## Fix of v7.0
 
 ### General Additions
