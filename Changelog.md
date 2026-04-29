@@ -11,7 +11,7 @@
 
 ### CtD Additions
 
-* PC Actor - Added Changeling template in the WoD compendium\.
+* PC Actor - Added Changeling template in the WoD compendium. Changling, Dark-kin, Dauntain, Hsien, Inanimae, Menehune, Nunnehi, Thallain and Enchanted.\.
 
 * PC Actor - Added Dark-kin, Dauntain, Hsien, Inanimae, Menehune, Nunnehi and Thallain template in the WoD compendium\. [#673](https://github.com/JohanFalt/Foundry_WoD20/issues/673) 
 
@@ -22,11 +22,11 @@
 
 ### WtA Additions
 
-* PC Actor - Added Changing breed templates in the WoD compendium\.
+* PC Actor - Added Changing breed templates in the WoD compendium. Ajaba, Ananasi, Baset, Corax, Gurahl, Kitsune, Mokolé, Nagah, Nuwisha, Ratkin and Rokea\.
 
-* PC Actor - Added Lost Changing breed templates in the WoD compendium\.
+* PC Actor - Added Lost Changing breed templates in the WoD compendium. Apis, Camazotz and Grondr\.
 
-* PC Actor - Added Savage age Changing breed templates in the WoD compendium\.
+* PC Actor - Added Savage age Changing breed templates in the WoD compendium. Garou, Anupa-Ba-El, Apis, Ceilican, Grondr, Khara, Naghaluu, Saksom Aknami, Wlewa and Human\.
 
 
 ### VtM Additions
