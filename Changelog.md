@@ -11,13 +11,13 @@
 
 ### CtD Additions
 
-* PC Actor - Added Changeling template in the WoD compendium. Changling, Dark-kin, Dauntain, Hsien, Inanimae, Menehune, Nunnehi, Thallain and Enchanted.\.
+* PC Actor - Added Changeling template in the WoD compendium.\. [#673](https://github.com/JohanFalt/Foundry_WoD20/issues/673)
 
-* PC Actor - Added Dark-kin, Dauntain, Hsien, Inanimae, Menehune, Nunnehi and Thallain template in the WoD compendium\. [#673](https://github.com/JohanFalt/Foundry_WoD20/issues/673) 
+* PC Actor - Added Dark-kin, Dauntain, Hsien, Inanimae, Menehune, Nunnehi and Thallain template in the WoD compendium\.  
 
-* PC Actor - Added Enchanted template in the WoD compendium\.
+* PC Actor - Added Enchanted template in the WoD compendium\. 
 
-* PC Actor - Since Realms now is an item you can add/remove any realms you need\.
+* PC Actor - Since Realms now is an item you can add/remove any realms you need\. 
 
 
 ### WtA Additions
