@@ -12,6 +12,9 @@ When you drag a Template Item onto your PC character, the sheet is configured ri
 * **Vampire** — includes Kindred of the East
 * **Werewolf**
 * **Mage**
+* **Changeling**
+* **Demon**
+* **Hunter**
 * More World of Darkness character types are on the way
 
 > **Note:** In the compendium and item lists, these may still be labelled "Splat" in some places. Template Item is the name you'll see on the sheet.
