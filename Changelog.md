@@ -1,5 +1,82 @@
 # Changelog
 
+## Fix of v7.2
+
+### General Additions
+
+* PC Actor: Added so you now can set what type of damage you soak on a form\. [#1452](https://github.com/JohanFalt/Foundry_WoD20/issues/1452)
+
+* PC Actor: Any description in a shape can now be seen in the form's box.
+
+* PC Actor: A template can now set if a feature is to be placed on the power or the notes tap.
+
+* PC Actor: If the sheet is not a werewolf - if a shape has a roll set to it, that will be prompt as you shift\. [#1379](https://github.com/JohanFalt/Foundry_WoD20/issues/1379)
+
+* PC Actor: If when you set up a power on a sheet, the sheet picks up all advantages that the sheet has and present them as well as potential additions to the pool\. [#1426](https://github.com/JohanFalt/Foundry_WoD20/issues/1426)
+
+* You can now drag bonus items to world/sheet items\. [#1028](https://github.com/JohanFalt/Foundry_WoD20/issues/1028)
+
+* You can no add bonuses to Willpower rolls\. [#1430](https://github.com/JohanFalt/Foundry_WoD20/issues/1430)
+
+* In combat as you roll soak a new box has been added - Incoming damage. That will act as the number needed to soak and if not all damage is soaked health levels are filled automatically as according to the rules\. [#1452](https://github.com/JohanFalt/Foundry_WoD20/issues/1452)
+
+* You can now add bonus dices to power rolls\. [#1148](https://github.com/JohanFalt/Foundry_WoD20/issues/1148)
+
+* New system setting: if a ability doesn't have speciality then 10s explode\. [#1422](https://github.com/JohanFalt/Foundry_WoD20/issues/1422)
+
+
+### DtF Additions
+
+* PC Actor: New template - Demon.
+
+* PC Actor: New template - Earthbound.
+
+* PC Actor: New template - Thrall.
+
+* PC Actor: High-lighed what apocalyptic forms are low/high tormented in the graphics.
+
+* PC Actor: Added relics as gear items.
+
+* Added system setting for what Low/High torment rules are used and if you want to use them or not. Default is not to use.
+
+* When you roll to use a Lore, it checks your successes if an unwilling high torment effect will happen or not depending on what system setting is set\. [#1450](https://github.com/JohanFalt/Foundry_WoD20/issues/1450)
+
+
+### HtR Additions
+
+* PC Actor: New template - Hunter.
+
+
+### MtA Additions
+
+* PC Actor: Sheet now handle customized spheres\. [#1416](https://github.com/JohanFalt/Foundry_WoD20/issues/1416)
+
+
+### VtA Additions
+
+If check for frenzy and frenzy fails the frenzy condition is automatically checked\. [#1453](https://github.com/JohanFalt/Foundry_WoD20/issues/1453)
+
+
+### WtA Additions
+
+* If check for frenzy and frenzy fails the frenzy condition is automatically checked\. [#1453](https://github.com/JohanFalt/Foundry_WoD20/issues/1453)
+
+
+### General Bugs
+
+* PC Actor: A shape's selected icons and images wasn't displayed correctly of the sheet's token.
+
+* PC Actor: If a sheet had more dots than 6 the graphics held up poorly so, if you allow more than 6 dots, dots are not shown, instead boxes are used\. [#1409](https://github.com/JohanFalt/Foundry_WoD20/issues/1409)
+
+* Fixed the sending of Willpower in rolls, as you mark it - it now, again removes one temporary willpower from the sheet\. [#1451](https://github.com/JohanFalt/Foundry_WoD20/issues/1451)
+
+* Fixed gear items - if no description or bonus existed it still showed an activated expend icon.
+
+
+### WtA Bugs
+
+* Fetishes has a set difficulty of 6 instead of their gnosis rating\. [#1431](https://github.com/JohanFalt/Foundry_WoD20/issues/1431)
+
 ## Fix of v7.1
 
 ### General Additions
