@@ -16,7 +16,7 @@
 
 * You can now drag bonus items to world/sheet items\. [#1028](https://github.com/JohanFalt/Foundry_WoD20/issues/1028)
 
-* You can no add bonuses to Willpower rolls\. [#1430](https://github.com/JohanFalt/Foundry_WoD20/issues/1430)
+* You can now add bonuses to Willpower rolls\. [#1430](https://github.com/JohanFalt/Foundry_WoD20/issues/1430)
 
 * In combat as you roll soak a new box has been added - Incoming damage. That will act as the number needed to soak and if not all damage is soaked health levels are filled automatically as according to the rules\. [#1452](https://github.com/JohanFalt/Foundry_WoD20/issues/1452)
 
