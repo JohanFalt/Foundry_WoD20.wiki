@@ -6,9 +6,11 @@ To do this depends on what type of sheet you are using:
 
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/21a9135e-740d-48c6-8cba-a451926ae3f0" />
 
+Select the type of ability you want to add.
 
 <img height="200" alt="image" src="https://github.com/user-attachments/assets/08826c20-249a-4a96-affb-76d933d59ebe" />
 
+Fill the ability with the settings you wish for, in this case a weapon ability used both for melee and ranged.
 
 <img height="200" alt="image" src="https://github.com/user-attachments/assets/21a4d5b4-7259-4b69-bfca-178a6b318c45" />
 
