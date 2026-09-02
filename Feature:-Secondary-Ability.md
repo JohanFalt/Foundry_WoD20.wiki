@@ -1,8 +1,9 @@
 More often than not you end up in a situation where you want to add an ability that doesn't exist on the sheet from the start OR the ability itself is a secondary ability that you wish to add. 
 
-To do this depends on what type of sheet you are using:
+To do this depends on what type of sheet you are using
 
-- PC Actors add all their abilities to the add icon on the Stats tab.
+## PC
+PC Actors add all their abilities to the add icon on the Stats tab.
 
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/21a9135e-740d-48c6-8cba-a451926ae3f0" />
 
@@ -15,7 +16,8 @@ Fill the ability with the settings you wish for, in this case a weapon ability u
 <img height="200" alt="image" src="https://github.com/user-attachments/assets/21a4d5b4-7259-4b69-bfca-178a6b318c45" />
 
 
-- The legacy actors add abilities selecting the cog-wheel (Settings) and then go to the tab Ability. This example is from the Changeling sheet.
+## Legacy actors
+The legacy actors add abilities selecting the cog-wheel (Settings) and then go to the tab Ability. This example is from the Changeling sheet.
 
 <img src="https://github.com/user-attachments/assets/738af6e6-1ff0-4afc-a7f9-b681c2560789" width="600px">
 
