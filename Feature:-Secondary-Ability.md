@@ -3,6 +3,14 @@ More often than not you end up in a situation where you want to add an ability t
 To do this depends on what type of sheet you are using:
 
 - PC Actors add all their abilities to the add icon on the Stats tab.
+
+<img width="1236" height="300" alt="image" src="https://github.com/user-attachments/assets/21a9135e-740d-48c6-8cba-a451926ae3f0" />
+
+<img width="805" height="200" alt="image" src="https://github.com/user-attachments/assets/08826c20-249a-4a96-affb-76d933d59ebe" />
+
+<img width="906" height="200" alt="image" src="https://github.com/user-attachments/assets/21a4d5b4-7259-4b69-bfca-178a6b318c45" />
+
+
 - The legacy actors add abilities selecting the cog-wheel (Settings) and then go to the tab Ability. This example is from the Changeling sheet.
 
 <img src="https://github.com/user-attachments/assets/738af6e6-1ff0-4afc-a7f9-b681c2560789" width="600px">
