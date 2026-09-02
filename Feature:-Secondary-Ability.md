@@ -9,11 +9,11 @@ PC Actors add all their abilities to the add icon on the Stats tab.
 
 Select the type of ability you want to add.
 
-<img height="200" alt="image" src="https://github.com/user-attachments/assets/08826c20-249a-4a96-affb-76d933d59ebe" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/08826c20-249a-4a96-affb-76d933d59ebe" />
 
 Fill the ability with the settings you wish for, in this case a weapon ability used both for melee and ranged.
 
-<img height="200" alt="image" src="https://github.com/user-attachments/assets/21a4d5b4-7259-4b69-bfca-178a6b318c45" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/21a4d5b4-7259-4b69-bfca-178a6b318c45" />
 
 
 ## Legacy actors
@@ -23,11 +23,11 @@ The legacy actors add abilities selecting the cog-wheel (Settings) and then go t
 
 You add a new ability by pressing the add button and then select what type of Secondary Ability you wish to add.
 
-<img src="https://github.com/user-attachments/assets/bac68e3a-8db7-466d-8665-7193a5d7b601" width="400px">
+<img src="https://github.com/user-attachments/assets/bac68e3a-8db7-466d-8665-7193a5d7b601" width="300px">
 
  Then you just edit its name and it will appear in the listings of the Secondary Abilities.
 
-<img src="https://github.com/user-attachments/assets/dfd4b31e-c240-45a2-8572-1c129bfee0a6" width="400px">
+<img src="https://github.com/user-attachments/assets/dfd4b31e-c240-45a2-8572-1c129bfee0a6" width="300px">
 
 The added Secondary Ability Acting is then listed among the other Abilities automatically.
 
