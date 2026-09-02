@@ -1,6 +1,6 @@
 More often than not you end up in a situation where you want to add an ability that doesn't exist on the sheet from the start OR the ability itself is a secondary ability that you wish to add. 
 
-To do this depends on what type of sheet you are using
+To do this depends on what type of sheet you are using, to use the added ability to powers or weapons works the same regardless of actor type.
 
 ## PC
 PC Actors add all their abilities to the add icon on the Stats tab.
