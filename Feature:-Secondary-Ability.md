@@ -4,11 +4,11 @@ To do this depends on what type of sheet you are using:
 
 - PC Actors add all their abilities to the add icon on the Stats tab.
 
-<img width="1236" height="300" alt="image" src="https://github.com/user-attachments/assets/21a9135e-740d-48c6-8cba-a451926ae3f0" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/21a9135e-740d-48c6-8cba-a451926ae3f0" />
 
-<img width="805" height="200" alt="image" src="https://github.com/user-attachments/assets/08826c20-249a-4a96-affb-76d933d59ebe" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/08826c20-249a-4a96-affb-76d933d59ebe" />
 
-<img width="906" height="200" alt="image" src="https://github.com/user-attachments/assets/21a4d5b4-7259-4b69-bfca-178a6b318c45" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/21a4d5b4-7259-4b69-bfca-178a6b318c45" />
 
 
 - The legacy actors add abilities selecting the cog-wheel (Settings) and then go to the tab Ability. This example is from the Changeling sheet.
