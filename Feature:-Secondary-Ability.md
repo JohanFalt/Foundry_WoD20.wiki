@@ -13,7 +13,7 @@ Select the type of ability you want to add.
 
 Fill the ability with the settings you wish for, in this case a weapon ability used both for melee and ranged.
 
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/21a4d5b4-7259-4b69-bfca-178a6b318c45" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/21a4d5b4-7259-4b69-bfca-178a6b318c45" />
 
 
 ## Legacy actors
