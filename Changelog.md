@@ -1,5 +1,16 @@
 # Changelog
 
+## Fix of v7.3
+
+### General Additions
+
+* PC Actor: New template - Wraith.
+
+* PC Actor: New template - Mummy.
+
+* PC Actor: New template - Exalted vs WoD.
+
+
 ## Fix of v7.2
 
 ### General Additions
