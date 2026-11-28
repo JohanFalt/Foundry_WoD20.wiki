@@ -4,14 +4,14 @@
 
 ### General Additions
 
-- PC Actor: Added Augment Attributes, opened from the macro icons when the character has a visible Blood Pool. Temporarily raise Strength, Dexterity or Stamina with +/- and reset them with "Reset all". #1366
-- PC Actor: Added Bio tab visibility settings. Choose per field whether Limited players and Observers can see Nature, Demeanor, Concept, Derangement, Appearance, Background and template fields. #1506
-- Creature: Spirit natural attacks (Melee Weapon) can now use Rage or Willpower as the attack attribute. #1500
+- PC Actor: Added Augment Attributes, opened from the macro icons when the character has a visible Blood Pool. Temporarily raise Strength, Dexterity or Stamina with +/- and reset them with "Reset all". [#1366](https://github.com/JohanFalt/Foundry_WoD20/issues/1366)
+- PC Actor: Added Bio tab visibility settings. Choose per field whether Limited players and Observers can see Nature, Demeanor, Concept, Derangement, Appearance, Background and template fields. [#1506](https://github.com/JohanFalt/Foundry_WoD20/issues/1506)
+- Creature: Spirit natural attacks (Melee Weapon) can now use Rage or Willpower as the attack attribute. [#1500](https://github.com/JohanFalt/Foundry_WoD20/issues/1500)
 
 ### General Bugs
 
-- PC Actor: Fixed attribute dots disappearing from the sheet when an attribute is above 9. #1503
-- PC Actor: Fixed Blood Pool being displayed in rows of 12 instead of rows of ten when the maximum is above ten. #1498
+- PC Actor: Fixed attribute dots disappearing from the sheet when an attribute is above 9. [#1503](https://github.com/JohanFalt/Foundry_WoD20/issues/1503)
+- PC Actor: Fixed Blood Pool being displayed in rows of 12 instead of rows of ten when the maximum is above ten. [#1498](https://github.com/JohanFalt/Foundry_WoD20/issues/1498)
 
 ## Fix of v7.3
 
