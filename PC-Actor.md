@@ -138,6 +138,8 @@ PC Actor has **8 main tabs** that organize all character information:
 
 Weapons are divided into three types: natural weapons, melee weapons, and ranged weapons.
 
+Damage rolls can apply the wound penalty, if the damage settings in Dice Settings are enabled. Attack rolls always apply it. The weapon's type decides which setting applies: natural and melee weapons follow the melee setting, and ranged weapons follow the ranged setting. A throwing knife with Strength-based damage follows the ranged setting if it is created as a Ranged Weapon. To make it follow the melee setting, create it as a Melee Weapon.
+
 **Contains:**
 - **Natural Weapons** (claws, fangs, etc.)
 - **Melee Weapons**
