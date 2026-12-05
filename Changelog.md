@@ -1,5 +1,43 @@
 # Changelog
 
+## Fix of v7.5 
+
+### General Additions
+
+- Movement bonuses can now add a flat value, such as +2 Walk, as well as multiply, and can be negative. Walk, Jog and Run never go below zero. [#1488], [PR #1509]</a>
+
+- There are a new setting to handle the wound penalty (Game settings -> Rolling dice rules) for damage rolls it is now split into one for melee and natural weapons and one for ranged weapons. Existing worlds keep their current choice for both. [#1173], [PR #1510]
+
+- By adding bonus items or adding the bonus on the itemn iself melee or ranged weapons can have their own attack dice and difficulty bonuses. Each one is ticked by default on the weapon, and you can change the tick for a single attack in the attack dialog. [#575], [PR #1519]
+
+- [PC Actor] The attack roll bonus can be edited before rolling damage for single-target attacks, so you can lower the bonus successes used as damage dice. Spray is unchanged. [#843], [PR #1511]
+
+
+### Vampire Additions
+
+- A vampire never rolls more Self-Control dice in a frenzy check than the blood left in the Blood Pool. The chat card shows when the limit applies. [#1517], [PR #1520]
+
+- Vampires, including Kindred of the East, now take half of the bashing damage left after soak, rounded down. The chat card and the health track show the same result. [#1516], [PR #1518]
+
+
+### General Changes
+
+- The legacy actor sheets are now marked as deprecated in every language, the same way as in English.
+
+- [PC Actor] Added a warning when you drop an item, such as a template, on an actor you do not have permission to edit. You need to be the owner of the actor or a GM.
+
+
+### General Bugs
+
+- [PC Actor] Fixed the Virtues headline and dots overlapping the headline below them, such as Glory, on actors that show both Virtues and Renown.
+
+- [PC Actor] Fixed changing template on an actor that already has one, which did nothing after you confirmed the warning.
+
+- [PC Actor] Fixed when installing a template by drag and drop, which could leave the actor without its template item. Replacing a template no longer fails, and a missing compendium no longer stops the import. [PR #1512]
+
+- [PC Actor] Fixed a custom template's Power limit being set to its Ability limit when the template was installed. Existing PCs keep their current values. [PR #1513]
+
+
 ## Fix of v7.4
 
 ### General Additions
