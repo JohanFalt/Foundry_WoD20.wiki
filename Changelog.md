@@ -4,20 +4,20 @@
 
 ### General Additions
 
-- Movement bonuses can now add a flat value, such as +2 Walk, as well as multiply, and can be negative. Walk, Jog and Run never go below zero. [#1488](https://github.com/JohanFalt/Foundry_WoD20/issues/1488), [PR #1509]</a>
+- Movement bonuses can now add a flat value, such as +2 Walk, as well as multiply, and can be negative. Walk, Jog and Run never go below zero. [#1488](https://github.com/JohanFalt/Foundry_WoD20/issues/1488), [PR #1509](https://github.com/JohanFalt/Foundry_WoD20/pull/1509)</a>
 
-- There are a new setting to handle the wound penalty (Game settings -> Rolling dice rules) for damage rolls it is now split into one for melee and natural weapons and one for ranged weapons. Existing worlds keep their current choice for both. [#11173](https://github.com/JohanFalt/Foundry_WoD20/issues/1173), [PR #1510]
+- There are a new setting to handle the wound penalty (Game settings -> Rolling dice rules) for damage rolls it is now split into one for melee and natural weapons and one for ranged weapons. Existing worlds keep their current choice for both. [#11173](https://github.com/JohanFalt/Foundry_WoD20/issues/1173), [PR #1510](https://github.com/JohanFalt/Foundry_WoD20/pull/1510)
 
-- By adding bonus items or adding the bonus on the itemn iself melee or ranged weapons can have their own attack dice and difficulty bonuses. Each one is ticked by default on the weapon, and you can change the tick for a single attack in the attack dialog. [#575](https://github.com/JohanFalt/Foundry_WoD20/issues/575), [PR #1519]
+- By adding bonus items or adding the bonus on the itemn iself melee or ranged weapons can have their own attack dice and difficulty bonuses. Each one is ticked by default on the weapon, and you can change the tick for a single attack in the attack dialog. [#575](https://github.com/JohanFalt/Foundry_WoD20/issues/575), [PR #1519](https://github.com/JohanFalt/Foundry_WoD20/pull/1519)
 
-- [PC Actor] The attack roll bonus can be edited before rolling damage for single-target attacks, so you can lower the bonus successes used as damage dice. Spray is unchanged. [#843](https://github.com/JohanFalt/Foundry_WoD20/issues/843), [PR #1511]
+- [PC Actor] The attack roll bonus can be edited before rolling damage for single-target attacks, so you can lower the bonus successes used as damage dice. Spray is unchanged. [#843](https://github.com/JohanFalt/Foundry_WoD20/issues/843), [PR #1511](https://github.com/JohanFalt/Foundry_WoD20/pull/1511)
 
 
 ### Vampire Additions
 
-- A vampire never rolls more Self-Control dice in a frenzy check than the blood left in the Blood Pool. The chat card shows when the limit applies. [#1517](https://github.com/JohanFalt/Foundry_WoD20/issues/1517), [PR #1520]
+- A vampire never rolls more Self-Control dice in a frenzy check than the blood left in the Blood Pool. The chat card shows when the limit applies. [#1517](https://github.com/JohanFalt/Foundry_WoD20/issues/1517), [PR #1520](https://github.com/JohanFalt/Foundry_WoD20/pull/1520)
 
-- Vampires, including Kindred of the East, now take half of the bashing damage left after soak, rounded down. The chat card and the health track show the same result. [#1516](https://github.com/JohanFalt/Foundry_WoD20/issues/1516), [PR #1518]
+- Vampires, including Kindred of the East, now take half of the bashing damage left after soak, rounded down. The chat card and the health track show the same result. [#1516](https://github.com/JohanFalt/Foundry_WoD20/issues/1516), [PR #1518](https://github.com/JohanFalt/Foundry_WoD20/pull/1518)
 
 
 ### General Changes
@@ -33,9 +33,9 @@
 
 - [PC Actor] Fixed changing template on an actor that already has one, which did nothing after you confirmed the warning.
 
-- [PC Actor] Fixed when installing a template by drag and drop, which could leave the actor without its template item. Replacing a template no longer fails, and a missing compendium no longer stops the import. [PR #1512]
+- [PC Actor] Fixed when installing a template by drag and drop, which could leave the actor without its template item. Replacing a template no longer fails, and a missing compendium no longer stops the import. [PR #1512](https://github.com/JohanFalt/Foundry_WoD20/pull/1512)
 
-- [PC Actor] Fixed a custom template's Power limit being set to its Ability limit when the template was installed. Existing PCs keep their current values. [PR #1513]
+- [PC Actor] Fixed a custom template's Power limit being set to its Ability limit when the template was installed. Existing PCs keep their current values. [PR #1513](https://github.com/JohanFalt/Foundry_WoD20/pull/1513)
 
 
 ## Fix of v7.4
