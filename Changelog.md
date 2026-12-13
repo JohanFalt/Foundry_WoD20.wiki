@@ -1,5 +1,40 @@
 # Changelog
 
+## Fix of v7.6
+
+### General Additions
+
+- Spirit Charms can roll bashing, lethal or aggravated damage instead of a power test. [#478](https://github.com/JohanFalt/Foundry_WoD20/issues/478)
+- An Attribute bonus can now target All Physical, All Social or All Mental Attributes. [#1275](https://github.com/JohanFalt/Foundry_WoD20/issues/1275)
+- [PC Actor] A button on the Stats tab shows the Attribute and Ability specialties under each trait. [#1339](https://github.com/JohanFalt/Foundry_WoD20/issues/1339)
+- [PC Actor] New setting "Use printed sheet order" under Settings, Abilities lists the Abilities in the order of the printed character sheet. [#1394](https://github.com/JohanFalt/Foundry_WoD20/issues/1394)
+
+### Mage Additions
+
+- [PC Actor/Legacy] Cast Spell chat cards have a Reroll button that repeats the roll without spending more Willpower or Quintessence. [#1481](https://github.com/JohanFalt/Foundry_WoD20/issues/1481)
+
+### Vampire Additions
+
+- [PC Actor/Legacy] Vampires of the 14th to 16th generation now have a Blood Pool of 10 and the sheet shows the most blood that can be used at a full pool. [#973](https://github.com/JohanFalt/Foundry_WoD20/issues/973)
+
+### Werewolf Additions
+
+- [PC Actor] Gifts on the PC sheet can have an optional category and are grouped by that category within each rank. [#1381](https://github.com/JohanFalt/Foundry_WoD20/issues/1381)
+
+### Exalted Additions
+
+- [PC Actor] Aspects can be linked to a shapeform on the aspect sheet and turn on or off with that form.
+
+### General Bugs
+
+- Flat movement bonuses are now added before movement multipliers, so Walk 7 with +2 and x3 gives 27. [#1524](https://github.com/JohanFalt/Foundry_WoD20/pull/1524)
+- A Spray attack against a single target now applies half of the attack successes, as in the rules. [#1526](https://github.com/JohanFalt/Foundry_WoD20/pull/1526)
+- Renaming an Item no longer removes secret blocks or other rich text from its description and details. [#1532](https://github.com/JohanFalt/Foundry_WoD20/issues/1532)
+- Renaming a legacy Actor no longer changes biography and other rich-text fields that were not edited. [#1535](https://github.com/JohanFalt/Foundry_WoD20/issues/1535)
+- [PC Actor] Dropping a Splat with an Ability that cannot be found now shows an error and leaves the actor unchanged. [#1508](https://github.com/JohanFalt/Foundry_WoD20/issues/1508)
+- [PC Actor Exalted] Aspects are now listed on the Power tab.
+- [Creature] Rites are now shown on the legacy Creature sheet. [#1218](https://github.com/JohanFalt/Foundry_WoD20/issues/1218)
+
 ## Fix of v7.5 
 
 ### General Additions
