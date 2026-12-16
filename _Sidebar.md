@@ -1,49 +1,31 @@
-## Start
+### Start
+- [Home](Home)
+- [Troubleshooting](Troubleshooting)
+- [System Settings](System-Settings)
+- [Changelog](Changelog)
+- [Changelog History](Changelog-History)
 
-- [[Home]]
-- [[Changelog]]
+### PC Actor
+- [PC Actor](PC-Actor)
+- [Template Item](Item:-Template)
 
-## PC Actor (Modern)
+### Features
+- [API](Feature:-API)
+- [Bonuses](Feature:-Bonuses)
+- [Drag and drop between Actors](Feature:-Drag-and-drop-between-Actors)
+- [Powers](Feature:-Powers)
+- [Secondary Ability](Feature:-Secondary-Ability)
+- [Tours](Feature:-Tours)
 
-- [[PC Actor - Overview]]
-- [[PC Actor - Splat Items]]
-- [[PC Actor - Migration from Legacy]]
-
-## Legacy Sheets (ActorSheet v1)
-
-- [[Legacy Sheets - Overview]]
-- [[Legacy Sheet - Mortal]]
-- [[Legacy Sheet - Vampire the Masquerade]]
-- [[Legacy Sheet - Werewolf the Apocalypse]]
-- [[Legacy Sheet - Mage the Ascension]]
-- [[Legacy Sheet - Changeling the Dreaming]]
-- [[Legacy Sheet - Hunter the Reckoning]]
-- [[Legacy Sheet - Demon the Fallen]]
-- [[Legacy Sheet - Wraith the Oblivion]]
-- [[Legacy Sheet - Mummy the Resurrection]]
-- [[Legacy Sheet - Changing Breed]]
-- [[Legacy Sheet - Creature]]
-- [[Legacy Sheet - Exalted vs WoD]]
-
-## Features (System-wide)
-
-- [[Features - Overview]]
-- [[Feature - API]]
-- [[Feature - Bonuses]]
-- [[Feature - Drag and drop between Actors]]
-- [[Feature - Powers]]
-- [[Feature - Secondary Ability]]
-- [[Feature - Tours]]
-- [[System Settings]]
-
-
-
-
-
-
-
-
-
-
-
-
+### Legacy Sheets
+- [Mortal](Sheet:-Mortal)
+- [Vampire the Masquerade](Sheet:-Vampire-the-Masquerade)
+- [Werewolf the Apocalypse](Sheet:-Werewolf-the-Apocalypse)
+- [Mage the Ascension](Sheet:-Mage-the-Ascension)
+- [Changeling the Dreaming](Sheet:-Changeling-the-Dreaming)
+- [Hunter the Reckoning](Sheet:-Hunter-the-Reckoning)
+- [Demon the Fallen](Sheet:-Demon-the-Fallen)
+- [Changing Breed](Sheet:-Changing-Breed)
+- [Exalted vs WoD](Sheet:-Exalted-vs-WoD)
+- [Wraith the Oblivion](Sheet:-Wraith-the-Oblivion-(In-production))
+- [Creature](Sheet:-Creature-%5BIn-production%5D)
