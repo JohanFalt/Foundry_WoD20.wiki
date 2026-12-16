@@ -1,41 +1,42 @@
 # Introduction
 
-Welcome to the Foundry VTT World of Darkness 20th edition system (that really is a mouthfull).
+Welcome to the Foundry VTT World of Darkness 20th Edition system (that really is a mouthful).
 
-This system is a fan-built system not supported by Paradox in any way more than it follows the rules and agreement of Dark Pack (see https://github.com/JohanFalt/Foundry_WoD20#dark-pack-agreement for details).
+This is a fan-made system and is not supported by Paradox. It follows the rules and agreement of the Dark Pack (see the [Dark Pack agreement](https://github.com/JohanFalt/Foundry_WoD20#dark-pack-agreement)).
 
-Given the nature of the it is vast with many different sheets to use and even if World of Darkness' games have a lot in common each game has its changes and nicks and picks. With this in mind I have tried to keep the system as a whole to use the same mechanics all around as far as I can and given the restrains Foundry VTT has.
+The system covers many games and sheets. The World of Darkness games have a lot in common, but each one has its own changes and details. I have tried to keep the mechanics the same across all sheets, within what Foundry VTT allows. Before you start a game, check how the features work, since they are the same regardless of which sheet you use.
 
-This means that before it is used you might need to check how different features in the system is thought to work as these are the same regardless what sheet you use.
+# Where to start
+
+- **New character:** [PC Actor - Overview](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor---Overview)
+- **Existing actors:** [Legacy Sheets - Overview](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheets---Overview)
+- **World size or slow loading:** [Troubleshooting](https://github.com/JohanFalt/Foundry_WoD20/wiki/Troubleshooting)
 
 # Actor types
 
-[PC Actor](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor)
+The **PC Actor** is the current actor type. Start with the [PC Actor overview](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor---Overview), and see [Splat Items](https://github.com/JohanFalt/Foundry_WoD20/wiki/PC-Actor---Splat-Items) to set up a game.
 
 # Old actor types
 
-[Vampire the Masquerade](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Vampire-the-Masquerade)
+These legacy sheets are kept for existing actors:
 
-[Werewolf the Apocalypse](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Werewolf-the-Apocalypse)
+- [Mortal](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Mortal)
+- [Vampire the Masquerade](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Vampire-the-Masquerade)
+- [Werewolf the Apocalypse](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Werewolf-the-Apocalypse)
+- [Mage the Ascension](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Mage-the-Ascension)
+- [Changeling the Dreaming](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Changeling-the-Dreaming)
+- [Wraith the Oblivion](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Wraith-the-Oblivion)
+- [Hunter the Reckoning](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Hunter-the-Reckoning)
+- [Mummy the Resurrection](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Mummy-the-Resurrection)
+- [Exalted vs WoD](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Exalted-vs-WoD)
+- [Demon the Fallen](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Demon-the-Fallen)
+- [Changing Breed](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Changing-Breed)
+- [Creature](https://github.com/JohanFalt/Foundry_WoD20/wiki/Legacy-Sheet---Creature)
 
-[Mage the Ascension](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Mage-the-Ascension)
+# Features
 
-[Changeling the Dreaming](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Changeling-the-Dreaming)
+System-wide features are described in the [Features overview](https://github.com/JohanFalt/Foundry_WoD20/wiki/Features---Overview). See also [System Settings](https://github.com/JohanFalt/Foundry_WoD20/wiki/System-Settings) and the [Changelog](https://github.com/JohanFalt/Foundry_WoD20/wiki/Changelog).
 
-Wraith the Oblivion
+# Support
 
-[Hunter the Reckoning](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Hunter-the-Reckoning)
-
-Mummy the Resurrection
-
-Exalted vs WoD
-
-[Demon the Fallen](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Demon-the-Fallen)
-
-[Changeing Breeds](https://github.com/JohanFalt/Foundry_WoD20/wiki/Sheet:-Changing-Breed)
-
-Creature
-
-If you like this system and have the money for a cup of coffee to spare please concider to buy me a cup.
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanfk)
-
+If you like the system and want to support its development, you can [buy me a coffee on Ko-fi](https://ko-fi.com/johanfk).
