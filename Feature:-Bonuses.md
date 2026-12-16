@@ -1,72 +1,84 @@
+# Feature: Bonuses
+
 ## Bonus types
-There are several types of bonuses in the system that can be used in most powers and abilities. All bonuses stack with eachother.
 
-<img src="https://github.com/user-attachments/assets/60d38054-edba-4567-8e7f-e1a2de1c7fbe" width="200px">
+There are several types of bonuses in the system that can be used in most powers and abilities. All bonuses stack with each other, except a fixed attribute value, which overrides the other bonuses to that attribute (see [Fixed attribute value](#fixed-attribute-value)).
 
-See below for deatils on each of them.
+There are two ways to add a bonus to a sheet:
 
-To add a bonus to a sheet you can do this in two different ways: 
+- Create a bonus in the world and drag it to the sheet. It then appears in the **Effect** tab. See the sheet for details.
+- Create it while you edit a feature, trait or power. One item can have more than one bonus. The bonuses are activated and deactivated together with the item.
 
-- Either you can just create a bonus in the world and then drag it to the sheet. It will then become visible in the Effect tab. See the sheet for details.
-- You can also create it as you edit a feature/trait/power. You can have more than one bonus connected to the same Item that way. The bonus/bonuses then gets active/deactive when you activate the feature/trait/power.
-
-<img src="https://github.com/user-attachments/assets/6b73a1fe-ca04-4105-8b72-4f2eee3ba3f2" width="600px">
-
-To activate a bonus you either activate the item it is connected too and check its checkbox.
-
-<img src="https://github.com/user-attachments/assets/9b870beb-a53e-4190-9b5e-e8928e23ca33" width="600px">
-
-Or you go to the sheets Effect tab and activate the bonus directly there.
-
-<img src="https://github.com/user-attachments/assets/14ab7525-44b1-49cf-9a15-d99246702e93" width="600px">
-
+To activate a bonus, activate the item it is connected to and tick its checkbox. You can also activate the bonus directly in the sheet's **Effect** tab.
 
 ## Attribute bonuses
 
 ### Attribute bonus
-This is a bonus that adds to the total of attribute itself.
+
+Adds to the total of the selected attribute. It can go beyond the attribute's maximum rating.
+
+An Attribute bonus can also target **All Physical**, **All Social** or **All Mental** attributes, which applies the bonus to every attribute in that category.
 
 ### Attribute dice bonus
-This is a bonus that adds dices when you roll the bonus, the attribute in itself doesn't increase it is just a dice bonus.
+
+Adds or subtracts dice when the attribute is rolled. The attribute's rating itself does not change. It can go beyond the attribute's maximum rating.
 
 ### Attribute difficulty
-With this bonus you can set the default difficulty with the modifier set by adding or subtracting from the default value of 6.
+
+Changes the difficulty of every roll with the attribute. Add or subtract from the default difficulty of 6.
 
 ### Automatic attribute successes
-This bonus gives the user automatic successes with the attribute when rolled.
+
+Adds or subtracts successes on rolls with the selected attribute.
+
+### Fixed attribute value
+
+Sets the attribute to a fixed value, overriding all other bonuses to that attribute.
 
 ## Ability bonuses
 
 ### Ability bonus
-This is a bonus that adds to the total of ability itself.
+
+Adds to the total of the selected ability. It can go beyond the ability's maximum rating.
 
 ### Ability difficulty
-With this bonus you can set the default difficulty with the modifier set by adding or subtracting from the default value of 6.
+
+Changes the difficulty of every roll with the ability. Add or subtract from the default difficulty of 6.
 
 ## Other bonuses
 
 ### Soak bonus
-This bonus adds to all soak rolls.
+
+Changes the number of dice rolled for all soak rolls.
 
 ### Soak difficulty bonus
-This bonus alters the difficulty to succeed in soak rolls. 
+
+Changes the difficulty to succeed on soak rolls.
 
 ### Health level bonus
-This bonus adds health levels of a selected type to the sheet.
+
+Adds the number of bruised health levels.
 
 ### Initiative bonus
-This bonus adds to the total initiative.
+
+Adds to the initiative score.
 
 ### Movement bonus
-With this bonus you can pick a movement type then multiply its value.
 
+Adds a flat amount to the selected movement rate, and/or multiplies it. Flat bonuses are added before multipliers, so Walk 7 with +2 and x3 gives 27.
 
+### Attack bonus and Attack difficulty
 
+Adds to attack rolls, or changes their difficulty.
 
+These bonuses can also be added to a weapon. They then count only when attacking with that weapon. You choose whether the bonus starts ticked in the attack dialog, and the player can change the tick for a single attack.
 
+### Frenzy bonus and Frenzy difficulty
 
+Adds to frenzy rolls, or changes their difficulty.
 
 ## Potence and Celerity
+
 Celerity, Fortitude and Potence are special. They have effect in itself so what you do is add discipline powers containing the bonus you need when it is active.
 
 Celerity
@@ -78,9 +90,8 @@ Fortitude
 - Fortitude normal (add level dice to soak)
 
 Potence
-	
-- Potence normal (add level dice to roll with strength value)
 
+- Potence normal (add level dice to roll with strength value)
 - Potence with blood (add level number automatic strength successes)
-	
+
 You then activate the discipline power as you use the "correct" bonus. You also need to update the bonus as the level of the discipline increase.
