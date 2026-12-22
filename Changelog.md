@@ -1,5 +1,34 @@
 # Changelog
 
+## Fix of v7.7
+
+### General Additions
+- Updating the system no longer scans every Actor, Item and compendium in the world when nothing in them needs to change, which keeps the world database from growing after an update. [#1546](https://github.com/JohanFalt/Foundry_WoD20/issues/1546)
+- Legacy Actors are no longer rewritten every time the GM logs in, only when the system has something to change in them. [#1546](https://github.com/JohanFalt/Foundry_WoD20/issues/1546)
+- [PC Actor] Powers of every type except Charms can use any rollable Advantage of the character, including custom ones, as well as Renown and the Hunter Virtues, in either dice slot. [#831](https://github.com/JohanFalt/Foundry_WoD20/issues/831)
+- [PC Actor] A GM or Assistant GM can update a Power on a character from its compendium source, choosing which of the description, system text, difficulty and dice pool (dice, bonus and rollable) to replace, and the button is disabled when the Power has no compendium source. [#1539](https://github.com/JohanFalt/Foundry_WoD20/pull/1539), [#1549](https://github.com/JohanFalt/Foundry_WoD20/pull/1549)
+- [PC Actor] Powers that are not on a character offer the Renown, Virtues and Hunter Virtues of their own game, read from the splat compendium (including a Demon's own Conviction and Changing Breed Renown), and a trait the character lacks is shown as Not set and rolls no dice. [#1548](https://github.com/JohanFalt/Foundry_WoD20/pull/1548), [#1550](https://github.com/JohanFalt/Foundry_WoD20/pull/1550)
+
+### General Bugs
+- Numina powers no longer show an unused Ability field on the item sheet when another module replaces the Handlebars "and" helper.
+- Power roll selectors show each Virtue and Glamour once with the correct name, and Path is listed under Advantages in both selectors. [#831](https://github.com/JohanFalt/Foundry_WoD20/issues/831), [#1542](https://github.com/JohanFalt/Foundry_WoD20/pull/1542)
+- The roll dialogs for magic items and Other Traits list each specialty once instead of repeating it when an option is changed.
+- [PC Actor] Abilities no longer all show the missing specialty warning when another module replaces the Handlebars "and" helper.
+- [PC Actor] Power rolls can use the Conviction of a Demon, power rows and roll dialogs show the Virtue names of the character, and saving a Power no longer resets a dice choice that is not offered for its owner. [#1547](https://github.com/JohanFalt/Foundry_WoD20/pull/1547)
+- [PC Actor] Power rows show the name of a custom Advantage or Renown used in the roll instead of its id, and so do magic items in Gear.
+- [PC Actor] The roll dialog opens again for Other Traits that use an Ability with a specialty.
+
+### Hunter Bugs
+- [PC Actor] Mercy, Vision and Zeal now add their permanent rating to Edge and Other Trait rolls instead of a single die. [#1540](https://github.com/JohanFalt/Foundry_WoD20/issues/1540)
+
+### Mummy Bugs
+- [PC Actor] Hekau powers with an Ability in the first dice slot now add the dice from that Ability to the roll.
+
+### Werewolf Bugs
+- [PC Actor] Other Trait rolls using Renown, including the Changing Breed Renown traits, now roll the permanent Renown rating. [#1543](https://github.com/JohanFalt/Foundry_WoD20/issues/1543)
+
+
+
 ## Fix of v7.6
 
 ### General Additions
